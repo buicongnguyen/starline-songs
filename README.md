@@ -84,8 +84,8 @@ choice a song starts with: `mix`, `kpop`, `cute`, `hiphop`; slow songs `cute`), 
 | 9 | `mo-that-xa` | Mơ Thật Xa | vi | dance | 104 | 2:59 | 3.68 | 3.85 |
 | 10 | `open-the-window-en` | Open the Window | en | dance | 126 | 2:42 | 3.33 | 3.48 |
 | 11 | `open-the-window-vi` | Mở Cửa Ra Đi | vi | dance | 126 | 2:42 | 3.33 | 3.48 |
-| 12 | `sunny-little-days-en` | Sunny Little Days | en | dance | 115 | 2:40 | 3.29 | 3.44 |
-| 13 | `sunny-little-days-vi` | Ngày Nắng Xinh Xinh | vi | dance | 114 | 2:40 | 3.32 | 3.47 |
+| 12 | `sunny-little-days-en` | Sunny Little Days | en | dance | 115 | 2:41 | 3.33 | 3.48 |
+| 13 | `sunny-little-days-vi` | Ngày Nắng Xinh Xinh | vi | dance | 114 | 2:43 | 3.38 | 3.53 |
 | 14 | `breathe-easy-en` | Breathe Easy | en | dance | 97 | 2:40 | 3.33 | 3.47 |
 | 15 | `breathe-easy-vi` | Thở Nhẹ Thôi | vi | dance | 95 | 2:40 | 3.32 | 3.46 |
 | 16 | `night-star-en` | Night Star | en | dance | 102 | 2:40 | 3.27 | 3.42 |
@@ -124,7 +124,7 @@ choice a song starts with: `mix`, `kpop`, `cute`, `hiphop`; slow songs `cute`), 
 | 49 | `night-drive` | Night Drive | - | instrumental | 100 | 1:31 | 1.56 | 1.62 |
 | 50 | `kotone-hum` | Kotone Hum | - | loop | 84 | 0:23 | 0.49 | 0.71 |
 
-50 entries, 167.9 MB in all.
+50 entries, 168.0 MB in all.
 <!-- /catalog -->
 
 ## GitHub Pages
