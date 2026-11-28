@@ -61,7 +61,9 @@ choice a song starts with: `mix`, `kpop`, `cute`, `hiphop`; slow songs `cute`), 
 1. Put its files in `.tools/stage/` (ignored): `<id>.m4a` encoded with
    `python tools/build.py encode <master.wav> .tools/stage/<id>.m4a` (or copied from the studio as it is), `<id>.lyrics.json`,
    `<id>.mouth.json`, and `<id>.song.json` (`id`, `title`, `lang`, `instrumental`, `mood`, `bpm`, `offset`, `duration`,
-   `licence`, `source`, `origin`). Only the staged songs are added or updated; the others in index.json stay (`--remove <id>` takes one out).
+   `licence`, `source`, `origin`). Only the staged songs are added or updated; the others in index.json stay (`--remove <id>` takes one out). An updated
+   song keeps its id and its place in the catalog and gets a new version (new file names; the old files leave `songs/` and stay in
+   git history).
 2. `python tools/make_beats.py .tools/stage <id>`
 3. `python tools/build.py publish` (writes `songs/<id>/`, `index.json` and the table below), then `python tools/check.py`.
 4. Commit and push `main`: the Pages workflow deploys it, and the game lists it at its next start.
@@ -80,8 +82,8 @@ choice a song starts with: `mix`, `kpop`, `cute`, `hiphop`; slow songs `cute`), 
 | 7 | `sun-is-rising-so-am-i` | Sun Is Rising, So Am I | en | dance | 107 | 3:05 | 3.82 | 3.99 |
 | 8 | `byeolkkaji-jarana` | 별까지 자라나 | ko | dance | 97 | 2:59 | 3.71 | 3.87 |
 | 9 | `mo-that-xa` | Mơ Thật Xa | vi | dance | 104 | 2:59 | 3.68 | 3.85 |
-| 10 | `open-the-window-en` | Open the Window | en | dance | 126 | 2:40 | 3.28 | 3.43 |
-| 11 | `open-the-window-vi` | Mở Cửa Ra Đi | vi | dance | 126 | 2:40 | 3.28 | 3.43 |
+| 10 | `open-the-window-en` | Open the Window | en | dance | 126 | 2:42 | 3.33 | 3.48 |
+| 11 | `open-the-window-vi` | Mở Cửa Ra Đi | vi | dance | 126 | 2:42 | 3.33 | 3.48 |
 | 12 | `sunny-little-days-en` | Sunny Little Days | en | dance | 115 | 2:40 | 3.29 | 3.44 |
 | 13 | `sunny-little-days-vi` | Ngày Nắng Xinh Xinh | vi | dance | 114 | 2:40 | 3.32 | 3.47 |
 | 14 | `breathe-easy-en` | Breathe Easy | en | dance | 97 | 2:40 | 3.33 | 3.47 |
@@ -122,7 +124,7 @@ choice a song starts with: `mix`, `kpop`, `cute`, `hiphop`; slow songs `cute`), 
 | 49 | `night-drive` | Night Drive | - | instrumental | 100 | 1:31 | 1.56 | 1.62 |
 | 50 | `kotone-hum` | Kotone Hum | - | loop | 84 | 0:23 | 0.49 | 0.71 |
 
-50 entries, 167.8 MB in all.
+50 entries, 167.9 MB in all.
 <!-- /catalog -->
 
 ## GitHub Pages

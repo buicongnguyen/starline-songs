@@ -194,12 +194,16 @@ LYRIC_FIXES = {k: v for k, v in json.load(open(os.path.join(ROOT, "tools", "lyri
 
 def publish(a):
     """Adds or updates the staged songs (order.json, else every <id>.song.json in the stage); the other songs already in
-    index.json stay as they are. --remove <id> takes a song out."""
+    index.json stay as they are. An updated song (a new version of an id already listed) keeps its place in the catalog; new
+    songs go to the end of their group. --remove <id> takes a song out."""
     st = os.path.abspath(a.stage); op = os.path.join(st, "order.json")
     order = json.load(open(op)) if os.path.exists(op) else sorted(f[:-len(".song.json")] for f in os.listdir(st) if f.endswith(".song.json"))
     songs_dir = os.path.join(ROOT, "songs"); os.makedirs(songs_dir, exist_ok=True)
     ip = os.path.join(ROOT, "index.json")
-    entries = [e for e in (json.load(open(ip, encoding="utf-8"))["songs"] if os.path.exists(ip) else []) if e["id"] not in order and e["id"] not in a.remove]
+    old = json.load(open(ip, encoding="utf-8"))["songs"] if os.path.exists(ip) else []
+    place = {e["id"]: i for i, e in enumerate(old)}
+    place.update({sid: len(old) + i for i, sid in enumerate(order) if sid not in place})
+    entries = [e for e in old if e["id"] not in order and e["id"] not in a.remove]
     for sid in a.remove:
         if os.path.isdir(os.path.join(songs_dir, sid)): shutil.rmtree(os.path.join(songs_dir, sid))
     report = []
@@ -217,7 +221,7 @@ def publish(a):
                     if [w["w"] for w in l["words"]] != [w[0] for w in words]: sys.exit(f"{sid}: lyric fix for line {i} does not match its words")
                     l["words"] = [dict(w=w, t=t, e=e) for w, t, e in words]; l["t"], l["e"] = words[0][1], words[-1][2]
                 fixes.append(f"re-timed lines {', '.join(fx['lines'])}: {fx['why']}")
-                meta["lyricsNote"] = fx["why"]
+                meta["lyricsNote"] = " ".join(n for n in (meta.get("lyricsNote"), fx["why"]) if n)   # the song's own note first
             fixes += fix_lyrics(lj, meta["duration"], sid)
             if fixes:
                 fixed = os.path.join(st, f"{sid}.lyrics.fixed.json"); json.dump(lj, open(fixed, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":")); have["lyrics"] = fixed
@@ -248,7 +252,7 @@ def publish(a):
         report.append(dict(id=sid, lang=meta.get("lang"), bpm=meta["bpm"], mb=round(e["totalBytes"] / 1e6, 2), fixes=fixes, mouthOnWords=check and check[0], lag=check and check[1],
                            firstDownbeat=(beats.get("downbeats") or [None])[0], catalogOffset=meta["offset"], beatsBpm=beats.get("bpm"), confidence=beats.get("confidence")))
     kind_rank = lambda e: (2 if e["kind"] != "song" else 1 if e["instrumental"] else 0 if e["dance"] else 0.5)
-    entries.sort(key=kind_rank)   # (stable: dance songs, slow songs, instrumentals, the hum)
+    entries.sort(key=lambda e: (kind_rank(e), place.get(e["id"], len(place))))   # dance songs, slow songs, instrumentals, the hum; catalog order inside a group
     idx = dict(version=1, name="Starline songs", author=AUTHOR, credit=CREDIT, encode=ENCODE, licence="All rights reserved; see LICENSE.",
                note="Immutable files: every name carries the song's version (a hash of its files). Read this catalog, then songs/<id>/<file>. Times in seconds; bpm/offset = the beat grid when beats.json is missing; dance = bpm >= 90; style = the Dance choice a song starts with (mix, kpop, cute, hiphop); gainDb = play-time level to -16 LUFS.",
                songs=entries)

@@ -262,80 +262,80 @@
   }
  },
  "open-the-window-vi": {
-  "why": "Final chorus lines 35-36: Whisper heard nothing for 'Ngày mới đến, mình lại bắt đầu' (a hallucinated phrase over that spot), so the studio's alignment stretched 'đón' over 2.8 s and collapsed the line to 0.3 s at 146.25. Re-timed by hand inside the vocal stem's voiced runs (141.6-145.5 and 146.0-148.8 s; a breath at 145.5-146.0), two bars per line as in the other choruses.",
+  "why": "Final chorus lines 34-35: Whisper heard nothing for 'Ngày mới đến, mình lại bắt đầu' (a hallucinated phrase over that spot), so the studio's alignment stretched 'đón' over 2.8 s and collapsed the line to 0.3 s at 148.73. Re-timed by hand inside the vocal stem's voiced runs (144.08-147.98 and 148.48-151.28 s; a breath at 147.98-148.48), two bars per line as in the other choruses. (Times on the 2026-11-28 version with the whistle intro, 2.48 s later than the first version.)",
   "lines": {
-   "35": [
+   "34": [
     [
      "Mở",
-     141.6,
-     141.97
+     144.08,
+     144.45
     ],
     [
      "cửa",
-     141.97,
-     142.33
+     144.45,
+     144.81
     ],
     [
      "ra,",
-     142.33,
-     142.75
+     144.81,
+     145.23
     ],
     [
      "đón",
-     142.75,
-     143.5
+     145.23,
+     145.98
     ],
     [
      "nắng",
-     143.5,
-     144.1
+     145.98,
+     146.58
     ],
     [
      "vào",
-     144.1,
-     144.7
+     146.58,
+     147.18
     ],
     [
      "nhà",
-     144.7,
-     145.5
+     147.18,
+     147.98
     ]
    ],
-   "36": [
+   "35": [
     [
      "Ngày",
-     146.0,
-     146.4
+     148.48,
+     148.88
     ],
     [
      "mới",
-     146.4,
-     146.8
+     148.88,
+     149.28
     ],
     [
      "đến,",
-     146.8,
-     147.3
+     149.28,
+     149.78
     ],
     [
      "mình",
-     147.3,
-     147.6
+     149.78,
+     150.08
     ],
     [
      "lại",
-     147.6,
-     147.9
+     150.08,
+     150.38
     ],
     [
      "bắt",
-     147.9,
-     148.2
+     150.38,
+     150.68
     ],
     [
      "đầu",
-     148.2,
-     148.8
+     150.68,
+     151.28
     ]
    ]
   }
