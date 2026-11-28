@@ -90,41 +90,44 @@ choice a song starts with: `mix`, `kpop`, `cute`, `hiphop`; slow songs `cute`), 
 | 15 | `breathe-easy-vi` | Thở Nhẹ Thôi | vi | dance | 95 | 2:40 | 3.32 | 3.46 |
 | 16 | `night-star-en` | Night Star | en | dance | 102 | 2:40 | 3.27 | 3.42 |
 | 17 | `night-star-vi` | Ngôi Sao Đêm | vi | dance | 105 | 2:40 | 3.29 | 3.44 |
-| 18 | `golden-rails-en` | Golden Rails | en | slow | 87 | 1:28 | 1.81 | 1.89 |
-| 19 | `golden-rails-vi` | Đường Ray Vàng | vi | slow | 85 | 1:28 | 1.82 | 1.90 |
-| 20 | `slow-light` | Slow Light | en | slow | 74 | 2:59 | 3.68 | 3.85 |
-| 21 | `small-steps` | Small Steps | en | slow | 82 | 2:41 | 3.34 | 3.49 |
-| 22 | `nhip-cham` | Nhịp Chậm | vi | slow | 72 | 2:28 | 3.05 | 3.18 |
-| 23 | `hold-the-evening` | Hold the Evening | en | slow | 74 | 2:47 | 3.43 | 3.59 |
-| 24 | `softly-brave` | Softly Brave | en | slow | 84 | 2:37 | 3.25 | 3.39 |
-| 25 | `tay-trong-tay` | Tay Trong Tay | vi | slow | 68 | 2:26 | 3.00 | 3.13 |
-| 26 | `loi-chua-noi` | Lời Chưa Nói | vi | slow | 66 | 3:19 | 4.09 | 4.27 |
-| 27 | `giai-thuong-cua-minh` | Giải Thưởng Của Mình | vi | slow | 68 | 3:18 | 4.07 | 4.25 |
-| 28 | `me-van-cho-o-cong` | Mẹ Vẫn Chờ Ở Cổng | vi | slow | 80 | 3:15 | 4.04 | 4.22 |
-| 29 | `light-left-on` | Light Left On | en | slow | 64 | 3:41 | 4.55 | 4.75 |
-| 30 | `same-road-home` | Same Road Home | en | slow | 68 | 2:46 | 3.41 | 3.56 |
-| 31 | `minh-ve-chung-duong` | Mình Về Chung Đường | vi | slow | 69 | 2:35 | 3.18 | 3.32 |
-| 32 | `across-the-mountains` | Across the Mountains | en | slow | 76 | 3:29 | 4.28 | 4.47 |
-| 33 | `soft-rain-afternoon` | Soft Rain Afternoon | en | slow | 70 | 2:44 | 3.41 | 3.56 |
-| 34 | `same-old-bench` | Same Old Bench | en | slow | 85 | 2:40 | 3.31 | 3.46 |
-| 35 | `tach-tra-chieu` | Tách Trà Chiều | vi | slow | 70 | 2:44 | 3.36 | 3.50 |
-| 36 | `noeulbit-maeum` | 노을빛 마음 | ko | slow | 74 | 2:48 | 3.47 | 3.62 |
-| 37 | `golmok-kkeut-chingu` | 골목 끝 친구 | ko | slow | 82 | 2:44 | 3.39 | 3.54 |
-| 38 | `achim-haetsal-han-jan` | 아침 햇살 한 잔 | ko | slow | 68 | 2:47 | 3.47 | 3.62 |
-| 39 | `trong-ba-lo-co-me` | Trong Ba Lô Có Mẹ | vi | slow | 69 | 3:46 | 4.66 | 4.87 |
-| 40 | `loi-cha-it-lam` | Lời Cha Ít Lắm | vi | slow | 72 | 3:39 | 4.50 | 4.70 |
-| 41 | `mot-chut-nay-mot-chut-kia` | Một Chút Này, Một Chút Kia | vi | slow | 84 | 3:54 | 4.83 | 5.05 |
-| 42 | `dingdong-hello` | 딩동 Hello | ko | slow | 73 | 2:46 | 3.53 | 3.68 |
-| 43 | `tach-tra-chieu-piano` | Tách Trà Chiều (Piano) (another arrangement of tach-tra-chieu) | vi | slow | 70 | 2:49 | 3.47 | 3.63 |
-| 44 | `delight` | Delight | - | instrumental | 108 | 1:33 | 1.58 | 1.64 |
-| 45 | `inspire` | Inspire | - | instrumental | 116 | 1:35 | 1.60 | 1.67 |
-| 46 | `smooth` | Smooth | - | instrumental | 85 | 1:36 | 1.61 | 1.67 |
-| 47 | `glow` | Glow | - | instrumental | 124 | 1:29 | 1.56 | 1.62 |
-| 48 | `breeze` | Breeze | - | instrumental | 95 | 1:36 | 1.66 | 1.72 |
-| 49 | `night-drive` | Night Drive | - | instrumental | 100 | 1:31 | 1.56 | 1.62 |
-| 50 | `kotone-hum` | Kotone Hum | - | loop | 84 | 0:23 | 0.49 | 0.71 |
+| 18 | `little-lantern-en` | Little Lantern | en | dance | 104 | 2:17 | 2.80 | 2.91 |
+| 19 | `little-lantern-vi` | Chiếc Đèn Nhỏ | vi | dance | 102 | 2:22 | 2.90 | 3.02 |
+| 20 | `open-the-window-slow-en` | Open the Window (slow) (another arrangement of open-the-window-en) | en | dance | 100 | 2:45 | 3.40 | 3.54 |
+| 21 | `golden-rails-en` | Golden Rails | en | slow | 87 | 1:28 | 1.81 | 1.89 |
+| 22 | `golden-rails-vi` | Đường Ray Vàng | vi | slow | 85 | 1:28 | 1.82 | 1.90 |
+| 23 | `slow-light` | Slow Light | en | slow | 74 | 2:59 | 3.68 | 3.85 |
+| 24 | `small-steps` | Small Steps | en | slow | 82 | 2:41 | 3.34 | 3.49 |
+| 25 | `nhip-cham` | Nhịp Chậm | vi | slow | 72 | 2:28 | 3.05 | 3.18 |
+| 26 | `hold-the-evening` | Hold the Evening | en | slow | 74 | 2:47 | 3.43 | 3.59 |
+| 27 | `softly-brave` | Softly Brave | en | slow | 84 | 2:37 | 3.25 | 3.39 |
+| 28 | `tay-trong-tay` | Tay Trong Tay | vi | slow | 68 | 2:26 | 3.00 | 3.13 |
+| 29 | `loi-chua-noi` | Lời Chưa Nói | vi | slow | 66 | 3:19 | 4.09 | 4.27 |
+| 30 | `giai-thuong-cua-minh` | Giải Thưởng Của Mình | vi | slow | 68 | 3:18 | 4.07 | 4.25 |
+| 31 | `me-van-cho-o-cong` | Mẹ Vẫn Chờ Ở Cổng | vi | slow | 80 | 3:15 | 4.04 | 4.22 |
+| 32 | `light-left-on` | Light Left On | en | slow | 64 | 3:41 | 4.55 | 4.75 |
+| 33 | `same-road-home` | Same Road Home | en | slow | 68 | 2:46 | 3.41 | 3.56 |
+| 34 | `minh-ve-chung-duong` | Mình Về Chung Đường | vi | slow | 69 | 2:35 | 3.18 | 3.32 |
+| 35 | `across-the-mountains` | Across the Mountains | en | slow | 76 | 3:29 | 4.28 | 4.47 |
+| 36 | `soft-rain-afternoon` | Soft Rain Afternoon | en | slow | 70 | 2:44 | 3.41 | 3.56 |
+| 37 | `same-old-bench` | Same Old Bench | en | slow | 85 | 2:40 | 3.31 | 3.46 |
+| 38 | `tach-tra-chieu` | Tách Trà Chiều | vi | slow | 70 | 2:44 | 3.36 | 3.50 |
+| 39 | `noeulbit-maeum` | 노을빛 마음 | ko | slow | 74 | 2:48 | 3.47 | 3.62 |
+| 40 | `golmok-kkeut-chingu` | 골목 끝 친구 | ko | slow | 82 | 2:44 | 3.39 | 3.54 |
+| 41 | `achim-haetsal-han-jan` | 아침 햇살 한 잔 | ko | slow | 68 | 2:47 | 3.47 | 3.62 |
+| 42 | `trong-ba-lo-co-me` | Trong Ba Lô Có Mẹ | vi | slow | 69 | 3:46 | 4.66 | 4.87 |
+| 43 | `loi-cha-it-lam` | Lời Cha Ít Lắm | vi | slow | 72 | 3:39 | 4.50 | 4.70 |
+| 44 | `mot-chut-nay-mot-chut-kia` | Một Chút Này, Một Chút Kia | vi | slow | 84 | 3:54 | 4.83 | 5.05 |
+| 45 | `dingdong-hello` | 딩동 Hello | ko | slow | 73 | 2:46 | 3.53 | 3.68 |
+| 46 | `tach-tra-chieu-piano` | Tách Trà Chiều (Piano) (another arrangement of tach-tra-chieu) | vi | slow | 70 | 2:49 | 3.47 | 3.63 |
+| 47 | `delight` | Delight | - | instrumental | 108 | 1:33 | 1.58 | 1.64 |
+| 48 | `inspire` | Inspire | - | instrumental | 116 | 1:35 | 1.60 | 1.67 |
+| 49 | `smooth` | Smooth | - | instrumental | 85 | 1:36 | 1.61 | 1.67 |
+| 50 | `glow` | Glow | - | instrumental | 124 | 1:29 | 1.56 | 1.62 |
+| 51 | `breeze` | Breeze | - | instrumental | 95 | 1:36 | 1.66 | 1.72 |
+| 52 | `night-drive` | Night Drive | - | instrumental | 100 | 1:31 | 1.56 | 1.62 |
+| 53 | `kotone-hum` | Kotone Hum | - | loop | 84 | 0:23 | 0.49 | 0.71 |
 
-50 entries, 168.0 MB in all.
+53 entries, 177.5 MB in all.
 <!-- /catalog -->
 
 ## GitHub Pages
