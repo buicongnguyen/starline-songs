@@ -33,7 +33,7 @@ and new names, and nothing is ever edited in place. A cached copy is therefore a
 choice a song starts with: `mix`, `kpop`, `cute`, `hiphop`; slow songs `cute`), `bpm`, `offset`, `key` (when known),
 `duration`, `bars`, `bytes` (audio), `totalBytes` (all its files), `sha256` (audio), `lufs`, `truePeakDb`, `gainDb`
 (play-time level to -16 LUFS), `base` (`songs/<id>/`), `files` {`audio`, `beats`, `lyrics`, `mouth`, `stage`},
-`variantOf` (another arrangement of that song), `supersedes`, `description`, `credit`, `licence`, `source`
+`variantOf` (another arrangement of that song), `supersedes`, `singer` (whose song it is: `night-star` = the Night Star's show sings it), `description`, `credit`, `licence`, `source`
 (how it was generated), `origin` (`avatar-studio` or `starline`).
 
 ## Audio
@@ -80,41 +80,49 @@ choice a song starts with: `mix`, `kpop`, `cute`, `hiphop`; slow songs `cute`), 
 | 7 | `sun-is-rising-so-am-i` | Sun Is Rising, So Am I | en | dance | 107 | 3:05 | 3.82 | 3.99 |
 | 8 | `byeolkkaji-jarana` | 별까지 자라나 | ko | dance | 97 | 2:59 | 3.71 | 3.87 |
 | 9 | `mo-that-xa` | Mơ Thật Xa | vi | dance | 104 | 2:59 | 3.68 | 3.85 |
-| 10 | `golden-rails-en` | Golden Rails | en | slow | 87 | 1:28 | 1.81 | 1.89 |
-| 11 | `golden-rails-vi` | Đường Ray Vàng | vi | slow | 85 | 1:28 | 1.82 | 1.90 |
-| 12 | `slow-light` | Slow Light | en | slow | 74 | 2:59 | 3.68 | 3.85 |
-| 13 | `small-steps` | Small Steps | en | slow | 82 | 2:41 | 3.34 | 3.49 |
-| 14 | `nhip-cham` | Nhịp Chậm | vi | slow | 72 | 2:28 | 3.05 | 3.18 |
-| 15 | `hold-the-evening` | Hold the Evening | en | slow | 74 | 2:47 | 3.43 | 3.59 |
-| 16 | `softly-brave` | Softly Brave | en | slow | 84 | 2:37 | 3.25 | 3.39 |
-| 17 | `tay-trong-tay` | Tay Trong Tay | vi | slow | 68 | 2:26 | 3.00 | 3.13 |
-| 18 | `loi-chua-noi` | Lời Chưa Nói | vi | slow | 66 | 3:19 | 4.09 | 4.27 |
-| 19 | `giai-thuong-cua-minh` | Giải Thưởng Của Mình | vi | slow | 68 | 3:18 | 4.07 | 4.25 |
-| 20 | `me-van-cho-o-cong` | Mẹ Vẫn Chờ Ở Cổng | vi | slow | 80 | 3:15 | 4.04 | 4.22 |
-| 21 | `light-left-on` | Light Left On | en | slow | 64 | 3:41 | 4.55 | 4.75 |
-| 22 | `same-road-home` | Same Road Home | en | slow | 68 | 2:46 | 3.41 | 3.56 |
-| 23 | `minh-ve-chung-duong` | Mình Về Chung Đường | vi | slow | 69 | 2:35 | 3.18 | 3.32 |
-| 24 | `across-the-mountains` | Across the Mountains | en | slow | 76 | 3:29 | 4.28 | 4.47 |
-| 25 | `soft-rain-afternoon` | Soft Rain Afternoon | en | slow | 70 | 2:44 | 3.41 | 3.56 |
-| 26 | `same-old-bench` | Same Old Bench | en | slow | 85 | 2:40 | 3.31 | 3.46 |
-| 27 | `tach-tra-chieu` | Tách Trà Chiều | vi | slow | 70 | 2:44 | 3.36 | 3.50 |
-| 28 | `noeulbit-maeum` | 노을빛 마음 | ko | slow | 74 | 2:48 | 3.47 | 3.62 |
-| 29 | `golmok-kkeut-chingu` | 골목 끝 친구 | ko | slow | 82 | 2:44 | 3.39 | 3.54 |
-| 30 | `achim-haetsal-han-jan` | 아침 햇살 한 잔 | ko | slow | 68 | 2:47 | 3.47 | 3.62 |
-| 31 | `trong-ba-lo-co-me` | Trong Ba Lô Có Mẹ | vi | slow | 69 | 3:46 | 4.66 | 4.87 |
-| 32 | `loi-cha-it-lam` | Lời Cha Ít Lắm | vi | slow | 72 | 3:39 | 4.50 | 4.70 |
-| 33 | `mot-chut-nay-mot-chut-kia` | Một Chút Này, Một Chút Kia | vi | slow | 84 | 3:54 | 4.83 | 5.05 |
-| 34 | `dingdong-hello` | 딩동 Hello | ko | slow | 73 | 2:46 | 3.53 | 3.68 |
-| 35 | `tach-tra-chieu-piano` | Tách Trà Chiều (Piano) (another arrangement of tach-tra-chieu) | vi | slow | 70 | 2:49 | 3.47 | 3.63 |
-| 36 | `delight` | Delight | - | instrumental | 108 | 1:33 | 1.58 | 1.64 |
-| 37 | `inspire` | Inspire | - | instrumental | 116 | 1:35 | 1.60 | 1.67 |
-| 38 | `smooth` | Smooth | - | instrumental | 85 | 1:36 | 1.61 | 1.67 |
-| 39 | `glow` | Glow | - | instrumental | 124 | 1:29 | 1.56 | 1.62 |
-| 40 | `breeze` | Breeze | - | instrumental | 95 | 1:36 | 1.66 | 1.72 |
-| 41 | `night-drive` | Night Drive | - | instrumental | 100 | 1:31 | 1.56 | 1.62 |
-| 42 | `kotone-hum` | Kotone Hum | - | loop | 84 | 0:23 | 0.49 | 0.71 |
+| 10 | `open-the-window-en` | Open the Window | en | dance | 126 | 2:40 | 3.28 | 3.43 |
+| 11 | `open-the-window-vi` | Mở Cửa Ra Đi | vi | dance | 126 | 2:40 | 3.28 | 3.43 |
+| 12 | `sunny-little-days-en` | Sunny Little Days | en | dance | 115 | 2:40 | 3.29 | 3.44 |
+| 13 | `sunny-little-days-vi` | Ngày Nắng Xinh Xinh | vi | dance | 114 | 2:40 | 3.32 | 3.47 |
+| 14 | `breathe-easy-en` | Breathe Easy | en | dance | 97 | 2:40 | 3.33 | 3.47 |
+| 15 | `breathe-easy-vi` | Thở Nhẹ Thôi | vi | dance | 95 | 2:40 | 3.32 | 3.46 |
+| 16 | `night-star-en` | Night Star | en | dance | 102 | 2:40 | 3.27 | 3.42 |
+| 17 | `night-star-vi` | Ngôi Sao Đêm | vi | dance | 104 | 2:40 | 3.30 | 3.45 |
+| 18 | `golden-rails-en` | Golden Rails | en | slow | 87 | 1:28 | 1.81 | 1.89 |
+| 19 | `golden-rails-vi` | Đường Ray Vàng | vi | slow | 85 | 1:28 | 1.82 | 1.90 |
+| 20 | `slow-light` | Slow Light | en | slow | 74 | 2:59 | 3.68 | 3.85 |
+| 21 | `small-steps` | Small Steps | en | slow | 82 | 2:41 | 3.34 | 3.49 |
+| 22 | `nhip-cham` | Nhịp Chậm | vi | slow | 72 | 2:28 | 3.05 | 3.18 |
+| 23 | `hold-the-evening` | Hold the Evening | en | slow | 74 | 2:47 | 3.43 | 3.59 |
+| 24 | `softly-brave` | Softly Brave | en | slow | 84 | 2:37 | 3.25 | 3.39 |
+| 25 | `tay-trong-tay` | Tay Trong Tay | vi | slow | 68 | 2:26 | 3.00 | 3.13 |
+| 26 | `loi-chua-noi` | Lời Chưa Nói | vi | slow | 66 | 3:19 | 4.09 | 4.27 |
+| 27 | `giai-thuong-cua-minh` | Giải Thưởng Của Mình | vi | slow | 68 | 3:18 | 4.07 | 4.25 |
+| 28 | `me-van-cho-o-cong` | Mẹ Vẫn Chờ Ở Cổng | vi | slow | 80 | 3:15 | 4.04 | 4.22 |
+| 29 | `light-left-on` | Light Left On | en | slow | 64 | 3:41 | 4.55 | 4.75 |
+| 30 | `same-road-home` | Same Road Home | en | slow | 68 | 2:46 | 3.41 | 3.56 |
+| 31 | `minh-ve-chung-duong` | Mình Về Chung Đường | vi | slow | 69 | 2:35 | 3.18 | 3.32 |
+| 32 | `across-the-mountains` | Across the Mountains | en | slow | 76 | 3:29 | 4.28 | 4.47 |
+| 33 | `soft-rain-afternoon` | Soft Rain Afternoon | en | slow | 70 | 2:44 | 3.41 | 3.56 |
+| 34 | `same-old-bench` | Same Old Bench | en | slow | 85 | 2:40 | 3.31 | 3.46 |
+| 35 | `tach-tra-chieu` | Tách Trà Chiều | vi | slow | 70 | 2:44 | 3.36 | 3.50 |
+| 36 | `noeulbit-maeum` | 노을빛 마음 | ko | slow | 74 | 2:48 | 3.47 | 3.62 |
+| 37 | `golmok-kkeut-chingu` | 골목 끝 친구 | ko | slow | 82 | 2:44 | 3.39 | 3.54 |
+| 38 | `achim-haetsal-han-jan` | 아침 햇살 한 잔 | ko | slow | 68 | 2:47 | 3.47 | 3.62 |
+| 39 | `trong-ba-lo-co-me` | Trong Ba Lô Có Mẹ | vi | slow | 69 | 3:46 | 4.66 | 4.87 |
+| 40 | `loi-cha-it-lam` | Lời Cha Ít Lắm | vi | slow | 72 | 3:39 | 4.50 | 4.70 |
+| 41 | `mot-chut-nay-mot-chut-kia` | Một Chút Này, Một Chút Kia | vi | slow | 84 | 3:54 | 4.83 | 5.05 |
+| 42 | `dingdong-hello` | 딩동 Hello | ko | slow | 73 | 2:46 | 3.53 | 3.68 |
+| 43 | `tach-tra-chieu-piano` | Tách Trà Chiều (Piano) (another arrangement of tach-tra-chieu) | vi | slow | 70 | 2:49 | 3.47 | 3.63 |
+| 44 | `delight` | Delight | - | instrumental | 108 | 1:33 | 1.58 | 1.64 |
+| 45 | `inspire` | Inspire | - | instrumental | 116 | 1:35 | 1.60 | 1.67 |
+| 46 | `smooth` | Smooth | - | instrumental | 85 | 1:36 | 1.61 | 1.67 |
+| 47 | `glow` | Glow | - | instrumental | 124 | 1:29 | 1.56 | 1.62 |
+| 48 | `breeze` | Breeze | - | instrumental | 95 | 1:36 | 1.66 | 1.72 |
+| 49 | `night-drive` | Night Drive | - | instrumental | 100 | 1:31 | 1.56 | 1.62 |
+| 50 | `kotone-hum` | Kotone Hum | - | loop | 84 | 0:23 | 0.49 | 0.71 |
 
-42 entries, 140.3 MB in all.
+50 entries, 167.8 MB in all.
 <!-- /catalog -->
 
 ## GitHub Pages

@@ -260,5 +260,143 @@
     ]
    ]
   }
+ },
+ "open-the-window-vi": {
+  "why": "Final chorus lines 35-36: Whisper heard nothing for 'Ngày mới đến, mình lại bắt đầu' (a hallucinated phrase over that spot), so the studio's alignment stretched 'đón' over 2.8 s and collapsed the line to 0.3 s at 146.25. Re-timed by hand inside the vocal stem's voiced runs (141.6-145.5 and 146.0-148.8 s; a breath at 145.5-146.0), two bars per line as in the other choruses.",
+  "lines": {
+   "35": [
+    [
+     "Mở",
+     141.6,
+     141.97
+    ],
+    [
+     "cửa",
+     141.97,
+     142.33
+    ],
+    [
+     "ra,",
+     142.33,
+     142.75
+    ],
+    [
+     "đón",
+     142.75,
+     143.5
+    ],
+    [
+     "nắng",
+     143.5,
+     144.1
+    ],
+    [
+     "vào",
+     144.1,
+     144.7
+    ],
+    [
+     "nhà",
+     144.7,
+     145.5
+    ]
+   ],
+   "36": [
+    [
+     "Ngày",
+     146.0,
+     146.4
+    ],
+    [
+     "mới",
+     146.4,
+     146.8
+    ],
+    [
+     "đến,",
+     146.8,
+     147.3
+    ],
+    [
+     "mình",
+     147.3,
+     147.6
+    ],
+    [
+     "lại",
+     147.6,
+     147.9
+    ],
+    [
+     "bắt",
+     147.9,
+     148.2
+    ],
+    [
+     "đầu",
+     148.2,
+     148.8
+    ]
+   ]
+  }
+ },
+ "breathe-easy-en": {
+  "why": "Bridge end and final chorus start are the same words ('Breathe easy, let it go'); Whisper heard one (110.42-112.90), so the alignment gave it to the bridge line and collapsed the chorus line to 0.2 s at 112.9. The bridge line is re-timed into the voiced run before it (106.5-110.3 s; bridge lines sit about 4.5 s apart), the chorus line takes Whisper's word times.",
+  "lines": {
+   "29": [
+    [
+     "Breathe",
+     107.2,
+     107.9
+    ],
+    [
+     "easy,",
+     107.9,
+     108.7
+    ],
+    [
+     "let",
+     108.7,
+     109.1
+    ],
+    [
+     "it",
+     109.1,
+     109.4
+    ],
+    [
+     "go",
+     109.4,
+     110.2
+    ]
+   ],
+   "30": [
+    [
+     "Breathe",
+     110.42,
+     111.14
+    ],
+    [
+     "easy,",
+     111.14,
+     111.84
+    ],
+    [
+     "let",
+     111.92,
+     112.34
+    ],
+    [
+     "it",
+     112.34,
+     112.58
+    ],
+    [
+     "go",
+     112.58,
+     112.9
+    ]
+   ]
+  }
  }
 }

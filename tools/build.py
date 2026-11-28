@@ -88,8 +88,13 @@ def encode_loop(master, out, start, length, lufs=-16.0, pad=0.25, xf=0.06):
     return dict(loopStart=round(P / sr, 6), loopEnd=round((P + len(seg)) / sr, 6))
 
 
+STYLES = ("mix", "kpop", "cute", "hiphop")   # the game's Dance choices a catalog song may start with
+
+
 def style_hint(meta):
-    """The Dance choice a song starts with in the game (Starline content/kotone-club.js DANCE_STYLES)."""
+    """The Dance choice a song starts with in the game (Starline content/kotone-club.js DANCE_STYLES): the song.json's own
+    `style` when it names one, else a guess from its mood / bpm / language."""
+    if meta.get("style") in STYLES: return meta["style"]
     mood = (meta.get("mood") or "").lower()
     if meta.get("instrumental"):
         if re.search(r"r&b|lo-fi|groove|synth|hip", mood): return "hiphop"
@@ -235,6 +240,7 @@ def publish(a):
                  sha256=digests["audio"], lufs=None, truePeakDb=None, gainDb=None,
                  base=f"songs/{sid}/", files={k: names[k] for k in KINDS if k in names},
                  loopStart=meta.get("loopStart"), loopEnd=meta.get("loopEnd"), variantOf=meta.get("variantOf"), supersedes=meta.get("supersedes"),
+                 singer=meta.get("singer"),   # whose song it is (Starline: 'night-star' = the Night Star's show sings it)
                  description=meta.get("description"), lyricsNote=meta.get("lyricsNote"), credit=CREDIT, licence=meta.get("licence"), source=meta.get("source"), origin=meta["origin"])
         lu, tp = (meta["lufs"], meta["truePeakDb"]) if meta.get("lufs") is not None else loudness(have["audio"])
         e.update(lufs=round(lu, 2), truePeakDb=round(tp, 2), gainDb=round(max(-6.0, min(0.5, -16.0 - lu)), 2))   # play-time level to -16 LUFS
