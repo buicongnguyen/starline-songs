@@ -89,7 +89,7 @@ choice a song starts with: `mix`, `kpop`, `cute`, `hiphop`; slow songs `cute`), 
 | 14 | `breathe-easy-en` | Breathe Easy | en | dance | 97 | 2:40 | 3.33 | 3.47 |
 | 15 | `breathe-easy-vi` | Thở Nhẹ Thôi | vi | dance | 95 | 2:40 | 3.32 | 3.46 |
 | 16 | `night-star-en` | Night Star | en | dance | 102 | 2:40 | 3.27 | 3.42 |
-| 17 | `night-star-vi` | Ngôi Sao Đêm | vi | dance | 104 | 2:40 | 3.30 | 3.45 |
+| 17 | `night-star-vi` | Ngôi Sao Đêm | vi | dance | 105 | 2:40 | 3.29 | 3.44 |
 | 18 | `golden-rails-en` | Golden Rails | en | slow | 87 | 1:28 | 1.81 | 1.89 |
 | 19 | `golden-rails-vi` | Đường Ray Vàng | vi | slow | 85 | 1:28 | 1.82 | 1.90 |
 | 20 | `slow-light` | Slow Light | en | slow | 74 | 2:59 | 3.68 | 3.85 |
