@@ -1,0 +1,444 @@
+{
+ "version": 1,
+ "songId": "dingdong-hello",
+ "performers": [
+  "A"
+ ],
+ "generator": "stage-suggest@1",
+ "stage": {
+  "marks": {
+   "A": [
+    0,
+    0.6
+   ],
+   "B": [
+    0,
+    -0.6
+   ],
+   "C": [
+    -1,
+    0
+   ],
+   "D": [
+    1,
+    0
+   ]
+  }
+ },
+ "sections": [
+  {
+   "index": 0,
+   "t": 0,
+   "e": 6.32,
+   "kind": "intro",
+   "blocking": {
+    "A": {
+     "from": "B",
+     "to": "A",
+     "facing": 0,
+     "travel": 1.633
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapWalk",
+      "until": 1.697,
+      "reason": "walk B -> A"
+     },
+     {
+      "clip": "DanceExpandedBallet",
+      "reason": "intro: energy 0.23 for target 0.40, tempo fits"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 0,
+     "kind": "wide",
+     "target": "A",
+     "move": "hold"
+    }
+   ],
+   "name": "Intro"
+  },
+  {
+   "index": 1,
+   "t": 6.32,
+   "e": 20.34,
+   "kind": "verse",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "DanceYMCA",
+      "reason": "verse: energy 0.70 for target 0.55"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 6.595,
+     "kind": "medium",
+     "target": "A",
+     "move": "drift"
+    }
+   ],
+   "name": "Verse"
+  },
+  {
+   "index": 2,
+   "t": 20.34,
+   "e": 32.56,
+   "kind": "pre",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapCharleston",
+      "reason": "pre: energy 0.70 for target 0.68"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 20.473,
+     "kind": "medium",
+     "target": "A",
+     "move": "push"
+    }
+   ],
+   "name": "Pre-Chorus"
+  },
+  {
+   "index": 3,
+   "t": 32.56,
+   "e": 45.26,
+   "kind": "chorus",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapTwist",
+      "reason": "chorus: energy 1.00 for target 0.92, tempo fits"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 32.718,
+     "kind": "close",
+     "target": "A",
+     "move": "hold",
+     "hook": true
+    },
+    {
+     "t": 39.249,
+     "kind": "medium",
+     "target": "A",
+     "move": "orbit"
+    }
+   ],
+   "name": "Chorus"
+  },
+  {
+   "index": 4,
+   "t": 45.26,
+   "e": 53.41,
+   "kind": "chorus",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "DanceExpandedFlamenco",
+      "reason": "chorus: energy 0.94 for target 0.92"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 45.779,
+     "kind": "close",
+     "target": "A",
+     "move": "hold",
+     "hook": true
+    },
+    {
+     "t": 52.31,
+     "kind": "medium",
+     "target": "A",
+     "move": "orbit"
+    }
+   ],
+   "name": "Post-Chorus"
+  },
+  {
+   "index": 5,
+   "t": 53.41,
+   "e": 65.9,
+   "kind": "verse",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "DanceYMCA",
+      "reason": "repeat verse: same move as before"
+     }
+    ]
+   },
+   "shots": [],
+   "name": "Verse"
+  },
+  {
+   "index": 6,
+   "t": 65.9,
+   "e": 78.06,
+   "kind": "pre",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapCharleston",
+      "reason": "repeat pre: same move as before"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 66.188,
+     "kind": "medium",
+     "target": "A",
+     "move": "push"
+    }
+   ],
+   "name": "Pre-Chorus"
+  },
+  {
+   "index": 7,
+   "t": 78.06,
+   "e": 90.96,
+   "kind": "chorus",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapTwist",
+      "reason": "repeat chorus: same move as before"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 78.433,
+     "kind": "close",
+     "target": "A",
+     "move": "hold",
+     "hook": true
+    },
+    {
+     "t": 84.963,
+     "kind": "medium",
+     "target": "A",
+     "move": "orbit"
+    }
+   ],
+   "name": "Chorus"
+  },
+  {
+   "index": 8,
+   "t": 90.96,
+   "e": 124.48,
+   "kind": "chorus",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "DanceExpandedFlamenco",
+      "until": 107.821,
+      "reason": "chorus: energy 0.94 for target 0.92"
+     },
+     {
+      "clip": "MocapTwist",
+      "reason": "repeat chorus: same move as before"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 91.494,
+     "kind": "close",
+     "target": "A",
+     "move": "hold",
+     "hook": true
+    },
+    {
+     "t": 98.025,
+     "kind": "medium",
+     "target": "A",
+     "move": "orbit"
+    },
+    {
+     "t": 111.086,
+     "kind": "wide",
+     "target": "A",
+     "move": "orbit"
+    }
+   ],
+   "name": "Post-Chorus"
+  },
+  {
+   "index": 9,
+   "t": 124.48,
+   "e": 137.33,
+   "kind": "chorus",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "DanceExpandedFlamenco",
+      "reason": "chorus: energy 0.94 for target 0.92"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 124.964,
+     "kind": "close",
+     "target": "A",
+     "move": "hold",
+     "hook": true
+    },
+    {
+     "t": 131.494,
+     "kind": "medium",
+     "target": "A",
+     "move": "orbit"
+    }
+   ],
+   "name": "Chorus"
+  },
+  {
+   "index": 10,
+   "t": 137.33,
+   "e": 157.13,
+   "kind": "chorus",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapTwist",
+      "reason": "repeat chorus: same move as before"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 138.025,
+     "kind": "close",
+     "target": "A",
+     "move": "hold",
+     "hook": true
+    },
+    {
+     "t": 144.556,
+     "kind": "medium",
+     "target": "A",
+     "move": "orbit"
+    }
+   ],
+   "name": "Post-Chorus"
+  },
+  {
+   "index": 11,
+   "t": 157.13,
+   "e": 166.597,
+   "kind": "outro",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapIdle",
+      "reason": "ending: pose/idle"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 157.617,
+     "kind": "close",
+     "target": "A",
+     "move": "push"
+    }
+   ],
+   "name": "Outro"
+  }
+ ],
+ "bpm": 73.4994,
+ "offset": 0.0646
+}

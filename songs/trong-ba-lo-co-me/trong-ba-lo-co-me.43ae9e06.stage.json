@@ -1,0 +1,399 @@
+{
+ "version": 1,
+ "songId": "trong-ba-lo-co-me",
+ "performers": [
+  "A"
+ ],
+ "generator": "stage-suggest@1",
+ "stage": {
+  "marks": {
+   "A": [
+    0,
+    0.6
+   ],
+   "B": [
+    0,
+    -0.6
+   ],
+   "C": [
+    -1,
+    0
+   ],
+   "D": [
+    1,
+    0
+   ]
+  }
+ },
+ "sections": [
+  {
+   "index": 0,
+   "t": 0,
+   "e": 14.33,
+   "kind": "intro",
+   "blocking": {
+    "A": {
+     "from": "B",
+     "to": "A",
+     "facing": 0,
+     "travel": 1.739
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapWalk",
+      "until": 1.983,
+      "reason": "walk B -> A"
+     },
+     {
+      "clip": "DanceExpandedBallet",
+      "reason": "intro: energy 0.23 for target 0.40"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 0,
+     "kind": "wide",
+     "target": "A",
+     "move": "hold"
+    }
+   ],
+   "name": "Intro"
+  },
+  {
+   "index": 1,
+   "t": 14.33,
+   "e": 40.82,
+   "kind": "verse",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "DanceYMCA",
+      "reason": "verse: energy 0.70 for target 0.55"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 15.026,
+     "kind": "medium",
+     "target": "A",
+     "move": "drift"
+    },
+    {
+     "t": 28.939,
+     "kind": "wide",
+     "target": "A",
+     "move": "orbit"
+    }
+   ],
+   "name": "Verse"
+  },
+  {
+   "index": 2,
+   "t": 40.82,
+   "e": 54.16,
+   "kind": "pre",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapCharleston",
+      "reason": "pre: energy 0.70 for target 0.68"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 41.113,
+     "kind": "medium",
+     "target": "A",
+     "move": "push"
+    }
+   ],
+   "name": "Pre-Chorus"
+  },
+  {
+   "index": 3,
+   "t": 54.16,
+   "e": 91.69,
+   "kind": "chorus",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapTwist",
+      "until": 71.547,
+      "reason": "chorus: energy 1.00 for target 0.92, tempo fits"
+     },
+     {
+      "clip": "DanceExpandedFlamenco",
+      "reason": "chorus: energy 0.94 for target 0.92"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 55.026,
+     "kind": "close",
+     "target": "A",
+     "move": "hold",
+     "hook": true
+    },
+    {
+     "t": 75.025,
+     "kind": "medium",
+     "target": "A",
+     "move": "orbit"
+    }
+   ],
+   "name": "Chorus"
+  },
+  {
+   "index": 4,
+   "t": 91.69,
+   "e": 105.58,
+   "kind": "verse",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "DanceYMCA",
+      "reason": "repeat verse: same move as before"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 92.416,
+     "kind": "medium",
+     "target": "A",
+     "move": "drift"
+    }
+   ],
+   "name": "Verse"
+  },
+  {
+   "index": 5,
+   "t": 105.58,
+   "e": 117.64,
+   "kind": "pre",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapCharleston",
+      "reason": "repeat pre: same move as before"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 106.329,
+     "kind": "medium",
+     "target": "A",
+     "move": "push"
+    }
+   ],
+   "name": "Pre-Chorus"
+  },
+  {
+   "index": 6,
+   "t": 117.64,
+   "e": 144.13,
+   "kind": "chorus",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapTwist",
+      "reason": "repeat chorus: same move as before"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 118.503,
+     "kind": "close",
+     "target": "A",
+     "move": "hold",
+     "hook": true
+    }
+   ],
+   "name": "Chorus"
+  },
+  {
+   "index": 7,
+   "t": 144.13,
+   "e": 173.18,
+   "kind": "bridge",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "C",
+     "facing": 0,
+     "travel": 1.739
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapWalk",
+      "until": 146.328,
+      "reason": "walk A -> C"
+     },
+     {
+      "clip": "DanceExpandedBallet",
+      "reason": "bridge: energy 0.23 for target 0.35"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 146.328,
+     "kind": "side",
+     "target": "A",
+     "move": "drift"
+    },
+    {
+     "t": 159.372,
+     "kind": "high",
+     "target": "A",
+     "move": "hold"
+    }
+   ],
+   "name": "Bridge"
+  },
+  {
+   "index": 8,
+   "t": 173.18,
+   "e": 204.04,
+   "kind": "chorus",
+   "blocking": {
+    "A": {
+     "from": "C",
+     "to": "A",
+     "facing": 0,
+     "travel": 1.739
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapWalk",
+      "until": 175.023,
+      "reason": "walk C -> A"
+     },
+     {
+      "clip": "MocapTwist",
+      "reason": "repeat chorus: same move as before"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 175.023,
+     "kind": "close",
+     "target": "A",
+     "move": "hold",
+     "hook": true
+    },
+    {
+     "t": 181.98,
+     "kind": "medium",
+     "target": "A",
+     "move": "orbit"
+    },
+    {
+     "t": 195.893,
+     "kind": "wide",
+     "target": "A",
+     "move": "orbit"
+    }
+   ],
+   "name": "Chorus"
+  },
+  {
+   "index": 9,
+   "t": 204.04,
+   "e": 226.327,
+   "kind": "outro",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "DanceExpandedBallet",
+      "until": 219.37,
+      "reason": "outro: energy 0.23 for target 0.30"
+     },
+     {
+      "clip": "MocapIdle",
+      "reason": "ending: pose/idle"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 204.588,
+     "kind": "medium",
+     "target": "A",
+     "move": "drift"
+    },
+    {
+     "t": 212.414,
+     "kind": "close",
+     "target": "A",
+     "move": "push"
+    }
+   ],
+   "name": "Outro"
+  }
+ ],
+ "bpm": 69.0013,
+ "offset": 0.2441
+}

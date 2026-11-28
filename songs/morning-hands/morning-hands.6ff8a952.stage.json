@@ -1,0 +1,410 @@
+{
+ "version": 1,
+ "songId": "morning-hands",
+ "performers": [
+  "A"
+ ],
+ "generator": "stage-suggest@1",
+ "stage": {
+  "marks": {
+   "A": [
+    0,
+    0.6
+   ],
+   "B": [
+    0,
+    -0.6
+   ],
+   "C": [
+    -1,
+    0
+   ],
+   "D": [
+    1,
+    0
+   ]
+  }
+ },
+ "sections": [
+  {
+   "index": 0,
+   "t": 0,
+   "e": 12.21,
+   "kind": "intro",
+   "blocking": {
+    "A": {
+     "from": "B",
+     "to": "A",
+     "facing": 0,
+     "travel": 1.895
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapWalk",
+      "until": 2.061,
+      "reason": "walk B -> A"
+     },
+     {
+      "clip": "DanceIdle",
+      "reason": "intro: energy 0.63 for target 0.40, tempo fits"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 0,
+     "kind": "wide",
+     "target": "A",
+     "move": "hold"
+    }
+   ],
+   "name": "Intro"
+  },
+  {
+   "index": 1,
+   "t": 12.21,
+   "e": 32.5,
+   "kind": "verse",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "DanceExpandedBreaking",
+      "until": 22.901,
+      "reason": "verse: energy 0.78 for target 0.55, tempo fits"
+     },
+     {
+      "clip": "DanceIdle",
+      "reason": "verse: energy 0.63 for target 0.55, tempo fits"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 12.797,
+     "kind": "medium",
+     "target": "A",
+     "move": "drift"
+    },
+    {
+     "t": 22.901,
+     "kind": "wide",
+     "target": "A",
+     "move": "orbit"
+    }
+   ],
+   "name": "Verse"
+  },
+  {
+   "index": 2,
+   "t": 32.5,
+   "e": 42.58,
+   "kind": "pre",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "DanceExpandedBreaking",
+      "reason": "pre: energy 0.78 for target 0.68, tempo fits"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 33.006,
+     "kind": "medium",
+     "target": "A",
+     "move": "push"
+    }
+   ],
+   "name": "Pre-Chorus"
+  },
+  {
+   "index": 3,
+   "t": 42.58,
+   "e": 65.37,
+   "kind": "chorus",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "DanceSalsaCapture",
+      "until": 55.74,
+      "reason": "chorus: energy 0.87 for target 0.92, tempo fits"
+     },
+     {
+      "clip": "MocapMacarena",
+      "reason": "chorus: energy 0.81 for target 0.92, tempo fits"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 43.11,
+     "kind": "close",
+     "target": "A",
+     "move": "hold",
+     "hook": true
+    },
+    {
+     "t": 48.162,
+     "kind": "medium",
+     "target": "A",
+     "move": "orbit"
+    },
+    {
+     "t": 58.266,
+     "kind": "wide",
+     "target": "A",
+     "move": "orbit"
+    }
+   ],
+   "name": "Chorus"
+  },
+  {
+   "index": 4,
+   "t": 65.37,
+   "e": 84.82,
+   "kind": "verse",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "DanceExpandedBreaking",
+      "reason": "repeat verse: same move as before"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 65.845,
+     "kind": "medium",
+     "target": "A",
+     "move": "drift"
+    },
+    {
+     "t": 75.949,
+     "kind": "wide",
+     "target": "A",
+     "move": "orbit"
+    }
+   ],
+   "name": "Verse"
+  },
+  {
+   "index": 5,
+   "t": 84.82,
+   "e": 95.28,
+   "kind": "pre",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "DanceIdle",
+      "reason": "pre: energy 0.63 for target 0.68, tempo fits"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 85.422,
+     "kind": "medium",
+     "target": "A",
+     "move": "push"
+    }
+   ],
+   "name": "Pre-Chorus"
+  },
+  {
+   "index": 6,
+   "t": 95.28,
+   "e": 116,
+   "kind": "chorus",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "DanceSalsaCapture",
+      "until": 105.63,
+      "reason": "repeat chorus: same move as before"
+     },
+     {
+      "clip": "MocapMacarena",
+      "reason": "chorus: energy 0.81 for target 0.92, tempo fits"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 95.526,
+     "kind": "close",
+     "target": "A",
+     "move": "hold",
+     "hook": true
+    },
+    {
+     "t": 100.578,
+     "kind": "medium",
+     "target": "A",
+     "move": "orbit"
+    },
+    {
+     "t": 110.682,
+     "kind": "wide",
+     "target": "A",
+     "move": "orbit"
+    }
+   ],
+   "name": "Chorus"
+  },
+  {
+   "index": 7,
+   "t": 116,
+   "e": 135.28,
+   "kind": "bridge",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "C",
+     "facing": 0,
+     "travel": 1.895
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapWalk",
+      "until": 118.261,
+      "reason": "walk A -> C"
+     },
+     {
+      "clip": "DanceIdle",
+      "reason": "bridge: energy 0.63 for target 0.35, tempo fits"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 118.261,
+     "kind": "side",
+     "target": "A",
+     "move": "drift"
+    }
+   ],
+   "name": "Bridge"
+  },
+  {
+   "index": 8,
+   "t": 135.28,
+   "e": 156.41,
+   "kind": "chorus",
+   "blocking": {
+    "A": {
+     "from": "C",
+     "to": "A",
+     "facing": 0,
+     "travel": 1.895
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapWalk",
+      "until": 137.206,
+      "reason": "walk C -> A"
+     },
+     {
+      "clip": "DanceSalsaCapture",
+      "reason": "repeat chorus: same move as before"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 137.206,
+     "kind": "close",
+     "target": "A",
+     "move": "hold",
+     "hook": true
+    },
+    {
+     "t": 142.258,
+     "kind": "medium",
+     "target": "A",
+     "move": "orbit"
+    }
+   ],
+   "name": "Chorus"
+  },
+  {
+   "index": 9,
+   "t": 156.41,
+   "e": 168.782,
+   "kind": "outro",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapIdle",
+      "reason": "ending: pose/idle"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 158.678,
+     "kind": "close",
+     "target": "A",
+     "move": "push"
+    }
+   ],
+   "name": "Outro"
+  }
+ ],
+ "bpm": 95.009,
+ "offset": 2.0612
+}

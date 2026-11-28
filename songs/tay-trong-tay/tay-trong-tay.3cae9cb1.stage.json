@@ -1,0 +1,317 @@
+{
+ "version": 1,
+ "songId": "tay-trong-tay",
+ "performers": [
+  "A"
+ ],
+ "generator": "stage-suggest@1",
+ "stage": {
+  "marks": {
+   "A": [
+    0,
+    0.6
+   ],
+   "B": [
+    0,
+    -0.6
+   ],
+   "C": [
+    -1,
+    0
+   ],
+   "D": [
+    1,
+    0
+   ]
+  }
+ },
+ "sections": [
+  {
+   "index": 0,
+   "t": 0,
+   "e": 27.79,
+   "kind": "intro",
+   "blocking": {
+    "A": {
+     "from": "B",
+     "to": "A",
+     "facing": 0,
+     "travel": 1.765
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapWalk",
+      "until": 2.366,
+      "reason": "walk B -> A"
+     },
+     {
+      "clip": "DanceExpandedBallet",
+      "reason": "intro: energy 0.23 for target 0.40"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 0,
+     "kind": "wide",
+     "target": "A",
+     "move": "hold"
+    }
+   ],
+   "name": "Intro"
+  },
+  {
+   "index": 1,
+   "t": 27.79,
+   "e": 42.9,
+   "kind": "verse",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "DanceExpandedBoxStep",
+      "reason": "verse: energy 0.73 for target 0.55"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 27.958,
+     "kind": "medium",
+     "target": "A",
+     "move": "drift"
+    }
+   ],
+   "name": "Verse"
+  },
+  {
+   "index": 2,
+   "t": 42.9,
+   "e": 60.85,
+   "kind": "chorus",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapTwist",
+      "reason": "chorus: energy 1.00 for target 0.92, tempo fits"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 42.96,
+     "kind": "close",
+     "target": "A",
+     "move": "hold",
+     "hook": true
+    },
+    {
+     "t": 50.02,
+     "kind": "medium",
+     "target": "A",
+     "move": "orbit"
+    }
+   ],
+   "name": "Chorus"
+  },
+  {
+   "index": 3,
+   "t": 60.85,
+   "e": 74.58,
+   "kind": "verse",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "DanceExpandedBoxStep",
+      "reason": "repeat verse: same move as before"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 61.492,
+     "kind": "medium",
+     "target": "A",
+     "move": "drift"
+    }
+   ],
+   "name": "Verse"
+  },
+  {
+   "index": 4,
+   "t": 74.58,
+   "e": 93.13,
+   "kind": "chorus",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapTwist",
+      "reason": "repeat chorus: same move as before"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 74.73,
+     "kind": "close",
+     "target": "A",
+     "move": "hold",
+     "hook": true
+    },
+    {
+     "t": 81.789,
+     "kind": "medium",
+     "target": "A",
+     "move": "orbit"
+    }
+   ],
+   "name": "Chorus"
+  },
+  {
+   "index": 5,
+   "t": 93.13,
+   "e": 108.2,
+   "kind": "bridge",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "C",
+     "facing": 0,
+     "travel": 1.765
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapWalk",
+      "until": 95.027,
+      "reason": "walk A -> C"
+     },
+     {
+      "clip": "DanceExpandedBallet",
+      "reason": "bridge: energy 0.23 for target 0.35"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 95.027,
+     "kind": "side",
+     "target": "A",
+     "move": "drift"
+    }
+   ],
+   "name": "Bridge"
+  },
+  {
+   "index": 6,
+   "t": 108.2,
+   "e": 139.98,
+   "kind": "chorus",
+   "blocking": {
+    "A": {
+     "from": "C",
+     "to": "A",
+     "facing": 0,
+     "travel": 1.765
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapWalk",
+      "until": 110.029,
+      "reason": "walk C -> A"
+     },
+     {
+      "clip": "MocapTwist",
+      "reason": "repeat chorus: same move as before"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 110.029,
+     "kind": "close",
+     "target": "A",
+     "move": "hold",
+     "hook": true
+    },
+    {
+     "t": 117.089,
+     "kind": "medium",
+     "target": "A",
+     "move": "orbit"
+    },
+    {
+     "t": 131.208,
+     "kind": "wide",
+     "target": "A",
+     "move": "orbit"
+    }
+   ],
+   "name": "Chorus"
+  },
+  {
+   "index": 7,
+   "t": 139.98,
+   "e": 146.211,
+   "kind": "outro",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapIdle",
+      "reason": "ending: pose/idle"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 140.033,
+     "kind": "medium",
+     "target": "A",
+     "move": "drift"
+    }
+   ],
+   "name": "Outro"
+  }
+ ],
+ "bpm": 67.9902,
+ "offset": 1.4838
+}

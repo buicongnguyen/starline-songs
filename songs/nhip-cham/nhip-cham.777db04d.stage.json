@@ -1,0 +1,266 @@
+{
+ "version": 1,
+ "songId": "nhip-cham",
+ "performers": [
+  "A"
+ ],
+ "generator": "stage-suggest@1",
+ "stage": {
+  "marks": {
+   "A": [
+    0,
+    0.6
+   ],
+   "B": [
+    0,
+    -0.6
+   ],
+   "C": [
+    -1,
+    0
+   ],
+   "D": [
+    1,
+    0
+   ]
+  }
+ },
+ "sections": [
+  {
+   "index": 0,
+   "t": 0,
+   "e": 25.41,
+   "kind": "intro",
+   "blocking": {
+    "A": {
+     "from": "B",
+     "to": "A",
+     "facing": 0,
+     "travel": 1.667
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapWalk",
+      "until": 1.893,
+      "reason": "walk B -> A"
+     },
+     {
+      "clip": "DanceExpandedBallet",
+      "reason": "intro: energy 0.23 for target 0.40, tempo fits"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 0,
+     "kind": "wide",
+     "target": "A",
+     "move": "hold"
+    }
+   ],
+   "name": "Intro"
+  },
+  {
+   "index": 1,
+   "t": 25.41,
+   "e": 48.63,
+   "kind": "verse",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "DanceYMCA",
+      "reason": "verse: energy 0.70 for target 0.55"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 26.058,
+     "kind": "medium",
+     "target": "A",
+     "move": "drift"
+    },
+    {
+     "t": 39.39,
+     "kind": "wide",
+     "target": "A",
+     "move": "orbit"
+    }
+   ],
+   "name": "Verse"
+  },
+  {
+   "index": 2,
+   "t": 48.63,
+   "e": 78.9,
+   "kind": "chorus",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapTwist",
+      "until": 66.055,
+      "reason": "chorus: energy 1.00 for target 0.92, tempo fits"
+     },
+     {
+      "clip": "DanceExpandedFlamenco",
+      "reason": "chorus: energy 0.94 for target 0.92"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 49.39,
+     "kind": "close",
+     "target": "A",
+     "move": "hold",
+     "hook": true
+    },
+    {
+     "t": 56.056,
+     "kind": "medium",
+     "target": "A",
+     "move": "orbit"
+    },
+    {
+     "t": 69.388,
+     "kind": "wide",
+     "target": "A",
+     "move": "orbit"
+    }
+   ],
+   "name": "Chorus"
+  },
+  {
+   "index": 3,
+   "t": 78.9,
+   "e": 103.4,
+   "kind": "verse",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "DanceYMCA",
+      "reason": "repeat verse: same move as before"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 79.387,
+     "kind": "medium",
+     "target": "A",
+     "move": "drift"
+    },
+    {
+     "t": 92.719,
+     "kind": "wide",
+     "target": "A",
+     "move": "orbit"
+    }
+   ],
+   "name": "Verse"
+  },
+  {
+   "index": 4,
+   "t": 103.4,
+   "e": 143.64,
+   "kind": "chorus",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapTwist",
+      "until": 123.55,
+      "reason": "repeat chorus: same move as before"
+     },
+     {
+      "clip": "DanceExpandedFlamenco",
+      "reason": "chorus: energy 0.94 for target 0.92"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 103.552,
+     "kind": "close",
+     "target": "A",
+     "move": "hold",
+     "hook": true
+    },
+    {
+     "t": 110.218,
+     "kind": "medium",
+     "target": "A",
+     "move": "orbit"
+    },
+    {
+     "t": 123.55,
+     "kind": "wide",
+     "target": "A",
+     "move": "orbit"
+    }
+   ],
+   "name": "Chorus"
+  },
+  {
+   "index": 5,
+   "t": 143.64,
+   "e": 148.548,
+   "kind": "outro",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapIdle",
+      "reason": "ending: pose/idle"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 144.382,
+     "kind": "medium",
+     "target": "A",
+     "move": "drift"
+    }
+   ],
+   "name": "Outro"
+  }
+ ],
+ "bpm": 72.0058,
+ "offset": 1.8934
+}

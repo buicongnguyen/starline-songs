@@ -1,0 +1,156 @@
+{
+ "version": 1,
+ "songId": "night-drive",
+ "performers": [
+  "A"
+ ],
+ "generator": "stage-suggest@1",
+ "stage": {
+  "marks": {
+   "A": [
+    0,
+    0.6
+   ],
+   "B": [
+    0,
+    -0.6
+   ],
+   "C": [
+    -1,
+    0
+   ],
+   "D": [
+    1,
+    0
+   ]
+  }
+ },
+ "sections": [
+  {
+   "index": 0,
+   "t": 0,
+   "e": 19.222,
+   "kind": "intro",
+   "blocking": {
+    "A": {
+     "from": "B",
+     "to": "A",
+     "facing": 0,
+     "travel": 1.8
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapWalk",
+      "until": 1.822,
+      "reason": "walk B -> A"
+     },
+     {
+      "clip": "DanceExpandedContemporary",
+      "reason": "intro: energy 0.33 for target 0.40, tempo fits"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 0,
+     "kind": "wide",
+     "target": "A",
+     "move": "hold"
+    }
+   ],
+   "name": "Intro"
+  },
+  {
+   "index": 1,
+   "t": 19.222,
+   "e": 57.62,
+   "kind": "other",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapMacarena",
+      "until": 38.421,
+      "reason": "other: energy 0.81 for target 0.55, tempo fits"
+     },
+     {
+      "clip": "DanceExpandedContemporary",
+      "reason": "other: energy 0.33 for target 0.55, tempo fits"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 19.222,
+     "kind": "wide",
+     "target": "A",
+     "move": "orbit"
+    },
+    {
+     "t": 28.821,
+     "kind": "medium",
+     "target": "A",
+     "move": "drift"
+    }
+   ],
+   "name": "Dance 1"
+  },
+  {
+   "index": 2,
+   "t": 57.62,
+   "e": 86.419,
+   "kind": "outro",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapMacarena",
+      "until": 81.619,
+      "reason": "outro: energy 0.81 for target 0.30, tempo fits"
+     },
+     {
+      "clip": "MocapIdle",
+      "reason": "ending: pose/idle"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 58.22,
+     "kind": "wide",
+     "target": "A",
+     "move": "orbit"
+    },
+    {
+     "t": 67.22,
+     "kind": "medium",
+     "target": "A",
+     "move": "drift"
+    },
+    {
+     "t": 76.82,
+     "kind": "close",
+     "target": "A",
+     "move": "push"
+    }
+   ],
+   "name": "Outro"
+  }
+ ],
+ "bpm": 100.0035,
+ "offset": 0.0222
+}

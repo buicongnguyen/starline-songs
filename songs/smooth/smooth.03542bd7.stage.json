@@ -1,0 +1,150 @@
+{
+ "version": 1,
+ "songId": "smooth",
+ "performers": [
+  "A"
+ ],
+ "generator": "stage-suggest@1",
+ "stage": {
+  "marks": {
+   "A": [
+    0,
+    0.6
+   ],
+   "B": [
+    0,
+    -0.6
+   ],
+   "C": [
+    -1,
+    0
+   ],
+   "D": [
+    1,
+    0
+   ]
+  }
+ },
+ "sections": [
+  {
+   "index": 0,
+   "t": 0,
+   "e": 22.616,
+   "kind": "intro",
+   "blocking": {
+    "A": {
+     "from": "B",
+     "to": "A",
+     "facing": 0,
+     "travel": 2.118
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapWalk",
+      "until": 2.146,
+      "reason": "walk B -> A"
+     },
+     {
+      "clip": "DanceIdle",
+      "reason": "intro: energy 0.63 for target 0.40, tempo fits"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 0,
+     "kind": "wide",
+     "target": "A",
+     "move": "hold"
+    }
+   ],
+   "name": "Intro"
+  },
+  {
+   "index": 1,
+   "t": 22.616,
+   "e": 67.792,
+   "kind": "other",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "DanceYMCA",
+      "until": 45.204,
+      "reason": "other: energy 0.70 for target 0.55, tempo fits"
+     },
+     {
+      "clip": "DanceIdle",
+      "reason": "other: energy 0.63 for target 0.55, tempo fits"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 22.616,
+     "kind": "wide",
+     "target": "A",
+     "move": "orbit"
+    },
+    {
+     "t": 33.91,
+     "kind": "medium",
+     "target": "A",
+     "move": "drift"
+    }
+   ],
+   "name": "Dance 1"
+  },
+  {
+   "index": 2,
+   "t": 67.792,
+   "e": 90.379,
+   "kind": "outro",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "DanceYMCA",
+      "until": 84.732,
+      "reason": "outro: energy 0.70 for target 0.30, tempo fits"
+     },
+     {
+      "clip": "MocapIdle",
+      "reason": "ending: pose/idle"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 67.792,
+     "kind": "wide",
+     "target": "A",
+     "move": "orbit"
+    },
+    {
+     "t": 79.086,
+     "kind": "close",
+     "target": "A",
+     "move": "push"
+    }
+   ],
+   "name": "Outro"
+  }
+ ],
+ "bpm": 85.0014,
+ "offset": 0.028
+}

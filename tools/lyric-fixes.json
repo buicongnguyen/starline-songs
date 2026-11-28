@@ -1,0 +1,264 @@
+{
+ "note": "Word times that replace a song's carried lyrics.json where its alignment failed. tools/build.py publish applies them (line index -> [word, t, e] ...), then checks every line.",
+ "byeolkkaji-jarana": {
+  "why": "Verse 2 and pre-chorus 2: the studio's alignment stretched 'jara' over 5 s and collapsed two lines to 0 s at 84.93. Re-timed from Whisper small word times (66-90 s) inside the vocal stem's voiced runs (70.32-84.08, 84.96-88.76).",
+  "lines": {
+   "11": [
+    [
+     "문틀에",
+     70.32,
+     71.2
+    ],
+    [
+     "남은",
+     71.2,
+     72.12
+    ],
+    [
+     "줄",
+     72.12,
+     72.54
+    ]
+   ],
+   "12": [
+    [
+     "어릴",
+     72.54,
+     74.0
+    ],
+    [
+     "적",
+     74.0,
+     74.22
+    ],
+    [
+     "내",
+     74.22,
+     74.48
+    ],
+    [
+     "키야",
+     74.48,
+     75.14
+    ]
+   ],
+   "13": [
+    [
+     "지금도",
+     75.14,
+     76.08
+    ],
+    [
+     "나는",
+     76.08,
+     76.8
+    ],
+    [
+     "자라",
+     76.8,
+     78.16
+    ]
+   ],
+   "14": [
+    [
+     "날마다",
+     78.16,
+     79.16
+    ],
+    [
+     "배우며",
+     79.16,
+     79.98
+    ]
+   ],
+   "15": [
+    [
+     "숨이",
+     80.38,
+     81.08
+    ],
+    [
+     "조금",
+     81.08,
+     81.9
+    ],
+    [
+     "차올라도",
+     81.9,
+     84.08
+    ]
+   ],
+   "16": [
+    [
+     "웃으며",
+     84.96,
+     86.06
+    ],
+    [
+     "가면",
+     86.06,
+     87.08
+    ],
+    [
+     "돼",
+     87.08,
+     88.4
+    ]
+   ]
+  }
+ },
+ "golmok-kkeut-chingu": {
+  "why": "Bridge: the studio's alignment collapsed 'eonjerado dallyeogalge' to 0 s at 105.36 and stretched 'neoui' over 3.7 s. The vocal stem sings 105.4-109.1 (the line's 7 syllables) and 109.9-114.8 ('neoui gyeoteuro', held); re-timed into those runs, 'gyeoteuro' kept where the alignment had it.",
+  "lines": {
+   "22": [
+    [
+     "언제라도",
+     105.36,
+     107.3
+    ],
+    [
+     "달려갈게",
+     107.3,
+     109.08
+    ]
+   ],
+   "23": [
+    [
+     "너의",
+     109.92,
+     110.32
+    ],
+    [
+     "곁으로",
+     110.32,
+     111.2
+    ]
+   ]
+  }
+ },
+ "soft-rain-afternoon": {
+  "why": "Final chorus and outro: the studio's alignment put the chorus's first line in the bridge's tail (112.8 s), squeezed the next three into 2 s and stretched the outro line over 19 s. The vocal stem rests 113.2-126.3 and sings the chorus 126.3-138.8 and the outro 140.0-142.9; re-timed from Whisper small word times inside those runs (the hum at 146.9-150.0 has no lyric line).",
+  "lines": {
+   "24": [
+    [
+     "Soft",
+     126.32,
+     126.8
+    ],
+    [
+     "rain",
+     126.8,
+     127.94
+    ],
+    [
+     "afternoon",
+     127.94,
+     128.98
+    ]
+   ],
+   "25": [
+    [
+     "Humming",
+     130.0,
+     130.54
+    ],
+    [
+     "a",
+     130.54,
+     130.78
+    ],
+    [
+     "quiet",
+     130.78,
+     131.26
+    ],
+    [
+     "tune",
+     131.26,
+     131.8
+    ]
+   ],
+   "26": [
+    [
+     "Every",
+     131.8,
+     132.9
+    ],
+    [
+     "drop",
+     132.9,
+     133.46
+    ],
+    [
+     "says",
+     133.46,
+     133.98
+    ],
+    [
+     "take",
+     133.98,
+     134.5
+    ],
+    [
+     "it",
+     134.5,
+     134.72
+    ],
+    [
+     "slow",
+     134.72,
+     135.48
+    ]
+   ],
+   "27": [
+    [
+     "Rest",
+     136.8,
+     137.14
+    ],
+    [
+     "is",
+     137.14,
+     137.46
+    ],
+    [
+     "a",
+     137.46,
+     137.6
+    ],
+    [
+     "gift",
+     137.6,
+     137.9
+    ],
+    [
+     "for",
+     137.9,
+     138.32
+    ],
+    [
+     "you",
+     138.32,
+     138.8
+    ]
+   ],
+   "28": [
+    [
+     "Soft",
+     140.04,
+     140.58
+    ],
+    [
+     "rain",
+     140.58,
+     141.54
+    ],
+    [
+     "afternoon",
+     141.54,
+     142.92
+    ]
+   ]
+  }
+ }
+}

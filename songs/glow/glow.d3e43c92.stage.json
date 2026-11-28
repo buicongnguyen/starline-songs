@@ -1,0 +1,180 @@
+{
+ "version": 1,
+ "songId": "glow",
+ "performers": [
+  "A"
+ ],
+ "generator": "stage-suggest@1",
+ "stage": {
+  "marks": {
+   "A": [
+    0,
+    0.6
+   ],
+   "B": [
+    0,
+    -0.6
+   ],
+   "C": [
+    -1,
+    0
+   ],
+   "D": [
+    1,
+    0
+   ]
+  }
+ },
+ "sections": [
+  {
+   "index": 0,
+   "t": 0,
+   "e": 15.531,
+   "kind": "intro",
+   "blocking": {
+    "A": {
+     "from": "B",
+     "to": "A",
+     "facing": 0,
+     "travel": 1.935
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapWalk",
+      "until": 1.982,
+      "reason": "walk B -> A"
+     },
+     {
+      "clip": "DanceExpandedBoxStep",
+      "reason": "intro: energy 0.73 for target 0.40, tempo fits"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 0,
+     "kind": "wide",
+     "target": "A",
+     "move": "hold"
+    }
+   ],
+   "name": "Intro"
+  },
+  {
+   "index": 1,
+   "t": 15.531,
+   "e": 46.499,
+   "kind": "other",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "DanceExpandedTango",
+      "until": 31.015,
+      "reason": "other: energy 0.73 for target 0.55, tempo fits"
+     },
+     {
+      "clip": "DanceExpandedBoxStep",
+      "reason": "other: energy 0.73 for target 0.55, tempo fits"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 15.531,
+     "kind": "wide",
+     "target": "A",
+     "move": "orbit"
+    },
+    {
+     "t": 23.273,
+     "kind": "medium",
+     "target": "A",
+     "move": "drift"
+    }
+   ],
+   "name": "Dance 1"
+  },
+  {
+   "index": 2,
+   "t": 46.499,
+   "e": 77.467,
+   "kind": "other",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "DanceExpandedTango",
+      "until": 61.983,
+      "reason": "repeat other: same move as before"
+     },
+     {
+      "clip": "DanceExpandedBoxStep",
+      "reason": "other: energy 0.73 for target 0.55, tempo fits"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 46.499,
+     "kind": "wide",
+     "target": "A",
+     "move": "orbit"
+    },
+    {
+     "t": 54.241,
+     "kind": "medium",
+     "target": "A",
+     "move": "drift"
+    }
+   ],
+   "name": "Dance 2"
+  },
+  {
+   "index": 3,
+   "t": 77.467,
+   "e": 85.209,
+   "kind": "outro",
+   "blocking": {
+    "A": {
+     "from": "A",
+     "to": "A",
+     "facing": 0
+    }
+   },
+   "moves": {
+    "A": [
+     {
+      "clip": "MocapIdle",
+      "reason": "ending: pose/idle"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "t": 77.467,
+     "kind": "close",
+     "target": "A",
+     "move": "push"
+    }
+   ],
+   "name": "Outro"
+  }
+ ],
+ "bpm": 123.9996,
+ "offset": 0.0469
+}

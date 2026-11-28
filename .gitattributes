@@ -1,0 +1,3 @@
+# The song files are served byte for byte (their names carry a hash of their bytes): no line-ending conversion.
+songs/** -text
+index.json -text

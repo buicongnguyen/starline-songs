@@ -1,0 +1,52 @@
+# © 2026 Bui Cong Nguyen · solluxlabs.com
+# Push to main: check the catalog against songs/, then publish the site (index.html, index.json, songs/) to GitHub Pages.
+name: Deploy To GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check the catalog
+        run: python3 tools/check.py
+
+      - name: Site folder (the tools stay out)
+        run: |
+          mkdir _site
+          cp -r index.html index.json songs LICENSE README.md .nojekyll _site/
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy To GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,60 @@
+<!doctype html>
+<!-- © 2026 Bui Cong Nguyen · solluxlabs.com -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starline Songs</title>
+<meta name="description" content="The song library of Starline: original songs made with ACE-Step 1.5, with their beat grids, lyric timings and mouth curves.">
+<style>
+:root{--bg:#fbf7f0;--card:#fff;--ink:#2b2135;--soft:#6c5f78;--line:#e6dccf;--accent:#5b3fa0;--chip:#efe6fa}
+@media (prefers-color-scheme:dark){:root{--bg:#141019;--card:#1f1a27;--ink:#f1ecf7;--soft:#b3a8c2;--line:#342c40;--accent:#c7b2ff;--chip:#2d2540}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 40px}
+h1{margin:0 0 4px;font-size:28px}
+.lead{margin:0 0 20px;color:var(--soft)}
+h2{margin:28px 0 10px;font-size:18px}
+.song{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 10px}
+.top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px}
+.title{font-weight:650}
+.chip{font-size:12px;padding:2px 8px;border-radius:10px;background:var(--chip);color:var(--accent)}
+.meta{color:var(--soft);font-size:13px;margin:2px 0 8px}
+audio{width:100%;height:36px}
+footer{margin-top:32px;color:var(--soft);font-size:13px;border-top:1px solid var(--line);padding-top:12px}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+<h1>Starline Songs</h1>
+<p class="lead">Original songs for <a href="https://buicongnguyen.github.io/3D_game_scene/">Starline</a>'s Sing &amp; Play, with their beat grids, lyric timings and mouth curves. The game reads <a href="index.json">index.json</a>.</p>
+<div id="list"><p class="meta">Loading the catalog…</p></div>
+<footer>© 2026 Bui Cong Nguyen · <a href="https://solluxlabs.com">solluxlabs.com</a> · All rights reserved · Music made with ACE-Step 1.5</footer>
+</main>
+<script>
+const LANG = { en: 'English', vi: 'Tiếng Việt', ko: '한국어' };
+const GROUPS = [['Dance songs', e => e.kind === 'song' && !e.instrumental && e.dance], ['Slow songs', e => e.kind === 'song' && !e.instrumental && !e.dance],
+  ['Instrumentals (dance only)', e => e.kind === 'song' && e.instrumental], ['Loops', e => e.kind !== 'song']];
+const mmss = s => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
+const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text !== undefined) n.textContent = text; return n; };
+fetch('index.json').then(r => r.json()).then(idx => {
+  const list = document.getElementById('list'); list.textContent = '';
+  for (const [name, ok] of GROUPS) {
+    const rows = idx.songs.filter(ok); if (!rows.length) continue;
+    list.appendChild(el('h2', '', `${name} (${rows.length})`));
+    for (const e of rows) {
+      const card = el('div', 'song'), top = el('div', 'top');
+      top.appendChild(el('span', 'title', e.title));
+      if (e.lang) top.appendChild(el('span', 'chip', LANG[e.lang] || e.lang));
+      if (e.variantOf) top.appendChild(el('span', 'chip', 'another arrangement'));
+      card.appendChild(top);
+      card.appendChild(el('div', 'meta', [`${Math.round(e.bpm)} bpm`, mmss(e.duration), `${(e.bytes / 1e6).toFixed(1)} MB`, e.mood, e.description].filter(Boolean).join(' · ')));
+      const a = el('audio'); a.controls = true; a.preload = 'none'; a.src = e.base + e.files.audio; card.appendChild(a);
+      list.appendChild(card);
+    }
+  }
+}).catch(() => { document.getElementById('list').textContent = 'The catalog could not be loaded.'; });
+</script>
+</body>
+</html>
