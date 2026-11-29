@@ -33,33 +33,36 @@ def _level(seg, ref, under):
     return seg * (np.sqrt(np.mean(ref ** 2)) * 10 ** (-under / 20) / (np.sqrt(np.mean(seg ** 2)) + 1e-9))
 
 
-def _read(r, what):
-    x, sr = audio.read(files.check_ref(r, what)); return x, sr
+def _read(r, what, sr=None):
+    """A join input's samples (path + sha256 checked); with sr: stops when its rate differs (a clip at another rate would
+    play at the wrong speed and pitch)."""
+    x, s = audio.read(files.check_ref(r, what))
+    if sr is not None and s != sr: raise SystemExit(f"{what}: {r['path']} is {s} Hz, the take {sr} Hz (resample the render first)")
+    return x, s
 
 
 def splice(cur, sr, step):
-    head, s1 = _read(step["head"], "splice head")
-    base = cur if step.get("base") in (None, "take") else _read(step["base"], "splice base")[0]
+    head, _ = _read(step["head"], "splice head", sr)
+    base = cur if step.get("base") in (None, "take") else _read(step["base"], "splice base", sr)[0]
     J, p = int(step["joinSample"]), int(step["padSamples"])
-    if s1 != sr: raise SystemExit("splice: sample rates differ")
     if float(np.abs(head[p + J:p + J + int(2 * sr)] - base[J:J + int(2 * sr)]).max()) != 0.0:   # (ACE's own splice back to its source)
         raise SystemExit("splice: the render does not equal the base after the join point (wrong padSamples?)")
     if step.get("crossfadeTo"):
-        to, _ = _read(step["crossfadeTo"], "splice crossfade target"); X = int(step["crossfadeTo"]["seconds"] * sr)
+        to, _ = _read(step["crossfadeTo"], "splice crossfade target", sr); X = int(step["crossfadeTo"]["seconds"] * sr)
         r = np.linspace(0, 1, X, dtype=np.float32)[:, None]
         return np.concatenate([head[:p + J], head[p + J:p + J + X] * (1 - r) + to[J:J + X] * r, to[J + X:]]).astype(np.float32)
     return np.concatenate([head[:p + J], base[J:]]).astype(np.float32)
 
 
 def prepend(cur, sr, step):
-    clip, _ = _read(step["clip"], "prepend clip"); bar = 4 * 60 / step["bpm"]
+    clip, _ = _read(step["clip"], "prepend clip", sr); bar = 4 * 60 / step["bpm"]
     w = clip[: int(step["seconds"] * sr)]
     w = _level(w, cur[: int(step["levelRefBars"] * bar * sr)], step["underDb"]) * _env(len(w), sr, step["fadeInS"], step["fadeOutS"])
     return np.concatenate([w, cur]).astype(np.float32)
 
 
 def overlay_end(cur, sr, step):
-    clip, _ = _read(step["clip"], "overlay clip"); bar = 4 * 60 / step["bpm"]
+    clip, _ = _read(step["clip"], "overlay clip", sr); bar = 4 * 60 / step["bpm"]
     wt = clip[: int(round(step["bars"] * bar * sr))]
     wt = _level(wt, cur[-int(step["levelRefBars"] * bar * sr):], step["underDb"]) * _env(len(wt), sr, step["fadeInS"], step["fadeOutS"])
     ov = int(round(step["overlapBars"] * bar * sr))

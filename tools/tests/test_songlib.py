@@ -128,6 +128,15 @@ class Joins(unittest.TestCase):
         finally:
             shutil.rmtree(d)
 
+    def test_clip_at_another_rate_stops(self):
+        d = tmpdir()
+        try:
+            p = os.path.join(d, "clip44.wav"); audio.write_float(p, np.zeros((44100, 2), np.float32), 44100)
+            with self.assertRaises(SystemExit):
+                joins.apply(song(secs=3.0), 48000, [dict(op="prepend", clip=files.ref(p, root_names=False), seconds=0.5, levelRefBars=1, underDb=4.0, fadeInS=0.05, fadeOutS=0.1, bpm=120)])
+        finally:
+            shutil.rmtree(d)
+
 
 class Publish(unittest.TestCase):
     def setUp(self):
