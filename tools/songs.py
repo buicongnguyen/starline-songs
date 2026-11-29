@@ -86,7 +86,7 @@ def cmd_keep_masters(a):
         if not os.path.exists(src): print(sid, "SOURCE GONE", r["source"]["path"]); continue
         os.makedirs(os.path.dirname(dst), exist_ok=True); shutil.copyfile(src, dst)
         if files.sha256(dst) != r["source"]["sha256"]: os.remove(dst); sys.exit(f"{sid}: copy differs")
-        r["source"]["store"] = config.unresolve(dst); recipe.save(r); print(sid, "->", config.unresolve(dst))
+        print(sid, "->", config.unresolve(dst))   # (named by its hash: recipe.store_path finds it, the recipe stays as it is)
 
 
 def cmd_encode(a):

@@ -9,7 +9,7 @@
   take            the generation: model, label, seed, plan, caption, bpm, key, duration, log, audio {path, sha256}
   joins           steps from the take to the lossless master (joins.py), each with its input files {path, sha256}
   source          the lossless master the encode starts from: {path, sha256, pcmSha256, sampleRate, frames, format}
-                  (= the take itself when there are no joins); store: its copy in {masters} (songs.py keep-masters)
+                  (= the take itself when there are no joins); its copy in {masters}/<id>/<id>.<sha12>.wav (keep-masters)
   master          {preset}: tools/pipeline.json preset of the current version
   encode          {comment}: the .m4a's comment tag (part of its bytes)
   timing          where lyrics / mouth / beats / stage come from: {"from": "published"} (the current version's files: a

@@ -80,8 +80,8 @@ every song re-built with it: make a new name instead.
   (`audio`: path + sha256).
 - `joins`: the steps from the take to the lossless master (whistle / instrument intros and outros on whole bars, repaint
   splices), each with its input files (path + sha256) and settings (`tools/songlib/joins.py`).
-- `source`: **the lossless master the encode starts from** (path, sha256, pcmSha256 of its samples, rate, frames);
-  `store`: its copy in the masters store.
+- `source`: **the lossless master the encode starts from** (path, sha256, pcmSha256 of its samples, rate, frames); its
+  copy in the masters store is `{masters}/<id>/<id>.<first 12 hex of sha256>.wav`.
 - `master` (preset), `encode` (the comment tag, part of the file's bytes), `timing` (where lyrics / mouth / beats come
   from: `{"from": "published"}` keeps the current version's files), `history` (every published version: ver, date,
   preset, audio sha256, LUFS, true peak).
