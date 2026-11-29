@@ -1,0 +1,18 @@
+{
+  "name": "Starline Songs",
+  "short_name": "Starline",
+  "description": "Original songs from Starline: play them all, shuffle, keep your favourites, sing along with the lyrics.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#120e1f",
+  "theme_color": "#22125a",
+  "lang": "en",
+  "categories": ["music", "entertainment"],
+  "icons": [
+    { "src": "player/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "player/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "player/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

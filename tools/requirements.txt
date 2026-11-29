@@ -10,3 +10,5 @@ imageio-ffmpeg==0.6.0   # bundles ffmpeg 7.1 (tools/pipeline.json encode.ffmpeg)
 torch==2.7.1
 demucs==4.1.0
 librosa==1.0.0
+# player icons only (tools/player_icons.py):
+pillow

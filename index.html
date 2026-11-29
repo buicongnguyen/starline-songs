@@ -3,58 +3,112 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Starline Songs</title>
-<meta name="description" content="The song library of Starline: original songs made with ACE-Step 1.5, with their beat grids, lyric timings and mouth curves.">
-<style>
-:root{--bg:#fbf7f0;--card:#fff;--ink:#2b2135;--soft:#6c5f78;--line:#e6dccf;--accent:#5b3fa0;--chip:#efe6fa}
-@media (prefers-color-scheme:dark){:root{--bg:#141019;--card:#1f1a27;--ink:#f1ecf7;--soft:#b3a8c2;--line:#342c40;--accent:#c7b2ff;--chip:#2d2540}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:860px;margin:0 auto;padding:28px 16px 40px}
-h1{margin:0 0 4px;font-size:28px}
-.lead{margin:0 0 20px;color:var(--soft)}
-h2{margin:28px 0 10px;font-size:18px}
-.song{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 10px}
-.top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px}
-.title{font-weight:650}
-.chip{font-size:12px;padding:2px 8px;border-radius:10px;background:var(--chip);color:var(--accent)}
-.meta{color:var(--soft);font-size:13px;margin:2px 0 8px}
-audio{width:100%;height:36px}
-footer{margin-top:32px;color:var(--soft);font-size:13px;border-top:1px solid var(--line);padding-top:12px}
-a{color:var(--accent)}
-</style>
+<meta name="description" content="The song library of Starline: original songs made with ACE-Step 1.5. Play them all, shuffle, keep your favourites, sing along with the lyrics.">
+<meta name="theme-color" content="#fbf7f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#120e1f" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Starline">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="player/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="player/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="player/style.css">
 </head>
 <body>
-<main>
-<h1>Starline Songs</h1>
-<p class="lead">Original songs for <a href="https://buicongnguyen.github.io/3D_game_scene/">Starline</a>'s Sing &amp; Play, with their beat grids, lyric timings and mouth curves. The game reads <a href="index.json">index.json</a>.</p>
-<div id="list"><p class="meta">Loading the catalog…</p></div>
-<footer>© 2026 Bui Cong Nguyen · <a href="https://solluxlabs.com">solluxlabs.com</a> · All rights reserved · Music made with ACE-Step 1.5</footer>
+<main id="top">
+  <header class="head">
+    <div class="brand">
+      <img class="logo" src="player/icons/icon-192.png" alt="" width="52" height="52">
+      <div>
+        <h1>Starline Songs</h1>
+        <p class="lead">Original songs for <a href="https://buicongnguyen.github.io/3D_game_scene/">Starline</a>'s Sing &amp; Play. Play them all, shuffle, keep your favourites.</p>
+      </div>
+    </div>
+    <div class="hero">
+      <button id="playAll" class="play-all" type="button" disabled>
+        <svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.9l10.6-6.8a1 1 0 0 0 0-1.7L9.5 4.3A1 1 0 0 0 8 5.2z"/></svg>
+        <span class="pa-text"><span class="pa-label">Play all</span><span id="playAllSub" class="pa-sub">Loading the songs…</span></span>
+      </button>
+      <button class="toggle" type="button" aria-pressed="false" data-act="shuffle">
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 4h4v4M20 4l-6.5 6.5M4 20l6-6M16 20h4v-4M20 20 4 4"/></svg>
+        <span>Shuffle</span>
+      </button>
+      <button class="toggle rp" type="button" aria-pressed="true" data-act="repeat">
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 2l3 3-3 3M4 11V9a4 4 0 0 1 4-4h12M7 22l-3-3 3-3M20 13v2a4 4 0 0 1-4 4H4"/></svg>
+        <span class="rp-label">Repeat all</span>
+      </button>
+    </div>
+    <nav id="tabs" class="tabs" aria-label="Song lists"></nav>
+  </header>
+
+  <ol id="list" class="list"><li class="empty">Loading the catalog…</li></ol>
+
+  <footer class="foot">
+    <p><strong>Starline songs</strong> · © 2026 Bui Cong Nguyen · <a href="https://solluxlabs.com">solluxlabs.com</a></p>
+    <p>© 2026 Bui Cong Nguyen · solluxlabs.com · All rights reserved · Music made with ACE-Step 1.5</p>
+    <p id="credit" class="small"></p>
+    <p class="small">Every song keeps its beat grid, lyric timings and mouth curves for the game, which reads <a href="index.json">index.json</a>.</p>
+  </footer>
 </main>
-<script>
-const LANG = { en: 'English', vi: 'Tiếng Việt', ko: '한국어' };
-const GROUPS = [['Dance songs', e => e.kind === 'song' && !e.instrumental && e.dance], ['Slow songs', e => e.kind === 'song' && !e.instrumental && !e.dance],
-  ['Instrumentals (dance only)', e => e.kind === 'song' && e.instrumental], ['Loops', e => e.kind !== 'song']];
-const mmss = s => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
-const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text !== undefined) n.textContent = text; return n; };
-fetch('index.json').then(r => r.json()).then(idx => {
-  const list = document.getElementById('list'); list.textContent = '';
-  for (const [name, ok] of GROUPS) {
-    const rows = idx.songs.filter(ok); if (!rows.length) continue;
-    list.appendChild(el('h2', '', `${name} (${rows.length})`));
-    for (const e of rows) {
-      const card = el('div', 'song'), top = el('div', 'top');
-      top.appendChild(el('span', 'title', e.title));
-      if (e.lang) top.appendChild(el('span', 'chip', LANG[e.lang] || e.lang));
-      if (e.variantOf) top.appendChild(el('span', 'chip', 'another arrangement'));
-      card.appendChild(top);
-      card.appendChild(el('div', 'meta', [`${Math.round(e.bpm)} bpm`, mmss(e.duration), `${(e.bytes / 1e6).toFixed(1)} MB`, e.mood, e.description].filter(Boolean).join(' · ')));
-      const a = el('audio'); a.controls = true; a.preload = 'none'; a.src = e.base + e.files.audio; card.appendChild(a);
-      list.appendChild(card);
-    }
-  }
-}).catch(() => { document.getElementById('list').textContent = 'The catalog could not be loaded.'; });
-</script>
+
+<section id="player" class="player" aria-label="Player" hidden>
+  <div id="lyrics" class="lyrics" hidden>
+    <div class="ly-head"><span class="ly-title">Lyrics</span><span id="lyNote" class="ly-note"></span></div>
+    <ol id="lyLines" class="ly-lines"></ol>
+  </div>
+  <div class="bar">
+    <div class="now">
+      <span id="npCover" class="cover big" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.6 6.3 6.8.5-5.2 4.4 1.6 6.6L12 16.8l-5.8 3.5 1.6-6.6-5.2-4.4 6.8-.5z"/></svg></span>
+      <div class="np-text">
+        <div id="npTitle" class="np-title">—</div>
+        <div id="npSub" class="np-sub">Starline · Bui Cong Nguyen</div>
+      </div>
+      <button id="npFav" class="icon-btn fav" type="button" aria-pressed="false" aria-label="Favourite">
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.6-4.6-9.2-9.3C1.6 7.4 4 4.2 7.3 4.2c2 0 3.6 1.1 4.7 2.8 1.1-1.7 2.7-2.8 4.7-2.8 3.3 0 5.7 3.2 4.5 6.8-1.6 4.7-9.2 9.3-9.2 9.3z"/></svg>
+      </button>
+      <button id="lyBtn" class="icon-btn text-btn" type="button" aria-pressed="false" aria-controls="lyrics">
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 11h11M4 16h8M17 20.5V14l3.5-1"/></svg>
+        <span>Lyrics</span>
+      </button>
+    </div>
+    <div class="seek">
+      <span id="tCur" class="time">0:00</span>
+      <input id="seek" class="range" type="range" min="0" max="100" step="0.1" value="0" aria-label="Seek">
+      <span id="tDur" class="time">0:00</span>
+    </div>
+    <div class="ctrls">
+      <button class="icon-btn toggle-sm" type="button" data-act="shuffle" aria-pressed="false" aria-label="Shuffle">
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 4h4v4M20 4l-6.5 6.5M4 20l6-6M16 20h4v-4M20 20 4 4"/></svg>
+      </button>
+      <button id="prevBtn" class="icon-btn" type="button" aria-label="Previous song">
+        <svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2v14H6zM19 5.9v12.2a.9.9 0 0 1-1.4.8L9.4 12.8a1 1 0 0 1 0-1.6l8.2-6.1a.9.9 0 0 1 1.4.8z"/></svg>
+      </button>
+      <button id="ppBtn" class="pp" type="button" aria-label="Play">
+        <svg class="i fill ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.9l10.6-6.8a1 1 0 0 0 0-1.7L9.5 4.3A1 1 0 0 0 8 5.2z"/></svg>
+        <svg class="i fill ic-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4.5h3.6v15H6.5zM13.9 4.5h3.6v15h-3.6z"/></svg>
+      </button>
+      <button id="nextBtn" class="icon-btn" type="button" aria-label="Next song">
+        <svg class="i fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 5h2v14h-2zM5 5.9v12.2a.9.9 0 0 0 1.4.8l8.2-6.1a1 1 0 0 0 0-1.6L6.4 5.1A.9.9 0 0 0 5 5.9z"/></svg>
+      </button>
+      <button class="icon-btn toggle-sm rp" type="button" data-act="repeat" aria-pressed="true" aria-label="Repeat all">
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 2l3 3-3 3M4 11V9a4 4 0 0 1 4-4h12M7 22l-3-3 3-3M20 13v2a4 4 0 0 1-4 4H4"/></svg>
+        <span class="rp-one" aria-hidden="true">1</span>
+      </button>
+      <label class="vol" title="Volume">
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4zM15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>
+        <input id="vol" class="range" type="range" min="0" max="1" step="0.01" value="1" aria-label="Volume">
+      </label>
+    </div>
+  </div>
+</section>
+
+<div id="toast" class="toast" role="status" hidden></div>
+<audio id="audio" preload="auto"></audio>
+<noscript><p class="empty">The player needs JavaScript. The songs are listed in <a href="index.json">index.json</a>.</p></noscript>
+<script src="player/app.js" defer></script>
 </body>
 </html>

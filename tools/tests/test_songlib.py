@@ -186,6 +186,24 @@ class Check(unittest.TestCase):
         finally:
             shutil.rmtree(d)
 
+    def test_site_files(self):
+        self.assertEqual(check.site(), [])  # the repo's own player page
+        d = tmpdir()
+        try:
+            for f in check.SITE: os.makedirs(os.path.dirname(os.path.join(d, f)), exist_ok=True)
+            for f in ("player/app.js", "player/style.css"): open(os.path.join(d, f), "w").close()
+            with open(os.path.join(d, "index.html"), "w") as f: f.write('<link href="player/style.css"><img src="player/gone.png"><a href="https://x.y/">x</a>')
+            with open(os.path.join(d, "sw.js"), "w") as f: f.write("const SHELL = [\n  './',\n  'player/app.js',\n  'player/art/missing.jpg',\n];")
+            files.write_json(os.path.join(d, "manifest.webmanifest"), {"icons": [{"src": "player/icons/i.png"}]})
+            os.makedirs(os.path.join(d, ".github", "workflows"))
+            with open(os.path.join(d, ".github", "workflows", "pages.yml"), "w") as f: f.write("cp -r index.html sw.js manifest.webmanifest _site/")
+            bad = check.site(d)
+            for want in ("player/gone.png", "player/art/missing.jpg", "player/icons/i.png", "does not copy player"):
+                self.assertTrue(any(want in b for b in bad), (want, bad))
+            self.assertFalse(any("x.y" in b for b in bad), bad)
+        finally:
+            shutil.rmtree(d)
+
 
 if __name__ == "__main__":
     unittest.main()

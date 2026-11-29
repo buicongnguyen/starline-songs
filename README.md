@@ -7,6 +7,9 @@ ACE-Step 1.5, each with its beat grid, lyric timings and mouth curves. GitHub Pa
 **https://buicongnguyen.github.io/starline-songs/**, the game's own origin, so the game reads it like its own files
 (Web Audio and video recording take the sound as they do for a built-in song).
 
+The same address is also a **music player** for people: Play all, shuffle, repeat, favourites, lyrics, and it keeps
+playing with the phone locked (see [Player](#player)).
+
 Most songs come from the Avatar Studio library (its live `public/songs/`, copied as they are). The repo is meant to be
 shared by Avatar Studio later too; the studio itself does not read it yet.
 
@@ -20,13 +23,17 @@ songs/<id>/<id>.<ver>.lyrics.json    sung lines with word timings and section la
 songs/<id>/<id>.<ver>.mouth.json     mouth curves of the vocal stem: open / pucker at 25 fps (version 2; not on instrumentals)
 songs/<id>/<id>.<ver>.stage.json     the studio's section plan (Avatar Studio songs)
 recipes/<id>.json                    how each song is made: source + hash, take, joins, master preset, encode, history
-index.html                           a page that lists the songs with players
+index.html                           the player page (see Player)
+player/app.js, player/style.css      the player (plain JS / CSS, no build step)
+player/icons/, player/art/           app icons and lock-screen artwork (made by tools/player_icons.py)
+manifest.webmanifest, sw.js          home-screen install and the offline page shell
 tools/                               the pipeline (not published): songs.py + songlib/, pipeline.json, lyric-fixes.json
 ```
 
 Files are immutable: `<ver>` is a short hash of all of a song's files, so a changed file gives the song a new version
-and new names, and nothing is ever edited in place. A cached copy is therefore always exact. Only `index.html`,
-`index.json`, `songs/`, `LICENSE` and this README are deployed; `recipes/` and `tools/` stay in the repo.
+and new names, and nothing is ever edited in place. A cached copy is therefore always exact. Only the player page (`index.html`, `player/`,
+`manifest.webmanifest`, `sw.js`), `index.json`, `songs/`, `LICENSE` and this README are deployed; `recipes/` and `tools/`
+stay in the repo.
 
 ### index.json, per song
 
@@ -225,7 +232,9 @@ new audio file: add the fix, `songs.py build <id>` (same preset: same audio), `s
 
 ## GitHub Pages
 
-Push to `main` runs `.github/workflows/pages.yml` (check the catalog, then deploy `index.html`, `index.json`, `songs/`).
+Push to `main` runs `.github/workflows/pages.yml` (check the catalog and the player's files, then deploy the player page,
+`index.json`, `songs/`). A new file the page needs must sit in a folder the workflow's `cp` line copies (`check.py` says
+so when it does not).
 Pages must be set to the Actions source once:
 
 ```
@@ -233,6 +242,45 @@ gh api -X POST repos/buicongnguyen/starline-songs/pages -f build_type=workflow
 ```
 
 (if Pages already exists: `gh api -X PUT repos/buicongnguyen/starline-songs/pages -f build_type=workflow`).
+
+## Player
+
+`index.html` + `player/app.js` + `player/style.css`: plain HTML / CSS / JS, no build step. Open
+https://buicongnguyen.github.io/starline-songs/ on a phone and use it as a playlist.
+
+- **Play all** plays the current tab in order (or shuffled); tap a song to play the tab from there (tap the playing one to
+  pause). **Shuffle** deals the tab again in a new order (never the same song twice in a row at the wrap); **Repeat**
+  cycles all / one / off (off stops after the last song). Prev (restarts the song after 3 s), Play / Pause, Next, a seek
+  bar with times; volume on mouse devices (phones use their own buttons).
+- **Tabs**: All · English · Tiếng Việt · 한국어 · Instrumental · Favourites, each with its count. ♥ on a song adds it to
+  Favourites.
+- **Catalog**: the list is read from `index.json` at every open, so a new song shows up by itself. Only entries of kind
+  `song` are listed (Kotone's hum loop and any other kind stay out), instrumentals included, in catalog order. Each song
+  plays at its `gainDb` (all at -16 LUFS; not on iPhone, where a page cannot set the volume).
+- **Lock screen / background**: one `<audio>` element plays the songs one after another, so playback goes on with the
+  screen locked or the browser in the background. The Media Session API gives the lock screen the title, the artist
+  "Starline · Bui Cong Nguyen", artwork (`player/art/<all|en|vi|ko|inst>-512.jpg`, one colour per language) and
+  play / pause / previous / next / seek. There are deliberately no 10-second skip handlers: with them iOS shows skips
+  instead of previous / next.
+- **Next song**: about 25 s before the end the next song's file starts loading (a second, silent audio element), so the
+  change is quick; not gapless.
+- **Lyrics**: the Lyrics button opens the song's `lyrics.json` with the current line highlighted and its words lit as
+  they are sung; tap a line to jump there. Instrumentals say so.
+- **Per device** (`localStorage`, keys `starline-player:*`; the player still works when storage is blocked):
+  favourites, the last song + position + its queue (shown paused at the next open; Play goes on from there), shuffle,
+  repeat, volume, tab, lyrics on / off.
+- **Install**: `manifest.webmanifest` + icons (Add to Home Screen on iPhone, Install app on Android / desktop Chrome).
+  `sw.js` caches only the page shell (the page, the player, the icons and artwork, `index.json`) network first, so the
+  player opens offline and an update shows at the next open. **Songs are not cached for offline**: their requests go
+  straight to the network (no "Save offline" button; caching ranged audio requests in a service worker is fragile,
+  above all on iPhone).
+- Light / dark follows the system. Keyboard (desktop): Space or K play / pause, ← / → seek 5 s, N / P next / previous.
+- `window.starlinePlayer.state()` shows the player's state (queue, current song, preload) for tests and the console.
+- Icons and artwork: `python tools/player_icons.py` (Pillow) draws them again; the files are committed.
+- Checks: `tools/check.py` also checks the player's files (every file in `sw.js`'s `SHELL`, the manifest's icons,
+  `index.html`'s local links, and that the workflow copies them). The player was tested in Chrome (phone 390 x 844 and
+  360 x 740, desktop 1280 x 800) and WebKit (layout) against a local server with byte ranges, as GitHub Pages has
+  (`python -m http.server` has none, and Chrome cannot seek audio without them).
 
 ## Licence
 

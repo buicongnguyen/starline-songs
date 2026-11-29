@@ -8,8 +8,10 @@
             instrumental without lyrics or mouth
   levels    lufs / truePeakDb present; a Starline song (one with a master preset) at -16 LUFS +-0.5 and under the true-peak
             limit (0.05 dB of measuring slack)
-  recipes   every song has recipes/<id>.json of its kind, and the recipe's last published version is the catalog's"""
-import hashlib, json, os, sys
+  recipes   every song has recipes/<id>.json of its kind, and the recipe's last published version is the catalog's
+  site      the player page: its files are there, so are the manifest's icons, every file in sw.js's SHELL list and every
+            local href / src of index.html, and the Pages workflow copies them all (site(), run by main)"""
+import hashlib, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
 
@@ -85,9 +87,43 @@ def check(root=ROOT):
     return idx, bad
 
 
+SITE = ("index.html", "manifest.webmanifest", "sw.js", "player/app.js", "player/style.css")
+
+
+def site(root=ROOT):
+    """The player page's files (see the module docstring); [] when all is well."""
+    bad, need = [], set(SITE)
+    for f in SITE:
+        if not os.path.isfile(os.path.join(root, f)): bad.append(f"site: no {f}")
+    mp = os.path.join(root, "manifest.webmanifest")
+    if os.path.isfile(mp):
+        try:
+            need |= {i["src"] for i in rd(mp).get("icons", [])}
+        except (ValueError, KeyError, TypeError, AttributeError):
+            bad.append("site: manifest.webmanifest is not a valid manifest")
+    sp = os.path.join(root, "sw.js")
+    if os.path.isfile(sp):
+        with open(sp, encoding="utf-8") as f: m = re.search(r"const SHELL = \[(.*?)\];", f.read(), re.S)
+        if not m: bad.append("site: sw.js has no SHELL list")
+        else: need |= {p for p in re.findall(r"'([^']*)'", m.group(1)) if p != "./"}
+    hp = os.path.join(root, "index.html")
+    if os.path.isfile(hp):
+        with open(hp, encoding="utf-8") as f: need |= set(re.findall(r'(?:href|src)="([^"#?:]+)"', f.read()))
+    for p in sorted(need - set(SITE)):
+        if not os.path.isfile(os.path.join(root, p)): bad.append(f"site: {p} is referenced but missing")
+    wp = os.path.join(root, ".github", "workflows", "pages.yml")
+    if os.path.isfile(wp):
+        with open(wp, encoding="utf-8") as f: m = re.search(r"cp -r (.+?) _site/", f.read())
+        copied = set(m.group(1).split()) if m else set()
+        for top in sorted({p.split("/")[0] for p in need}):
+            if top not in copied: bad.append(f"site: the Pages workflow does not copy {top}")
+    return bad
+
+
 def main():
     idx, bad = check()
+    bad += site()
     total = sum(e.get("totalBytes", 0) for e in idx["songs"])
     print(f"{len(idx['songs'])} entries, {total / 1e6:.1f} MB")
     if bad: print("\n".join(bad)); sys.exit(1)
-    print("index.json OK")
+    print("index.json OK, player files OK")
