@@ -1,0 +1,40 @@
+{
+ "recipe": 1,
+ "id": "sun-is-rising-so-am-i",
+ "kind": "studio",
+ "meta": {
+  "title": "Sun Is Rising, So Am I",
+  "lang": "en",
+  "instrumental": false,
+  "mood": "uplifting",
+  "style": "mix",
+  "bpm": 107.0006,
+  "offset": 1.7325,
+  "duration": 185.9068,
+  "bars": 82,
+  "description": "Uplifting pop anthem (a morning run: one block farther every day, the sun rising with you): female vocal, four-on-the-floor drums, bright synths, guitars, claps.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude; synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics (tools/dance-music/songs-pipeline/lyrics/inspire-1105-sing.md), vocal language en, seed 8102, caption: uplifting inspirational pop anthem, energetic and empowering, bright sunrise morning-run feel, bright clear young female vocal, clear English diction, four-on-the-floor pop drums, light verses with muted guitar and synth plucks, the pre-chorus builds with rising drums and claps, big full chorus with punchy drums, bright synths and electric guitars, a stripped-down bridge breakdown, then a bigger final chorus, warm bass, gang vocal oh-oh chant, clear not breathy voice, solo lead vocal, confident warm mid-range voice, no shouting, no strained high notes, a moderate lift into the chorus, chorus in a comfortable mid-high range, melody mostly in steps, a breath between lines, steady tempo, steady kick on every beat, very short intro, catchy singable chorus, voice in front, clean bright modern mix",
+  "origin": "avatar-studio",
+  "lufs": -14.07,
+  "truePeakDb": -2.28
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "sun-is-rising-so-am-i.m4a",
+  "sha256": "a24e797f89a52df52c483c118c67fbef55b14f0e56dc624eed2055adf17b81bc"
+ },
+ "history": [
+  {
+   "ver": "fc73a049",
+   "date": "2026-11-28",
+   "sha256": "a24e797f89a52df52c483c118c67fbef55b14f0e56dc624eed2055adf17b81bc",
+   "lufs": -14.07,
+   "truePeakDb": -2.28,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

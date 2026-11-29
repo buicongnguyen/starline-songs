@@ -1,0 +1,40 @@
+{
+ "recipe": 1,
+ "id": "loi-chua-noi",
+ "kind": "studio",
+ "meta": {
+  "title": "Lời Chưa Nói",
+  "lang": "vi",
+  "instrumental": false,
+  "mood": "slow",
+  "style": "cute",
+  "bpm": 66.002,
+  "offset": 2.6222,
+  "duration": 199.2298,
+  "bars": 54,
+  "description": "Slow warm Vietnamese ballad (an unsaid word): young warm female vocal, nylon guitar, felt piano.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude (Sonnet 5.5); synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics, vocal language vi, seed 1101, bridge tag [Bridge - soft, low, gentle], caption: tender slow Vietnamese ballad, soft warm young female vocal, close-mic, gentle vibrato, stays in a low-mid range, no belting, no sudden high notes, clear slow diction, nylon guitar and felt piano, soft pads, brushed drums, sparse arrangement with the voice in front, warm and encouraging, clean warm mix",
+  "origin": "avatar-studio",
+  "lufs": -15.73,
+  "truePeakDb": -1.32
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "loi-chua-noi.m4a",
+  "sha256": "3ddf28b83c2391eb63e6ae81bb63c1d4919d8dbc0789a472fd2ac45a0c837c93"
+ },
+ "history": [
+  {
+   "ver": "4ea5f9dd",
+   "date": "2026-11-28",
+   "sha256": "3ddf28b83c2391eb63e6ae81bb63c1d4919d8dbc0789a472fd2ac45a0c837c93",
+   "lufs": -15.73,
+   "truePeakDb": -1.32,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

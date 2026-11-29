@@ -1,0 +1,68 @@
+{
+ "recipe": 1,
+ "id": "golden-rails-vi",
+ "kind": "song",
+ "meta": {
+  "title": "Đường Ray Vàng",
+  "lang": "vi",
+  "instrumental": false,
+  "mood": "uplifting",
+  "style": "cute",
+  "key": "D major",
+  "description": "Kotone's song in Starline: cheerful light acoustic walking song, warm young female vocal.",
+  "licence": "Generated locally with ACE-Step 1.5 (XL sft; MIT licence, generated music may be used commercially). Original lyrics; synthetic singing voice from text only (no voice cloning, no reference audio).",
+  "source": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft + acestep-5Hz-lm-1.7B), take VI-B, seed 1127011",
+  "origin": "starline",
+  "bpm": 85.0,
+  "offset": 0.095
+ },
+ "take": {
+  "model": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off)",
+  "label": "VI-B",
+  "plan": "sft-golden-rails-vi",
+  "seed": 1127011,
+  "caption": "cheerful light Vietnamese acoustic pop, sunny walking song, warm and a little dreamy, clear warm young female vocal singing in Vietnamese, soft mid-range voice, strummed acoustic guitar, bright piano chords, warm electric bass guitar, live pop drums with a soft kick on every beat and light double-time hi-hats, glockenspiel accents, builds to a fuller catchy chorus, slow clear Vietnamese diction, one lead singer, narrow melody that moves in small steps, no sudden high notes, no belting, very short intro, the beat starts with the first verse, vocal clearly in front of the band, clean warm mix",
+  "bpm": 84,
+  "key": "D major",
+  "duration": 88,
+  "steps": 50,
+  "cfg": 7.0,
+  "shift": 1.0,
+  "dit": "acestep-v15-xl-sft",
+  "lm": "acestep-5Hz-lm-1.7B",
+  "log": "{game}/.tools/kotone-song/out/generation-log-sft.json",
+  "audio": {
+   "path": "{game}/.tools/kotone-song/out/sft-golden-rails-vi/78ca3110-3266-3b09-ae4d-82f388f5304f.wav",
+   "sha256": "787b2c792e3a29d1dcac561e1d2b469b496a4db3a49e4a77e93a6ba350dd8baf"
+  }
+ },
+ "source": {
+  "path": "{game}/.tools/kotone-song/out/sft-golden-rails-vi/78ca3110-3266-3b09-ae4d-82f388f5304f.wav",
+  "sha256": "787b2c792e3a29d1dcac561e1d2b469b496a4db3a49e4a77e93a6ba350dd8baf",
+  "pcmSha256": "c97d2e32d932beb204f9cf396fea37a544c661648da5a293b7bd7df5357edefe",
+  "sampleRate": 48000,
+  "frames": 4224000,
+  "format": "WAV float32"
+ },
+ "master": {
+  "preset": "raw"
+ },
+ "encode": {
+  "comment": "Music made with ACE-Step 1.5; original lyrics; synthetic voice"
+ },
+ "timing": {
+  "from": "published",
+  "made": "the game's public/songs/kotone/golden-rails-vi.*.json (Avatar Studio lyric-timing + sing-envelope; beats kotone-beats@2)"
+ },
+ "history": [
+  {
+   "ver": "23e32e1c",
+   "date": "2026-11-28",
+   "preset": "raw",
+   "sha256": "9ef89912e07fe1edcdbd7697ac711f2ab951ab9bfb5b67a6f0889c5e7b88c769",
+   "lufs": -16.0,
+   "truePeakDb": -3.6,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

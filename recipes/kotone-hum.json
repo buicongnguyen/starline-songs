@@ -1,0 +1,73 @@
+{
+ "recipe": 1,
+ "id": "kotone-hum",
+ "kind": "hum",
+ "meta": {
+  "title": "Kotone Hum",
+  "mood": "calm",
+  "bpm": 84.0,
+  "offset": 0.25,
+  "key": "D major",
+  "description": "A wordless 8-bar hum loop (loops between loopStart and loopEnd; .ogg where the browser plays Vorbis).",
+  "licence": "Generated locally with ACE-Step 1.5 (XL sft; MIT licence, generated music may be used commercially). Original lyrics; synthetic singing voice from text only (no voice cloning, no reference audio).",
+  "source": "ACE-Step 1.5 XL sft, take HUM-A, seed 1127023",
+  "origin": "starline",
+  "kind": "hum",
+  "instrumental": false
+ },
+ "take": {
+  "label": "HUM-A",
+  "plan": "sft-kotone-hum",
+  "seed": 1127023,
+  "caption": "cheerful light acoustic pop, sunny walking song, warm and a little dreamy, soft warm young female voice humming and singing la la la, wordless humming, soft mid-range voice, strummed acoustic guitar, bright piano chords, warm electric bass guitar, live pop drums with a soft kick on every beat, glockenspiel accents, one lead singer, narrow melody that moves in small steps, no sudden high notes, no belting, very short intro, the beat starts with the first verse, vocal clearly in front of the band, clean warm mix",
+  "bpm": 84,
+  "key": "D major",
+  "duration": 30,
+  "steps": 50,
+  "cfg": 7.0,
+  "shift": 1.0,
+  "dit": "acestep-v15-xl-sft",
+  "lm": "acestep-5Hz-lm-1.7B",
+  "log": "{game}/.tools/kotone-song/out/generation-log-sft.json",
+  "audio": {
+   "path": "{game}/.tools/kotone-song/out/sft-kotone-hum/2704a9bb-4469-d865-f918-6ae5063fa0df.wav",
+   "sha256": "1f65bc17b68a22c555eab529bbc45d029a13fb9aa7fdb6415276bbd5078b9a84"
+  }
+ },
+ "source": {
+  "path": "{game}/.tools/kotone-song/out/sft-kotone-hum/2704a9bb-4469-d865-f918-6ae5063fa0df.wav",
+  "sha256": "1f65bc17b68a22c555eab529bbc45d029a13fb9aa7fdb6415276bbd5078b9a84",
+  "pcmSha256": "b7e9c9486119b12f8d59d76822645396b8d4f92db984f622efcc1ed714ff9ade",
+  "sampleRate": 48000,
+  "frames": 1440000,
+  "format": "WAV float32"
+ },
+ "master": {
+  "preset": "raw"
+ },
+ "encode": {
+  "comment": "Kotone's hum loop; music made with ACE-Step 1.5; synthetic voice"
+ },
+ "timing": {
+  "from": "published",
+  "made": "the game's public/songs/kotone/kotone-hum.beats.json / .mouth.json / .ogg (mouth frame 0 = loopStart)"
+ },
+ "loop": {
+  "start": 0.0821,
+  "length": 22.9928,
+  "pad": 0.25,
+  "xf": 0.06,
+  "made": "loop_start / loop_len from {game}/.tools/kotone-song/out/hum-rank.json (hum_rank.py: seam 0.966)"
+ },
+ "history": [
+  {
+   "ver": "099f8e53",
+   "date": "2026-11-28",
+   "preset": "raw",
+   "sha256": "4c3d99e0ff8c335fc9079ac2f15b96d5b73d3d1829e72a1c4135f701ca769d40",
+   "lufs": -16.0,
+   "truePeakDb": -3.2,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

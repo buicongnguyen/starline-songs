@@ -1,0 +1,40 @@
+{
+ "recipe": 1,
+ "id": "light-left-on",
+ "kind": "studio",
+ "meta": {
+  "title": "Light Left On",
+  "lang": "en",
+  "instrumental": false,
+  "mood": "slow",
+  "style": "cute",
+  "bpm": 64.0027,
+  "offset": 0.1982,
+  "duration": 221.6889,
+  "bars": 59,
+  "description": "Slow warm English ballad for Mom: warm gentle male vocal, acoustic guitar, soft piano, strings pad.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude; synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics (tools/dance-music/songs-pipeline/lyrics/w5-songs-1026.md), vocal language en, seed 5311, caption: slow tender ballad, warm gentle slightly husky adult male vocal, close-mic, gentle vibrato, low-mid range, no belting, no sudden high notes, no shouting, clear English diction, melody stays flat and gentle going into the chorus, no rise before the chorus, the bridge stays low and quiet in the same range as the verses, no high notes in the bridge, steady slow pulse, clear brushed drum groove with a soft kick on the beats, steady tempo, soft strings pad with a warm cello line, acoustic guitar, brushed drums, sparse arrangement with the voice in front, warm tender mood, clean warm mix",
+  "origin": "avatar-studio",
+  "lufs": -16.18,
+  "truePeakDb": -2.78
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "light-left-on.m4a",
+  "sha256": "81424b0848888115e4eb32b15d538ca70e7444f75e0db28354d01a9c283cbb84"
+ },
+ "history": [
+  {
+   "ver": "0b563aa9",
+   "date": "2026-11-28",
+   "sha256": "81424b0848888115e4eb32b15d538ca70e7444f75e0db28354d01a9c283cbb84",
+   "lufs": -16.18,
+   "truePeakDb": -2.78,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

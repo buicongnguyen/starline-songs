@@ -1,0 +1,40 @@
+{
+ "recipe": 1,
+ "id": "achim-haetsal-han-jan",
+ "kind": "studio",
+ "meta": {
+  "title": "아침 햇살 한 잔",
+  "lang": "ko",
+  "instrumental": false,
+  "mood": "tender",
+  "style": "cute",
+  "bpm": 68.0033,
+  "offset": 1.0496,
+  "duration": 167.1738,
+  "bars": 47,
+  "description": "Soft Korean synth pop (a slow morning, a cup of sunshine): soft female vocal, Rhodes, airy pads, gentle beat.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude; synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics (tools/dance-music/songs-pipeline/lyrics/pop-slow-1105.md), vocal language ko, seed 6105, caption: soft slow Korean synth pop, fresh calm morning feel, warm Rhodes electric piano, soft airy synth pads, gentle electronic beat with a soft kick and finger snaps, round bass, soft clear young female vocal singing in Korean, clear Korean diction, close-mic, gentle, no belting, no sudden high notes, no shouting, low-mid range, melody moves in small steps, melody stays flat and gentle going into the chorus, no rise before the chorus, the chorus stays in the same range as the verses, short phrases with a breath between lines, steady slow pulse, clear soft kick on every beat, steady tempo, very short intro, catchy singable chorus, voice in front, clean warm modern mix",
+  "origin": "avatar-studio",
+  "lufs": -14.06,
+  "truePeakDb": -1.55
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "achim-haetsal-han-jan.m4a",
+  "sha256": "30cb3a9daba8946644f991c5f18dc34f18247c9709cf3a3185ca284c4e45dbf6"
+ },
+ "history": [
+  {
+   "ver": "b044f766",
+   "date": "2026-11-28",
+   "sha256": "30cb3a9daba8946644f991c5f18dc34f18247c9709cf3a3185ca284c4e45dbf6",
+   "lufs": -14.06,
+   "truePeakDb": -1.55,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

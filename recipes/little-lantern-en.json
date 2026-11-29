@@ -1,0 +1,95 @@
+{
+ "recipe": 1,
+ "id": "little-lantern-en",
+ "kind": "song",
+ "meta": {
+  "title": "Little Lantern",
+  "lang": "en",
+  "instrumental": false,
+  "mood": "dreamy glowing electro-pop",
+  "style": "mix",
+  "key": "E minor",
+  "description": "Starline: a gentle hope song in the Night Star style - a little lantern you carry for someone; one small light finds another until the sky is full. Whistle at the start and the end.",
+  "licence": "Generated locally with ACE-Step 1.5 (XL sft; MIT licence, generated music may be used commercially). Original lyrics; synthetic singing voice from text only (no voice cloning, no reference audio).",
+  "source": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off), take NL-EN-A, seed 1129501 (its own whistle opening); ending whistle = ACE-Step 1.5 turbo + Codex whistle LoRA (seed 1129602, 102 bpm E minor), 2 bars joined over the take's last bar; lyrics/mouth: Avatar Studio lyric-timing + sing-envelope on the same WAV",
+  "origin": "starline",
+  "bpm": 103.8788,
+  "offset": 1.1407
+ },
+ "take": {
+  "model": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off)",
+  "label": "NL-EN-A",
+  "plan": "sft-lantern-en",
+  "seed": 1129501,
+  "caption": "dreamy moody electro-pop, dark and glowing night song, gentle, hopeful and warm, ethereal airy young female vocal singing in English, gentle whistle melody in the intro and the outro, shimmering synth arpeggio, deep electric bass guitar, live pop drums with a soft kick on every beat and claps on two and four, piano chords, warm strings, slow spacious phrasing, few words, long pauses between lines, builds to a soaring full chorus, clear English diction, one lead singer, narrow melody that moves in small steps, no sudden high notes, no belting, no shouting, vocal clearly in front of the band, clean glowing mix",
+  "bpm": 102,
+  "key": "E minor",
+  "duration": 135,
+  "steps": 50,
+  "cfg": 7.0,
+  "shift": 1.0,
+  "dit": "acestep-v15-xl-sft",
+  "lm": "acestep-5Hz-lm-1.7B",
+  "log": "{game}/.tools/kotone-new1/out/generation-log-sft.json",
+  "audio": {
+   "path": "{game}/.tools/kotone-new1/out/sft-lantern-en/396b8976-8898-2e4d-5283-af1aa36769f1.wav",
+   "sha256": "049a9685a4c6bc40ac4d653c781a5dac036c7d40f82339f59783e74e6e4b7039"
+  }
+ },
+ "joins": [
+  {
+   "op": "overlay-end",
+   "clip": {
+    "path": "{game}/.tools/kotone-lora/out/whistle-lantern-102-em-b-B/5380449a-08e5-4e34-30af-e2f9c6d0bcfc.wav",
+    "sha256": "d74af24275407fd8f0900b0d873ad969fe4d74c0c3bd18d68bd94ce807f3fbd0"
+   },
+   "bars": 2,
+   "overlapBars": 1,
+   "levelRefBars": 8,
+   "underDb": 4.0,
+   "fadeInS": 0.5,
+   "fadeOutS": 1.2,
+   "bpm": 102,
+   "render": {
+    "name": "whistle-lantern-102-em-b",
+    "adapter": "whistle",
+    "seed": 1129602,
+    "bpm": 102,
+    "key": "E minor",
+    "caption": "A gentle, soft melodic lip whistle, slow and calm, natural changes of pitch and breath, 102 bpm, E minor. Solo acoustic human whistling, no accompaniment or sung words.",
+    "model": "ACE-Step 1.5 turbo + Codex whistle LoRA",
+    "log": "{game}/.tools/kotone-lora/out/renders.json"
+   },
+   "made": "ending whistle: 2 bars at 102 bpm, starting one bar before the take's last sample (over its fade), 4 dB under its last 8 bars ({game}/.tools/kotone-new1/tools/lantern_final.py)"
+  }
+ ],
+ "source": {
+  "path": "{game}/.tools/kotone-new1/final/en.master.wav",
+  "sha256": "34dab00abec7c42ce73c2632728fe0bd1b72546de0cd47a52291558e38143e7d",
+  "pcmSha256": "24311b04f0ea6a7ff28249e0371122e5a42be70f8cc9c884f00cc5ae725b8214",
+  "sampleRate": 48000,
+  "frames": 6592941,
+  "format": "WAV float32"
+ },
+ "master": {
+  "preset": "raw"
+ },
+ "encode": {
+  "comment": "Music made with ACE-Step 1.5; original lyrics; synthetic voice"
+ },
+ "timing": {
+  "from": "published",
+  "made": "{game}/.tools/kotone-new1/final/en.lyrics.json / en.mouth.json (Avatar Studio lyric-timing + sing-envelope on the take, closed mouth frames over the added whistle; lantern_final.py); beats kotone-beats@3"
+ },
+ "history": [
+  {
+   "ver": "c569c3a9",
+   "date": "2026-11-29",
+   "preset": "raw",
+   "sha256": "602fdab63fe77c3917cf6e8c8f14e379513d5ab8b69f041a7d4e956a0e394421",
+   "lufs": -16.0,
+   "truePeakDb": -3.1,
+   "note": "7b5f454 Add Little Lantern (EN + VI) and Open the Window (slow) EN"
+  }
+ ]
+}

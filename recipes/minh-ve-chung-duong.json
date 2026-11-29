@@ -1,0 +1,40 @@
+{
+ "recipe": 1,
+ "id": "minh-ve-chung-duong",
+ "kind": "studio",
+ "meta": {
+  "title": "Mình Về Chung Đường",
+  "lang": "vi",
+  "instrumental": false,
+  "mood": "slow",
+  "style": "cute",
+  "bpm": 68.9955,
+  "offset": 1.8933,
+  "duration": 155.1967,
+  "bars": 44,
+  "description": "Slow warm Vietnamese duet: he sings the first verse and the bridge, she answers in the second verse, choruses together; acoustic guitar, soft piano.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude; synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics (tools/dance-music/songs-pipeline/lyrics/w5-songs-1026.md), vocal language vi, seed 5406, caption: slow warm Vietnamese ballad duet, duet, a warm gentle adult male vocal and a soft warm young female vocal taking turns, the man sings the first verse and the bridge, the woman sings the second verse, both sing the chorus together in unison, close-mic, gentle vibrato, low-mid range, no belting, no sudden high notes, singing in Vietnamese, slow clear diction, short phrases, melody stays flat and gentle going into the chorus, no rise before the chorus, steady slow pulse, clear brushed drum groove with a soft kick on the beats, steady tempo, acoustic guitar and soft piano, light strings pad, brushed drums, sparse arrangement with the voice in front, warm tender mood, clean warm mix",
+  "origin": "avatar-studio",
+  "lufs": -14.07,
+  "truePeakDb": -1.73
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "minh-ve-chung-duong.m4a",
+  "sha256": "92d6667522a7f23cc3828a0eba3fa3f0c932fd1dc0c2c260b3fdcffd40f4a0c0"
+ },
+ "history": [
+  {
+   "ver": "0a4c4768",
+   "date": "2026-11-28",
+   "sha256": "92d6667522a7f23cc3828a0eba3fa3f0c932fd1dc0c2c260b3fdcffd40f4a0c0",
+   "lufs": -14.07,
+   "truePeakDb": -1.73,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "recipe": 1,
+ "id": "golden-rails-en",
+ "kind": "song",
+ "meta": {
+  "title": "Golden Rails",
+  "lang": "en",
+  "instrumental": false,
+  "mood": "uplifting",
+  "style": "cute",
+  "key": "D major",
+  "description": "Kotone's song in Starline: cheerful light acoustic walking song, warm young female vocal.",
+  "licence": "Generated locally with ACE-Step 1.5 (XL sft; MIT licence, generated music may be used commercially). Original lyrics; synthetic singing voice from text only (no voice cloning, no reference audio).",
+  "source": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft + acestep-5Hz-lm-1.7B), take EN-C, seed 1127004",
+  "origin": "starline",
+  "bpm": 86.7,
+  "offset": 0.475
+ },
+ "take": {
+  "model": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off)",
+  "label": "EN-C",
+  "plan": "sft-golden-rails-en",
+  "seed": 1127004,
+  "caption": "cheerful light acoustic pop, sunny walking song, warm and a little dreamy, clear warm young female vocal singing in English, soft mid-range voice, strummed acoustic guitar, bright piano chords, warm electric bass guitar, live pop drums with a soft kick on every beat and light double-time hi-hats, glockenspiel accents, builds to a fuller catchy chorus, clear English diction, one lead singer, narrow melody that moves in small steps, no sudden high notes, no belting, very short intro, the beat starts with the first verse, vocal clearly in front of the band, clean warm mix",
+  "bpm": 84,
+  "key": "D major",
+  "duration": 88,
+  "steps": 50,
+  "cfg": 7.0,
+  "shift": 1.0,
+  "dit": "acestep-v15-xl-sft",
+  "lm": "acestep-5Hz-lm-1.7B",
+  "log": "{game}/.tools/kotone-song/out/generation-log-sft.json",
+  "audio": {
+   "path": "{game}/.tools/kotone-song/out/sft-golden-rails-en/eeb168f0-7775-6f12-bd48-7649815a5393.wav",
+   "sha256": "70484e304d69b23d2c722bcdc81d86fedc3d41f199fd1afa23633bc04c510434"
+  }
+ },
+ "source": {
+  "path": "{game}/.tools/kotone-song/out/sft-golden-rails-en/eeb168f0-7775-6f12-bd48-7649815a5393.wav",
+  "sha256": "70484e304d69b23d2c722bcdc81d86fedc3d41f199fd1afa23633bc04c510434",
+  "pcmSha256": "4bc76fc5a218a2849274e9daa9606498a4f1a3c073ec780a1cf567bbc3c57e12",
+  "sampleRate": 48000,
+  "frames": 4224000,
+  "format": "WAV float32"
+ },
+ "master": {
+  "preset": "raw"
+ },
+ "encode": {
+  "comment": "Music made with ACE-Step 1.5; original lyrics; synthetic voice"
+ },
+ "timing": {
+  "from": "published",
+  "made": "the game's public/songs/kotone/golden-rails-en.*.json (Avatar Studio lyric-timing + sing-envelope; beats kotone-beats@2)"
+ },
+ "history": [
+  {
+   "ver": "a817546b",
+   "date": "2026-11-28",
+   "preset": "raw",
+   "sha256": "c6547f181a975b293a73e919ea195a0a783ef611a52356a445aebe8a4a831794",
+   "lufs": -16.0,
+   "truePeakDb": -2.8,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

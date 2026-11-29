@@ -1,0 +1,101 @@
+{
+ "recipe": 1,
+ "id": "sunny-little-days-en",
+ "kind": "song",
+ "meta": {
+  "title": "Sunny Little Days",
+  "lang": "en",
+  "instrumental": false,
+  "mood": "bright bouncy pop",
+  "style": "cute",
+  "key": "C major",
+  "description": "Starline Sing & Play: cute bouncy pop about small daily joys in nature (dew on the rice, ducklings, a picnic with friends). Opens with a gentle whistle.",
+  "licence": "Generated locally with ACE-Step 1.5 (XL sft; MIT licence, generated music may be used commercially). Original lyrics; synthetic singing voice from text only (no voice cloning, no reference audio).",
+  "source": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off), take SD-EN-A, seed 1128203; lyrics/mouth: Avatar Studio lyric-timing + sing-envelope on the same WAV; new intro 2026-11-28: whistle by ACE-Step 1.5 repaint of the first 2 bars (XL sft 50 steps CFG 7 shift 1, 1.60 s outpainted, seed 1128602)",
+  "origin": "starline",
+  "bpm": 115.0,
+  "offset": 0.02,
+  "lyricsNote": "New intro (2026-11-28): the a-cappella 'La la la! Good morning, sun!' call is replaced by a gentle whistle that leads into the band; the rest is the same take, 1.60 s later."
+ },
+ "take": {
+  "model": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off)",
+  "label": "SD-EN-A",
+  "plan": "sft-sunny-days-en",
+  "seed": 1128203,
+  "caption": "cute bouncy bubblegum pop, happy and sweet sunny morning song, light sweet young female vocal singing in English, playful group chant vocals, bouncy live pop drums with a kick on every beat and handclaps, bouncy electric bass guitar, bright staccato piano chords, clean electric guitar strumming, glockenspiel bells, builds to a full catchy chorus, clear English diction, one lead singer, narrow melody that moves in small steps, no sudden high notes, no belting, very short intro, vocal clearly in front of the band, clean bright mix",
+  "bpm": 114,
+  "key": "C major",
+  "duration": 160,
+  "steps": 50,
+  "cfg": 7.0,
+  "shift": 1.0,
+  "dit": "acestep-v15-xl-sft",
+  "lm": "acestep-5Hz-lm-1.7B",
+  "log": "{game}/.tools/kotone-songs2/out/generation-log-sft.json",
+  "audio": {
+   "path": "{game}/.tools/kotone-songs2/out/sft-sunny-days-en/b2aaad43-0907-2715-8259-ec8cf0b4aa26.wav",
+   "sha256": "fe88952b0870a7a96a79c6ae3ea160694cce3b9e0ecb56376ef215ec422d5208"
+  }
+ },
+ "joins": [
+  {
+   "op": "splice",
+   "head": {
+    "path": "{game}/.tools/kotone-songs2/intro-sd-1128/out/en-2bar/1e6daf03-1d79-8779-3bea-96f076bae3e0.wav",
+    "sha256": "274e999b8adc62da77a21bf83f426cc9967447f0a8a60fe62f0f51251864afde"
+   },
+   "base": {
+    "path": "{game}/.tools/kotone-songs2/intro-sd-1128/work/en.clean.wav",
+    "sha256": "867dd57e3e3925d734460efb981d7d73d4704276a947d812d83e1b4682a2a7b5"
+   },
+   "joinSample": 128256,
+   "padSamples": 76800,
+   "bars": 2,
+   "bpm": 115.0,
+   "seed": 1128602,
+   "made": "whistle intro: ACE-Step 1.5 repaint (XL sft 50 steps CFG 7 shift 1, conservative, no normalisation) outpainting 1.6 s before the take, 2 whole bars up to the band's first downbeat (2.592 s on the take's clock); render log {game}/.tools/kotone-songs2/intro-sd-1128/out/repaint-log.json seed 1128602. base = the take with its a-cappella intro vocals muted (Demucs htdemucs vocal estimate subtracted up to a cosine ramp; bit-identical from the ramp's end): {game}/.tools/kotone-songs2/intro-sd-1128/tools/clean_intro.py; joined by {game}/.tools/kotone-songs2/intro-sd-1128/tools/assemble.py",
+   "result": {
+    "durationS": 161.6,
+    "joinNewS": 4.272
+   }
+  }
+ ],
+ "source": {
+  "path": "{game}/.tools/kotone-songs2/intro-sd-1128/final/en.master.wav",
+  "sha256": "3d1170cff7404469f5b8e30265a8d591f57906b26e4e30e95ba894eb698cc2fa",
+  "pcmSha256": "b885914ca98ec1cb9581891913a9f67c6da618faf704e4307fcbbfb781673069",
+  "sampleRate": 48000,
+  "frames": 7756800,
+  "format": "WAV float32"
+ },
+ "master": {
+  "preset": "raw"
+ },
+ "encode": {
+  "comment": "Music made with ACE-Step 1.5; original lyrics; synthetic voice; whistle intro by ACE-Step repaint"
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio lyric-timing + sing-envelope on the same WAV ({game}/.tools/kotone-songs2/pkg/public/songs/SD-EN-A.lyrics.json / .mouth.json); then 1.60 s later, the intro line dropped, the mouth closed over the replaced call and puckered on the whistle (stage_sd_intro.py); beats kotone-beats@3"
+ },
+ "history": [
+  {
+   "ver": "1d348eda",
+   "date": "2026-11-28",
+   "preset": "raw",
+   "sha256": "302219f66621f93c8c417bf5678be0281e35e2d1b4af3c15fff4ea6829e41f8f",
+   "lufs": -16.1,
+   "truePeakDb": -2.3,
+   "note": "8c2186b Add 8 new Starline songs: Open the Window, Sunny Little Days, Breathe Easy, Night Star (EN + VI)"
+  },
+  {
+   "ver": "50c212db",
+   "date": "2026-11-28",
+   "preset": "raw",
+   "sha256": "ee6581db0655dffc67e9a55c5039423080dc700a7215d77517f08ff2520c3b7b",
+   "lufs": -16.1,
+   "truePeakDb": -1.1,
+   "note": "87f0b5c Sunny Little Days EN + VI: a gentle whistle intro (new versions)"
+  }
+ ]
+}

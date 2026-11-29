@@ -1,0 +1,40 @@
+{
+ "recipe": 1,
+ "id": "still-a-good-day",
+ "kind": "studio",
+ "meta": {
+  "title": "Still a Good Day",
+  "lang": "en",
+  "instrumental": false,
+  "mood": "uplifting",
+  "style": "mix",
+  "bpm": 99.9978,
+  "offset": 1.945,
+  "duration": 167.7986,
+  "bars": 69,
+  "description": "Warm uplifting English acoustic pop: every day is a good day, drop by drop; warm male vocal, fingerpicked acoustic guitar and piano lead, warm bass, light drums.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude; synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics (tools/dance-music/songs-pipeline/lyrics/good-day-songs-1027.md), vocal language en, seed 6113, caption: warm uplifting acoustic pop, hopeful and grateful, clearly audible fingerpicked acoustic guitar and bright clean piano as the lead instruments, both in front and not buried, warm round electric bass, light live drums with a soft kick and snare on two and four, gentle shaker, no heavy synth, no synth pads, steady relaxed groove, steady tempo, clean warm bright mix, warm friendly adult male vocal, clear English diction, close-mic, gentle, no belting, no sudden high notes, no shouting, stays in a comfortable mid range, short phrases with a breath between lines, catchy singable chorus, very short intro",
+  "origin": "avatar-studio",
+  "lufs": -14.37,
+  "truePeakDb": -1.24
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "still-a-good-day.m4a",
+  "sha256": "c0e347332e84d118ad3d792e7a8516b84ff9e81284d52f0e0a3f1d8ed0215af2"
+ },
+ "history": [
+  {
+   "ver": "f18d31aa",
+   "date": "2026-11-28",
+   "sha256": "c0e347332e84d118ad3d792e7a8516b84ff9e81284d52f0e0a3f1d8ed0215af2",
+   "lufs": -14.37,
+   "truePeakDb": -1.24,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

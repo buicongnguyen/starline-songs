@@ -5,7 +5,7 @@
  "credit": "Songs © 2026 Bui Cong Nguyen (solluxlabs.com). Music made with ACE-Step 1.5.",
  "encode": "AAC-LC 160 kbps, 44.1 kHz stereo (.m4a), made once from the WAV master; Avatar Studio songs copied byte for byte",
  "licence": "All rights reserved; see LICENSE.",
- "note": "Immutable files: every name carries the song's version (a hash of its files). Read this catalog, then songs/<id>/<file>. Times in seconds; bpm/offset = the beat grid when beats.json is missing; dance = bpm >= 90; style = the Dance choice a song starts with (mix, kpop, cute, hiphop); gainDb = play-time level to -16 LUFS.",
+ "note": "Immutable files: every name carries the song's version (a hash of its files). Read this catalog, then songs/<id>/<file>. Times in seconds; bpm/offset = the beat grid when beats.json is missing; dance = bpm >= 90; style = the Dance choice a song starts with (mix, kpop, cute, hiphop); gainDb = play-time level to -16 LUFS; master = the mastering preset of a Starline song (raw, light, warm).",
  "songs": [
   {
    "id": "morning-hands",
@@ -347,7 +347,8 @@
    "credit": "Songs © 2026 Bui Cong Nguyen (solluxlabs.com). Music made with ACE-Step 1.5.",
    "licence": "Generated locally with ACE-Step 1.5 (XL sft; MIT licence, generated music may be used commercially). Original lyrics; synthetic singing voice from text only (no voice cloning, no reference audio).",
    "source": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off), take OW-EN-A, seed 1128101; lyrics/mouth: Avatar Studio lyric-timing + sing-envelope on the same WAV; new intro 2026-11-28: whistle by ACE-Step 1.5 repaint of the first 3 bars (XL sft 50 steps CFG 7 shift 1, 2.28 s outpainted, seed 1128506)",
-   "origin": "starline"
+   "origin": "starline",
+   "master": "raw"
   },
   {
    "id": "open-the-window-vi",
@@ -382,7 +383,8 @@
    "credit": "Songs © 2026 Bui Cong Nguyen (solluxlabs.com). Music made with ACE-Step 1.5.",
    "licence": "Generated locally with ACE-Step 1.5 (XL sft; MIT licence, generated music may be used commercially). Original lyrics; synthetic singing voice from text only (no voice cloning, no reference audio).",
    "source": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off), take OW-VI-B, seed 1128112; lyrics/mouth: Avatar Studio lyric-timing + sing-envelope on the same WAV; new intro 2026-11-28: whistle by ACE-Step 1.5 repaint of the first 3 bars (XL sft 50 steps CFG 7 shift 1, 2.48 s outpainted, seed 1128502); shouted intro calls muted (Demucs vocal estimate subtracted)",
-   "origin": "starline"
+   "origin": "starline",
+   "master": "raw"
   },
   {
    "id": "sunny-little-days-en",
@@ -417,7 +419,8 @@
    "credit": "Songs © 2026 Bui Cong Nguyen (solluxlabs.com). Music made with ACE-Step 1.5.",
    "licence": "Generated locally with ACE-Step 1.5 (XL sft; MIT licence, generated music may be used commercially). Original lyrics; synthetic singing voice from text only (no voice cloning, no reference audio).",
    "source": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off), take SD-EN-A, seed 1128203; lyrics/mouth: Avatar Studio lyric-timing + sing-envelope on the same WAV; new intro 2026-11-28: whistle by ACE-Step 1.5 repaint of the first 2 bars (XL sft 50 steps CFG 7 shift 1, 1.60 s outpainted, seed 1128602)",
-   "origin": "starline"
+   "origin": "starline",
+   "master": "raw"
   },
   {
    "id": "sunny-little-days-vi",
@@ -452,7 +455,8 @@
    "credit": "Songs © 2026 Bui Cong Nguyen (solluxlabs.com). Music made with ACE-Step 1.5.",
    "licence": "Generated locally with ACE-Step 1.5 (XL sft; MIT licence, generated music may be used commercially). Original lyrics; synthetic singing voice from text only (no voice cloning, no reference audio).",
    "source": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off), take SD-VI-A, seed 1128215; lyrics/mouth: Avatar Studio lyric-timing + sing-envelope on the same WAV; new intro 2026-11-28: whistle by ACE-Step 1.5 repaint of the first 2 bars (XL sft 50 steps CFG 7 shift 1, 3.32 s outpainted, seed 1128603)",
-   "origin": "starline"
+   "origin": "starline",
+   "master": "raw"
   },
   {
    "id": "breathe-easy-en",
@@ -487,7 +491,8 @@
    "credit": "Songs © 2026 Bui Cong Nguyen (solluxlabs.com). Music made with ACE-Step 1.5.",
    "licence": "Generated locally with ACE-Step 1.5 (XL sft; MIT licence, generated music may be used commercially). Original lyrics; synthetic singing voice from text only (no voice cloning, no reference audio).",
    "source": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off), take BE-EN-A, seed 1128302; lyrics/mouth: Avatar Studio lyric-timing + sing-envelope on the same WAV",
-   "origin": "starline"
+   "origin": "starline",
+   "master": "raw"
   },
   {
    "id": "breathe-easy-vi",
@@ -521,7 +526,8 @@
    "credit": "Songs © 2026 Bui Cong Nguyen (solluxlabs.com). Music made with ACE-Step 1.5.",
    "licence": "Generated locally with ACE-Step 1.5 (XL sft; MIT licence, generated music may be used commercially). Original lyrics; synthetic singing voice from text only (no voice cloning, no reference audio).",
    "source": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off), take BE-VI-A, seed 1128312; lyrics/mouth: Avatar Studio lyric-timing + sing-envelope on the same WAV",
-   "origin": "starline"
+   "origin": "starline",
+   "master": "raw"
   },
   {
    "id": "night-star-en",
@@ -556,7 +562,8 @@
    "credit": "Songs © 2026 Bui Cong Nguyen (solluxlabs.com). Music made with ACE-Step 1.5.",
    "licence": "Generated locally with ACE-Step 1.5 (XL sft; MIT licence, generated music may be used commercially). Original lyrics; synthetic singing voice from text only (no voice cloning, no reference audio).",
    "source": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off), take NS-EN-A, seed 1128401; lyrics/mouth: Avatar Studio lyric-timing + sing-envelope on the same WAV",
-   "origin": "starline"
+   "origin": "starline",
+   "master": "raw"
   },
   {
    "id": "night-star-vi",
@@ -592,7 +599,8 @@
    "credit": "Songs © 2026 Bui Cong Nguyen (solluxlabs.com). Music made with ACE-Step 1.5.",
    "licence": "Generated locally with ACE-Step 1.5 (XL sft; MIT licence, generated music may be used commercially). Original lyrics; synthetic singing voice from text only (no voice cloning, no reference audio).",
    "source": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off), take NS-VI-A, seed 1128411; lyrics/mouth: Avatar Studio lyric-timing + sing-envelope on the same WAV; replaces take NS-VI-B (seed 1128413, published 2026-11-28)",
-   "origin": "starline"
+   "origin": "starline",
+   "master": "raw"
   },
   {
    "id": "little-lantern-en",
@@ -626,7 +634,8 @@
    "credit": "Songs © 2026 Bui Cong Nguyen (solluxlabs.com). Music made with ACE-Step 1.5.",
    "licence": "Generated locally with ACE-Step 1.5 (XL sft; MIT licence, generated music may be used commercially). Original lyrics; synthetic singing voice from text only (no voice cloning, no reference audio).",
    "source": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off), take NL-EN-A, seed 1129501 (its own whistle opening); ending whistle = ACE-Step 1.5 turbo + Codex whistle LoRA (seed 1129602, 102 bpm E minor), 2 bars joined over the take's last bar; lyrics/mouth: Avatar Studio lyric-timing + sing-envelope on the same WAV",
-   "origin": "starline"
+   "origin": "starline",
+   "master": "raw"
   },
   {
    "id": "little-lantern-vi",
@@ -660,7 +669,8 @@
    "credit": "Songs © 2026 Bui Cong Nguyen (solluxlabs.com). Music made with ACE-Step 1.5.",
    "licence": "Generated locally with ACE-Step 1.5 (XL sft; MIT licence, generated music may be used commercially). Original lyrics; synthetic singing voice from text only (no voice cloning, no reference audio).",
    "source": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off), take NL-VI-B, seed 1129515; whistles = ACE-Step 1.5 turbo + Codex whistle LoRA (seeds 1129601 / 1129602, 102 bpm E minor): 4.72 s before the take, 2 bars over its last bar; lyrics/mouth: Avatar Studio lyric-timing + sing-envelope on the same WAV",
-   "origin": "starline"
+   "origin": "starline",
+   "master": "raw"
   },
   {
    "id": "open-the-window-slow-en",
@@ -695,7 +705,8 @@
    "credit": "Songs © 2026 Bui Cong Nguyen (solluxlabs.com). Music made with ACE-Step 1.5.",
    "licence": "Generated locally with ACE-Step 1.5 (XL sft; MIT licence, generated music may be used commercially). Original lyrics; synthetic singing voice from text only (no voice cloning, no reference audio).",
    "source": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off), remake take OW2-EN-B, seed 1129702 (100 bpm, tighter lyrics); lyrics/mouth: Avatar Studio lyric-timing + sing-envelope on the same WAV",
-   "origin": "starline"
+   "origin": "starline",
+   "master": "raw"
   },
   {
    "id": "golden-rails-en",
@@ -729,7 +740,8 @@
    "credit": "Songs © 2026 Bui Cong Nguyen (solluxlabs.com). Music made with ACE-Step 1.5.",
    "licence": "Generated locally with ACE-Step 1.5 (XL sft; MIT licence, generated music may be used commercially). Original lyrics; synthetic singing voice from text only (no voice cloning, no reference audio).",
    "source": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft + acestep-5Hz-lm-1.7B), take EN-C, seed 1127004",
-   "origin": "starline"
+   "origin": "starline",
+   "master": "raw"
   },
   {
    "id": "golden-rails-vi",
@@ -763,7 +775,8 @@
    "credit": "Songs © 2026 Bui Cong Nguyen (solluxlabs.com). Music made with ACE-Step 1.5.",
    "licence": "Generated locally with ACE-Step 1.5 (XL sft; MIT licence, generated music may be used commercially). Original lyrics; synthetic singing voice from text only (no voice cloning, no reference audio).",
    "source": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft + acestep-5Hz-lm-1.7B), take VI-B, seed 1127011",
-   "origin": "starline"
+   "origin": "starline",
+   "master": "raw"
   },
   {
    "id": "slow-light",
@@ -1805,7 +1818,8 @@
    "credit": "Songs © 2026 Bui Cong Nguyen (solluxlabs.com). Music made with ACE-Step 1.5.",
    "licence": "Generated locally with ACE-Step 1.5 (XL sft; MIT licence, generated music may be used commercially). Original lyrics; synthetic singing voice from text only (no voice cloning, no reference audio).",
    "source": "ACE-Step 1.5 XL sft, take HUM-A, seed 1127023",
-   "origin": "starline"
+   "origin": "starline",
+   "master": "raw"
   }
  ]
 }

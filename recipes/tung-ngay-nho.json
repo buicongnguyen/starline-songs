@@ -1,0 +1,40 @@
+{
+ "recipe": 1,
+ "id": "tung-ngay-nho",
+ "kind": "studio",
+ "meta": {
+  "title": "Từng Ngày Nhỏ",
+  "lang": "vi",
+  "instrumental": false,
+  "mood": "slow",
+  "style": "mix",
+  "bpm": 99.9956,
+  "offset": 2.1302,
+  "duration": 160.7872,
+  "bars": 66,
+  "description": "Light Vietnamese acoustic pop (small days, 100 bpm): young warm female vocal, strummed guitar, piano, bass, steady backbeat.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude; synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics (tools/dance-music/songs-pipeline/lyrics/tnn-v2-1027.md), vocal language vi, seed 7214, caption: modern Vietnamese light acoustic pop, V-pop, mid-tempo pop ballad, 100 bpm, 4/4, young warm female vocal singing in Vietnamese, clear diction, close-mic, low-mid range, no belting, clean acoustic guitar strumming, piano chords, warm bass, light pop drums with a steady backbeat on 2 and 4, consistent groove, steady tempo, catchy melody, repeated chorus melody, clear verse to pre-chorus to chorus lift, short phrases, hopeful, bright warm mix, voice in front",
+  "origin": "avatar-studio",
+  "lufs": -16.06,
+  "truePeakDb": -1.19
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "tung-ngay-nho.m4a",
+  "sha256": "f014f7c41efed8526bbd9ef644926d4832914d28b6a23106044f32ea282e1a12"
+ },
+ "history": [
+  {
+   "ver": "4a610250",
+   "date": "2026-11-28",
+   "sha256": "f014f7c41efed8526bbd9ef644926d4832914d28b6a23106044f32ea282e1a12",
+   "lufs": -16.06,
+   "truePeakDb": -1.19,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

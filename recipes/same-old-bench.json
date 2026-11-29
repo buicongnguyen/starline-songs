@@ -1,0 +1,40 @@
+{
+ "recipe": 1,
+ "id": "same-old-bench",
+ "kind": "studio",
+ "meta": {
+  "title": "Same Old Bench",
+  "lang": "en",
+  "instrumental": false,
+  "mood": "slow",
+  "style": "cute",
+  "bpm": 85.0017,
+  "offset": 2.2402,
+  "duration": 160.6047,
+  "bars": 56,
+  "description": "Warm acoustic guitar pop (meeting an old friend on the same park bench): warm male vocal, strummed guitar, light drums.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude; synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics (tools/dance-music/songs-pipeline/lyrics/pop-slow-1105.md), vocal language en, seed 5508, caption: warm acoustic guitar pop, strummed acoustic guitar leads, fingerpicked fills, warm bass, light live drums with a soft kick and a snare on two and four, gentle tambourine, nostalgic and happy, warm friendly adult male vocal, clear English diction, close-mic, gentle, no belting, no sudden high notes, no shouting, low-mid range, melody moves in small steps, melody stays flat and gentle going into the chorus, no rise before the chorus, the chorus stays in the same range as the verses, short phrases with a breath between lines, steady slow pulse, clear soft kick on every beat, steady tempo, very short intro, catchy singable chorus, voice in front, clean warm modern mix",
+  "origin": "avatar-studio",
+  "lufs": -14.06,
+  "truePeakDb": -1.15
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "same-old-bench.m4a",
+  "sha256": "ffa099b4f32e52f047a2498641389bb2db2ac41cb4d787f7ad91c13c9a60ae8c"
+ },
+ "history": [
+  {
+   "ver": "e495f0c7",
+   "date": "2026-11-28",
+   "sha256": "ffa099b4f32e52f047a2498641389bb2db2ac41cb4d787f7ad91c13c9a60ae8c",
+   "lufs": -14.06,
+   "truePeakDb": -1.15,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

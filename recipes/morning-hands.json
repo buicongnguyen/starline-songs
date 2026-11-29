@@ -1,0 +1,40 @@
+{
+ "recipe": 1,
+ "id": "morning-hands",
+ "kind": "studio",
+ "meta": {
+  "title": "Morning Hands",
+  "lang": "en",
+  "instrumental": false,
+  "mood": "tender",
+  "style": "mix",
+  "bpm": 95.009,
+  "offset": 2.0612,
+  "duration": 169.0322,
+  "bars": 66,
+  "description": "Tender mid-tempo song: soft breathy female vocal, nylon guitar, felt piano, light claps.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude (Opus 5.5); synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics, vocal language en, seed 6201, caption: tender mid-tempo acoustic pop, soft breathy female vocal, close-mic, gentle vibrato, no belting, clear English diction, nylon-string guitar, felt piano, soft pads, brushed drums, light claps, warm bass, sparse arrangement with the voice in front, gentle dance groove, warm and hopeful, clean warm mix",
+  "origin": "avatar-studio",
+  "lufs": -16.05,
+  "truePeakDb": -1.51
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "morning-hands.m4a",
+  "sha256": "113a545c69da4b44b4eab63d8a2e8730454dc521d74ce0aeb5d9403777f2b82d"
+ },
+ "history": [
+  {
+   "ver": "6ff8a952",
+   "date": "2026-11-28",
+   "sha256": "113a545c69da4b44b4eab63d8a2e8730454dc521d74ce0aeb5d9403777f2b82d",
+   "lufs": -16.05,
+   "truePeakDb": -1.51,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

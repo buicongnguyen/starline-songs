@@ -1,0 +1,40 @@
+{
+ "recipe": 1,
+ "id": "trong-ba-lo-co-me",
+ "kind": "studio",
+ "meta": {
+  "title": "Trong Ba Lô Có Mẹ",
+  "lang": "vi",
+  "instrumental": false,
+  "mood": "tender",
+  "style": "cute",
+  "bpm": 69.0013,
+  "offset": 0.2441,
+  "duration": 226.5769,
+  "bars": 65,
+  "description": "Tender Vietnamese ballad (Mom packs my backpack, from childhood to working far away): soft male vocal, felt piano, nylon guitar, soft strings.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude; synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics (tools/dance-music/songs-pipeline/lyrics/parents-1105-sing.md), vocal language vi, seed 7135, caption: tender slow Vietnamese pop ballad, V-pop, clear bright adult male vocal singing in Vietnamese, crisp clear pronunciation, every word clear, smooth voice, not husky, solo lead vocal, felt piano, nylon-string guitar, soft strings join from the second chorus, light brushed drums, sparse arrangement, warm and tender, close-mic, gentle, no belting, no sudden high notes, no shouting, low-mid range, melody moves in small steps, melody stays flat and gentle going into the chorus, no rise before the chorus, the chorus stays in the same range as the verses, short phrases with a breath between lines, steady slow pulse, clear soft kick on every beat, steady tempo, very short intro, short instrumental breaks, catchy singable chorus, voice in front, clean warm modern mix",
+  "origin": "avatar-studio",
+  "lufs": -14.06,
+  "truePeakDb": -1.78
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "trong-ba-lo-co-me.m4a",
+  "sha256": "7916a3a13c6353874d3df1836fd67f1dc61e1701929b0ca7c6453583bba4a6a3"
+ },
+ "history": [
+  {
+   "ver": "43ae9e06",
+   "date": "2026-11-28",
+   "sha256": "7916a3a13c6353874d3df1836fd67f1dc61e1701929b0ca7c6453583bba4a6a3",
+   "lufs": -14.06,
+   "truePeakDb": -1.78,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

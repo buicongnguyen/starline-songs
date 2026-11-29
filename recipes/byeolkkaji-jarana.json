@@ -1,0 +1,40 @@
+{
+ "recipe": 1,
+ "id": "byeolkkaji-jarana",
+ "kind": "studio",
+ "meta": {
+  "title": "별까지 자라나",
+  "lang": "ko",
+  "instrumental": false,
+  "mood": "uplifting",
+  "style": "kpop",
+  "bpm": 96.9935,
+  "offset": 0.839,
+  "duration": 179.2453,
+  "bars": 72,
+  "description": "Uplifting Korean pop anthem (stars over a long road, growing one hand-span taller every day): male vocal, four-on-the-floor drums, synth arpeggio, bells, claps.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude; synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics (tools/dance-music/songs-pipeline/lyrics/inspire-1105-sing.md), vocal language ko, seed 8335, caption: uplifting inspirational Korean pop anthem, hopeful and warm, starry night-sky feel, synth arpeggio and bell accents, warm clear young male vocal singing in Korean, clear Korean diction, smooth voice, not husky, four-on-the-floor pop drums, light verses with muted guitar and synth plucks, the pre-chorus builds with rising drums and claps, big full chorus with punchy drums, bright synths and electric guitars, a stripped-down bridge breakdown, then a bigger final chorus, warm bass, clear not breathy voice, solo lead vocal, relaxed warm voice in a low-mid range, no shouting, no strained high notes, a moderate lift into the chorus, chorus in a comfortable mid range, melody mostly in steps, every word clear, a breath between lines, steady tempo, steady kick on every beat, very short intro, catchy singable chorus, voice in front, clean bright modern mix",
+  "origin": "avatar-studio",
+  "lufs": -14.07,
+  "truePeakDb": -1.26
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "byeolkkaji-jarana.m4a",
+  "sha256": "b57d890a0db9353d437ba0d31ba31c05152f1a0073d5ac2229ac969a60e02e47"
+ },
+ "history": [
+  {
+   "ver": "5badbd77",
+   "date": "2026-11-28",
+   "sha256": "b57d890a0db9353d437ba0d31ba31c05152f1a0073d5ac2229ac969a60e02e47",
+   "lufs": -14.07,
+   "truePeakDb": -1.26,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

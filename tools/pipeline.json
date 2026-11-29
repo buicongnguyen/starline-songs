@@ -1,0 +1,67 @@
+{
+ "note": "Settings of the song pipeline (tools/songs.py). Roots name the folders a recipe's paths start from ({game}/..., {studio}/..., {masters}/...); an environment variable STARLINE_<ROOT> (e.g. STARLINE_GAME) overrides one. Master presets are named chains; a recipe picks one by name. Change a preset only together with a note in README 'Master presets': a song re-mastered with it gets a new version.",
+ "roots": {
+  "game": "C:/Users/n/source/repos/3D_game_scene",
+  "studio": "C:/Users/n/source/repos/3D_claudeopus55/tmp/avatar-unified-lan/public/songs",
+  "masters": ".masters"
+ },
+ "encode": {
+  "codec": "aac",
+  "bitrate": "160k",
+  "sampleRate": 44100,
+  "channels": 2,
+  "ffmpeg": "7.1",
+  "note": "AAC-LC (ffmpeg's native encoder), moov first. Made ONCE from the lossless master: never from another lossy file. ffmpeg is imageio-ffmpeg's bundled build; another ffmpeg version encodes valid but different bytes (verify reports it)."
+ },
+ "loudness": {
+  "targetLufs": -16.0,
+  "maxTruePeakDb": -1.0,
+  "gainDb": [-6.0, 3.0],
+  "note": "maxTruePeakDb: measured on the encoded .m4a (ffmpeg ebur128). gainDb: the play-time level to targetLufs written in index.json, clamped to this range and never louder than the song's true-peak headroom to maxTruePeakDb."
+ },
+ "finishes": {
+  "legacy": {
+   "lufs": -16.0,
+   "peakCeilingDb": -3.0,
+   "lookaheadMs": 2.0,
+   "releaseMs": 80.0,
+   "note": "Loudness to -16 LUFS (pyloudnorm), then a sample-peak limiter at -3 dBFS. How every Starline song was finished until 2026-11-29; kept unchanged so those versions rebuild byte for byte."
+  },
+  "true-peak": {
+   "lufs": -16.0,
+   "truePeakCeilingDb": -1.5,
+   "lookaheadMs": 1.5,
+   "releaseMs": 100.0,
+   "oversample": 4,
+   "note": "Loudness to -16 LUFS (pyloudnorm, linear gain), then a look-ahead limiter on the 4x oversampled (true) peak at -1.5 dBTP, only where a peak passes it; the AAC encode then stays at or under -1 dBTP (checked; the ceiling steps down if it does not)."
+  }
+ },
+ "presets": {
+  "raw": {
+   "chain": [],
+   "finish": "legacy",
+   "note": "No EQ or compression: the take as rendered, loudness matched."
+  },
+  "light": {
+   "chain": [
+    "highpass=f=30",
+    "equalizer=f=300:t=q:w=1:g=-1",
+    "highshelf=f=10000:g=1",
+    "acompressor=threshold=-20dB:ratio=1.8:attack=30:release=200:makeup=1"
+   ],
+   "finish": "true-peak",
+   "note": "The light chain (mastering A/B 2026-11-29, 'ff'): 30 Hz high-pass, -1 dB at 300 Hz (Q 1), +1 dB shelf above 10 kHz, glue compression 1.8:1 (attack 30 ms, release 200 ms, threshold -20 dBFS, about 1-2 dB of gain reduction)."
+  },
+  "warm": {
+   "chain": [
+    "highpass=f=30",
+    "equalizer=f=300:t=q:w=1:g=-1",
+    "highshelf=f=10000:g=1",
+    "acompressor=threshold=-20dB:ratio=1.8:attack=30:release=200:makeup=1",
+    "lowshelf=f=120:g=2.5"
+   ],
+   "finish": "true-peak",
+   "note": "Warm polish (the owner's pick 2026-11-29): the light chain plus a +2.5 dB low shelf below 120 Hz, between the light songs and the bass-heavy studio masters."
+  }
+ }
+}

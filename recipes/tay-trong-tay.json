@@ -1,0 +1,41 @@
+{
+ "recipe": 1,
+ "id": "tay-trong-tay",
+ "kind": "studio",
+ "meta": {
+  "title": "Tay Trong Tay",
+  "lang": "vi",
+  "instrumental": false,
+  "mood": "tender",
+  "style": "cute",
+  "bpm": 67.9902,
+  "offset": 1.4838,
+  "duration": 146.4606,
+  "bars": 41,
+  "description": "Tender Vietnamese ballad (hand in hand): soft female vocal, felt piano, nylon guitar.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude (Opus 5.5); synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics, vocal language vi, seed 9209, caption: tender slow Vietnamese ballad, soft breathy female vocal singing in Vietnamese, close-mic, slow clear diction, gentle vibrato, no belting, felt piano, nylon-string guitar, soft warm pads, light brushed drums, sparse arrangement with the voice in front, calm and loving, clean warm mix",
+  "origin": "avatar-studio",
+  "supersedes": "nhip-cham",
+  "lufs": -16.04,
+  "truePeakDb": -1.76
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "tay-trong-tay.m4a",
+  "sha256": "57aa450f94e8927497684245870ad7828094a495613591132f83c7803633a9ef"
+ },
+ "history": [
+  {
+   "ver": "3cae9cb1",
+   "date": "2026-11-28",
+   "sha256": "57aa450f94e8927497684245870ad7828094a495613591132f83c7803633a9ef",
+   "lufs": -16.04,
+   "truePeakDb": -1.76,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

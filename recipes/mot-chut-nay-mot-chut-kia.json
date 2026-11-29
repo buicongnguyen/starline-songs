@@ -1,0 +1,40 @@
+{
+ "recipe": 1,
+ "id": "mot-chut-nay-mot-chut-kia",
+ "kind": "studio",
+ "meta": {
+  "title": "Một Chút Này, Một Chút Kia",
+  "lang": "vi",
+  "instrumental": false,
+  "mood": "uplifting",
+  "style": "cute",
+  "bpm": 84.0021,
+  "offset": 2.5759,
+  "duration": 234.2488,
+  "bars": 81,
+  "description": "Light Vietnamese acoustic pop (cooking Mom's braised pork from an internet recipe; Mom says a little of this, a little of that): female vocal, strummed guitar, cajón, claps.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude; synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics (tools/dance-music/songs-pipeline/lyrics/parents-1105-sing.md), vocal language vi, seed 7332, caption: light warm Vietnamese acoustic pop, V-pop, bright clear young female vocal singing in Vietnamese, crisp clear pronunciation, every word clear, smooth voice, solo lead vocal, strummed acoustic guitar, a soft kick drum on every beat and a light snare on two and four, light cajón and shaker, a little piano, soft hand claps on the chorus, tight steady groove, sparse arrangement, cheerful and warm, close-mic, gentle, no belting, no sudden high notes, no shouting, low-mid range, melody moves in small steps, melody stays flat and gentle going into the chorus, no rise before the chorus, the chorus stays in the same range as the verses, short phrases with a breath between lines, steady relaxed pulse, clear soft kick on every beat, steady tempo, very short intro, short instrumental breaks, catchy singable chorus, voice in front, clean warm modern mix",
+  "origin": "avatar-studio",
+  "lufs": -14.05,
+  "truePeakDb": -1.14
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "mot-chut-nay-mot-chut-kia.m4a",
+  "sha256": "c5a41a860070bd2158766d4e40e97292494a09b0aa6c446cdf4872570a93c48f"
+ },
+ "history": [
+  {
+   "ver": "94456296",
+   "date": "2026-11-28",
+   "sha256": "c5a41a860070bd2158766d4e40e97292494a09b0aa6c446cdf4872570a93c48f",
+   "lufs": -14.05,
+   "truePeakDb": -1.14,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

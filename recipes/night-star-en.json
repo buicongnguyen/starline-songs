@@ -1,0 +1,69 @@
+{
+ "recipe": 1,
+ "id": "night-star-en",
+ "kind": "song",
+ "meta": {
+  "title": "Night Star",
+  "lang": "en",
+  "instrumental": false,
+  "mood": "dreamy glowing electro-pop",
+  "style": "mix",
+  "key": "E minor",
+  "singer": "night-star",
+  "description": "The Night Star's song (Starline night festival): dreamy, glowing electro-pop with a soaring chorus - find light in the dark, the stars guide you home.",
+  "licence": "Generated locally with ACE-Step 1.5 (XL sft; MIT licence, generated music may be used commercially). Original lyrics; synthetic singing voice from text only (no voice cloning, no reference audio).",
+  "source": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off), take NS-EN-A, seed 1128401; lyrics/mouth: Avatar Studio lyric-timing + sing-envelope on the same WAV",
+  "origin": "starline",
+  "bpm": 102.0,
+  "offset": 0.38
+ },
+ "take": {
+  "model": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off)",
+  "label": "NS-EN-A",
+  "plan": "sft-night-star-en",
+  "seed": 1128401,
+  "caption": "dreamy moody electro-pop, dark and glowing night song, mysterious but hopeful, ethereal airy young female vocal singing in English, shimmering synth arpeggio, deep electric bass guitar, live pop drums with a soft kick on every beat and claps on two and four, piano chords, warm strings, builds to a soaring full chorus, clear English diction, one lead singer, narrow melody that moves in small steps, no sudden high notes, no belting, very short intro, vocal clearly in front of the band, clean glowing mix",
+  "bpm": 104,
+  "key": "E minor",
+  "duration": 160,
+  "steps": 50,
+  "cfg": 7.0,
+  "shift": 1.0,
+  "dit": "acestep-v15-xl-sft",
+  "lm": "acestep-5Hz-lm-1.7B",
+  "log": "{game}/.tools/kotone-songs2/out/generation-log-sft.json",
+  "audio": {
+   "path": "{game}/.tools/kotone-songs2/out/sft-night-star-en/97939163-fe8d-f780-1c5c-dcaa3889505e.wav",
+   "sha256": "1a5ffdaec2b73b22e4acd50795ba93bb2055a420edea6b7512cba03de85731c5"
+  }
+ },
+ "source": {
+  "path": "{game}/.tools/kotone-songs2/out/sft-night-star-en/97939163-fe8d-f780-1c5c-dcaa3889505e.wav",
+  "sha256": "1a5ffdaec2b73b22e4acd50795ba93bb2055a420edea6b7512cba03de85731c5",
+  "pcmSha256": "d26b72b2ce2df890c12a8b5ab35acd67958bea2de4ec6a0573d6fac51923fef5",
+  "sampleRate": 48000,
+  "frames": 7680000,
+  "format": "WAV float32"
+ },
+ "master": {
+  "preset": "raw"
+ },
+ "encode": {
+  "comment": "Music made with ACE-Step 1.5; original lyrics; synthetic voice"
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio lyric-timing + sing-envelope on the same WAV ({game}/.tools/kotone-songs2/pkg/public/songs/NS-EN-A.lyrics.json / .mouth.json); beats kotone-beats@3"
+ },
+ "history": [
+  {
+   "ver": "bba86d4c",
+   "date": "2026-11-28",
+   "preset": "raw",
+   "sha256": "4f8867e20c03b2676272c7cb86190a7ffaae33307c5e18dfb2eeb622ab956621",
+   "lufs": -16.1,
+   "truePeakDb": -5.0,
+   "note": "8c2186b Add 8 new Starline songs: Open the Window, Sunny Little Days, Breathe Easy, Night Star (EN + VI)"
+  }
+ ]
+}

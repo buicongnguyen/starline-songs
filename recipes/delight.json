@@ -1,0 +1,39 @@
+{
+ "recipe": 1,
+ "id": "delight",
+ "kind": "studio",
+ "meta": {
+  "title": "Delight",
+  "instrumental": true,
+  "mood": "bright and warm",
+  "style": "cute",
+  "bpm": 108.0039,
+  "offset": 0.2925,
+  "duration": 93.6225,
+  "bars": 36,
+  "description": "Feel-good pop: ukulele strums, glockenspiel, handclaps, light bouncy drums.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original instrumental output, no vocals, no named artist or song imitated. See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), seed 1101, caption: bright warm feel-good pop instrumental, cheerful ukulele strums, glockenspiel melody, handclaps, light bouncy drums, playful piano chords, warm bass, sunny happy mood, clean modern mix",
+  "origin": "avatar-studio",
+  "lufs": -14.23,
+  "truePeakDb": -1.95
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "delight.m4a",
+  "sha256": "9d9d69215d18b790cce27a3b9d028741884680856c90d6dcce6f6a3deb4f59c3"
+ },
+ "history": [
+  {
+   "ver": "684c71f3",
+   "date": "2026-11-28",
+   "sha256": "9d9d69215d18b790cce27a3b9d028741884680856c90d6dcce6f6a3deb4f59c3",
+   "lufs": -14.23,
+   "truePeakDb": -1.95,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

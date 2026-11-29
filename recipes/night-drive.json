@@ -1,0 +1,39 @@
+{
+ "recipe": 1,
+ "id": "night-drive",
+ "kind": "studio",
+ "meta": {
+  "title": "Night Drive",
+  "instrumental": true,
+  "mood": "smooth synth",
+  "style": "hiphop",
+  "bpm": 100.0035,
+  "offset": 0.0222,
+  "duration": 91.219,
+  "bars": 28,
+  "description": "Warm analog-style synth pads, pulsing bass, gated drums.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original instrumental output, no vocals, no named artist or song imitated. See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), seed 6105, caption: smooth synthwave instrumental, warm analog synth pads, pulsing bass arpeggio, gated snare drums, dreamy chorus lead synth, night city drive, relaxed and cool",
+  "origin": "avatar-studio",
+  "lufs": -14.14,
+  "truePeakDb": -1.81
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "night-drive.m4a",
+  "sha256": "df22077f451bba8b296d0c259a81c4d9f9466a67567ba6eb8b16378b48c95d6b"
+ },
+ "history": [
+  {
+   "ver": "c8a51d8a",
+   "date": "2026-11-28",
+   "sha256": "df22077f451bba8b296d0c259a81c4d9f9466a67567ba6eb8b16378b48c95d6b",
+   "lufs": -14.14,
+   "truePeakDb": -1.81,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

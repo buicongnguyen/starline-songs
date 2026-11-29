@@ -1,0 +1,40 @@
+{
+ "recipe": 1,
+ "id": "small-steps",
+ "kind": "studio",
+ "meta": {
+  "title": "Small Steps",
+  "lang": "en",
+  "instrumental": false,
+  "mood": "slow",
+  "style": "cute",
+  "bpm": 81.9957,
+  "offset": 0.0641,
+  "duration": 161.2982,
+  "bars": 55,
+  "description": "Inspiring acoustic soul: warm low male vocal, acoustic guitar, soft claps, Rhodes.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude (Opus 5.5); synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics, vocal language en, seed 8314, bridge tag [Bridge - soft, low, gentle] (2026-10-21 bridge fix), caption: tender acoustic soul, soft warm low male vocal, baritone, intimate and calm, gentle low register throughout, no belting, no falsetto, clear English diction, strummed acoustic guitar, soft claps, mellow Rhodes electric piano, laid-back drums, round bass, slow groove, warm and hopeful, clean modern mix",
+  "origin": "avatar-studio",
+  "lufs": -14.13,
+  "truePeakDb": -1.3
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "small-steps.m4a",
+  "sha256": "ea5de09ccf4f343938b1f15fb550f2535e805a25eb5250185f5d2e4f0ff3ff5f"
+ },
+ "history": [
+  {
+   "ver": "b6ad2715",
+   "date": "2026-11-28",
+   "sha256": "ea5de09ccf4f343938b1f15fb550f2535e805a25eb5250185f5d2e4f0ff3ff5f",
+   "lufs": -14.13,
+   "truePeakDb": -1.3,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

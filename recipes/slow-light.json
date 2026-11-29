@@ -1,0 +1,40 @@
+{
+ "recipe": 1,
+ "id": "slow-light",
+ "kind": "studio",
+ "meta": {
+  "title": "Slow Light",
+  "lang": "en",
+  "instrumental": false,
+  "mood": "slow",
+  "style": "cute",
+  "bpm": 74.0037,
+  "offset": 0.7398,
+  "duration": 179.3591,
+  "bars": 55,
+  "description": "Warm pop ballad: soft female vocal, piano, light strings, gentle drums.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude (Opus 5.5); synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics, vocal language en, seed 7101, caption: warm slow pop ballad, soft breathy female vocal, clear English diction, gentle piano, light strings, soft brushed drums, warm bass, slow dance, tender and hopeful, clean modern mix",
+  "origin": "avatar-studio",
+  "lufs": -14.09,
+  "truePeakDb": -1.47
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "slow-light.m4a",
+  "sha256": "450f6fa2d246e5afefc4329f4c9e0f12b257b54b297d4ce60815aab25ffb372a"
+ },
+ "history": [
+  {
+   "ver": "7d9d10e5",
+   "date": "2026-11-28",
+   "sha256": "450f6fa2d246e5afefc4329f4c9e0f12b257b54b297d4ce60815aab25ffb372a",
+   "lufs": -14.09,
+   "truePeakDb": -1.47,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

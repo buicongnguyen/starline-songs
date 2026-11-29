@@ -1,0 +1,40 @@
+{
+ "recipe": 1,
+ "id": "soft-rain-afternoon",
+ "kind": "studio",
+ "meta": {
+  "title": "Soft Rain Afternoon",
+  "lang": "en",
+  "instrumental": false,
+  "mood": "tender",
+  "style": "cute",
+  "bpm": 69.9999,
+  "offset": 3.133,
+  "duration": 164.5261,
+  "bars": 47,
+  "description": "Soft slow synth pop (a cozy rainy afternoon, rest is a gift): breathy female vocal, Rhodes, soft synth pads, gentle electronic beat.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude; synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics (tools/dance-music/songs-pipeline/lyrics/pop-slow-1105.md), vocal language en, seed 5405, caption: soft slow synth pop, cozy and dreamy, warm Rhodes electric piano, soft analog synth pads, gentle electronic drum beat with a soft kick and a rim click, round sub bass, soft clear female vocal, clear English diction, close-mic, gentle, no belting, no sudden high notes, no shouting, low-mid range, melody moves in small steps, melody stays flat and gentle going into the chorus, no rise before the chorus, the chorus stays in the same range as the verses, short phrases with a breath between lines, steady slow pulse, clear soft kick on every beat, steady tempo, very short intro, catchy singable chorus, voice in front, clean warm modern mix",
+  "origin": "avatar-studio",
+  "lufs": -14.44,
+  "truePeakDb": -2.06
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "soft-rain-afternoon.m4a",
+  "sha256": "b3d73f244c3e021649cb125b717ef967871f3fc5fb68bbf634415f518075fa06"
+ },
+ "history": [
+  {
+   "ver": "e473e147",
+   "date": "2026-11-28",
+   "sha256": "b3d73f244c3e021649cb125b717ef967871f3fc5fb68bbf634415f518075fa06",
+   "lufs": -14.44,
+   "truePeakDb": -2.06,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

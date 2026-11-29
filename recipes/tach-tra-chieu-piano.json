@@ -1,0 +1,41 @@
+{
+ "recipe": 1,
+ "id": "tach-tra-chieu-piano",
+ "kind": "studio",
+ "meta": {
+  "title": "Tách Trà Chiều (Piano)",
+  "lang": "vi",
+  "instrumental": false,
+  "mood": "tender",
+  "style": "cute",
+  "bpm": 69.9994,
+  "offset": 1.4657,
+  "duration": 169.7171,
+  "bars": 49,
+  "description": "Tender Vietnamese piano ballad, studio-arranged version (an afternoon cup of tea, be kind to yourself): soft female vocal, grand piano, nylon guitar, strings, solo violin, harp.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude; synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). Instrumental arranged in code for this song and rendered offline with: Salamander Grand Piano V3 by Alexander Holm (CC BY 3.0, credit required), VSCO 2 Community Edition by Versilian Studios (CC0), FreePats instruments (CC0, or GPL-3.0 with the FreePats sound exception), Karoryfer Big Rusty Drums (CC0), Surge XT synth (GPL-3.0; covers the program, not its output) and Dragonfly Reverb (GPL-3.0; same). The instrumental (.inst.m4a) is the same band without the vocal. See songs/LICENCE.txt.",
+  "source": "Vocal: ACE-Step 1.5 XL turbo (acestep-v15-xl-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics (tools/dance-music/songs-pipeline/lyrics/pop-slow-1105.md), vocal language vi, seed 5202, shift 1.0, 8 steps, bpm 70, key G major, caption: tender slow Vietnamese pop ballad, V-pop, soft breathy young female vocal singing in Vietnamese, slow clear diction, felt piano, nylon-string guitar, soft warm pads, light brushed drums with a steady soft kick on the beats, sparse arrangement, calm and warm, close-mic, gentle, no belting, no sudden high notes, no shouting, stays in a comfortable low-mid range, short phrases with a breath between lines, melody stays gentle going into the chorus, steady slow pulse, steady tempo, the beat starts with the first verse and never drops out, very short intro, catchy singable chorus, voice in front, clean warm modern mix. Band: the Demucs htdemucs vocal stem of that take over an instrumental arranged in code for it (MIDI parts on the take's beat grid, G major) and rendered offline: Salamander Grand Piano V3 (grand piano), FreePats Spanish Classical Guitar (nylon guitar), VSCO 2 Community Edition (violin, viola, cello sections, solo violin, contrabass, harp, soft pipe organ), Karoryfer Big Rusty Drums (drums); Dragonfly Reverb (hall and plate); mixed with vocal-keyed ducking and mastered 2026-11-14 (-14 LUFS, -1.5 dBTP ceiling); the studio package only cut the fade on a bar line. Credits: songs/LICENCE.txt.",
+  "origin": "avatar-studio",
+  "variantOf": "tach-tra-chieu",
+  "lufs": -14.07,
+  "truePeakDb": -1.32
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "tach-tra-chieu-piano.m4a",
+  "sha256": "a52efd5f816535862af61d46edd8327cc57f5b2b11e2d9b22bd2549c946bb0eb"
+ },
+ "history": [
+  {
+   "ver": "58db9c57",
+   "date": "2026-11-28",
+   "sha256": "a52efd5f816535862af61d46edd8327cc57f5b2b11e2d9b22bd2549c946bb0eb",
+   "lufs": -14.07,
+   "truePeakDb": -1.32,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

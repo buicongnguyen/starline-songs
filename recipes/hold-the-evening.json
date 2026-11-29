@@ -1,0 +1,41 @@
+{
+ "recipe": 1,
+ "id": "hold-the-evening",
+ "kind": "studio",
+ "meta": {
+  "title": "Hold the Evening",
+  "lang": "en",
+  "instrumental": false,
+  "mood": "tender",
+  "style": "cute",
+  "bpm": 73.9992,
+  "offset": 1.7862,
+  "duration": 167.4434,
+  "bars": 51,
+  "description": "Tender ballad: soft breathy female vocal, felt piano, nylon guitar, soft pads, brushed drums.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude (Opus 5.5); synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics, vocal language en, seed 7202, caption: tender intimate ballad, soft breathy female vocal, close-mic, gentle vibrato, no belting, clear English diction, felt piano, nylon-string guitar, soft warm pads, brushed drums, warm bass, sparse arrangement with the voice in front, slow dance, calm and loving, clean warm mix",
+  "origin": "avatar-studio",
+  "supersedes": "slow-light",
+  "lufs": -16.05,
+  "truePeakDb": -3.22
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "hold-the-evening.m4a",
+  "sha256": "56e3cf74217372cce57f6f1cbd6d8e480339af720072c7a1c58b1aec3b069668"
+ },
+ "history": [
+  {
+   "ver": "d904933b",
+   "date": "2026-11-28",
+   "sha256": "56e3cf74217372cce57f6f1cbd6d8e480339af720072c7a1c58b1aec3b069668",
+   "lufs": -16.05,
+   "truePeakDb": -3.22,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

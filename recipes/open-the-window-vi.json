@@ -1,0 +1,101 @@
+{
+ "recipe": 1,
+ "id": "open-the-window-vi",
+ "kind": "song",
+ "meta": {
+  "title": "Mở Cửa Ra Đi",
+  "lang": "vi",
+  "instrumental": false,
+  "mood": "upbeat dance anthem",
+  "style": "kpop",
+  "key": "G major",
+  "description": "Starline Sing & Play: Open the Window in Vietnamese, a bright V-pop dance anthem. Opens with a gentle whistle.",
+  "licence": "Generated locally with ACE-Step 1.5 (XL sft; MIT licence, generated music may be used commercially). Original lyrics; synthetic singing voice from text only (no voice cloning, no reference audio).",
+  "source": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off), take OW-VI-B, seed 1128112; lyrics/mouth: Avatar Studio lyric-timing + sing-envelope on the same WAV; new intro 2026-11-28: whistle by ACE-Step 1.5 repaint of the first 3 bars (XL sft 50 steps CFG 7 shift 1, 2.48 s outpainted, seed 1128502); shouted intro calls muted (Demucs vocal estimate subtracted)",
+  "origin": "starline",
+  "bpm": 126.3396,
+  "offset": 0.01,
+  "lyricsNote": "New intro (2026-11-28): the shouted 'Hây! Mở cửa ra!' calls are muted and a gentle whistle (about 4 s) opens the song; the rest is the same take, 2.48 s later."
+ },
+ "take": {
+  "model": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off)",
+  "label": "OW-VI-B",
+  "plan": "sft-open-window-vi",
+  "seed": 1128112,
+  "caption": "bright energetic V-pop dance anthem, uplifting and inspiring Vietnamese freedom song, confident bright young female vocal singing in Vietnamese, playful group chant vocals, punchy live pop drums with a strong kick on every beat and claps on two and four, driving electric bass guitar, bright piano chords, clean electric guitar, brass stabs, builds to a full band chorus, dance break with claps, slow clear Vietnamese diction, one lead singer, narrow melody that moves in small steps, no sudden high notes, no belting, very short intro, vocal clearly in front of the band, clean punchy mix",
+  "bpm": 124,
+  "key": "G major",
+  "duration": 160,
+  "steps": 50,
+  "cfg": 7.0,
+  "shift": 1.0,
+  "dit": "acestep-v15-xl-sft",
+  "lm": "acestep-5Hz-lm-1.7B",
+  "log": "{game}/.tools/kotone-songs2/out/generation-log-sft.json",
+  "audio": {
+   "path": "{game}/.tools/kotone-songs2/out/sft-open-window-vi/6143b251-3337-a6b4-b4db-d8c903b29e1b.wav",
+   "sha256": "f556077df279ed1915874b6a80a533bd1f586f61f2c0fa2da44070b0b456014c"
+  }
+ },
+ "joins": [
+  {
+   "op": "splice",
+   "head": {
+    "path": "{game}/.tools/kotone-songs2/intro-1128/out/vi-3bar/546e53e5-9f9e-63e7-0206-60a9052c2d5f.wav",
+    "sha256": "a2efdcf97faa30fde52b8ad395bfd29d8ba540a7d7b7f5f7a6d1e699b8c0a215"
+   },
+   "base": {
+    "path": "{game}/.tools/kotone-songs2/intro-1128/work/vi.clean.wav",
+    "sha256": "1749bdcb02cccd183d6a3d4b46c9e64192deb3873c3d08ddacabafd6695d189f"
+   },
+   "joinSample": 158856,
+   "padSamples": 119040,
+   "bars": 3,
+   "bpm": 126.34,
+   "seed": 1128502,
+   "made": "whistle intro: ACE-Step 1.5 repaint (XL sft 50 steps CFG 7 shift 1, conservative, no normalisation) outpainting 2.48 s before the take, 3 whole bars up to the band's first downbeat (3.2295 s on the take's clock); render log {game}/.tools/kotone-songs2/intro-1128/out/repaint-log.json seed 1128502. base = the take with its a-cappella intro vocals muted (Demucs htdemucs vocal estimate subtracted up to a cosine ramp; bit-identical from the ramp's end): {game}/.tools/kotone-songs2/intro-1128/tools/clean_intro.py; joined by {game}/.tools/kotone-songs2/intro-1128/tools/assemble.py",
+   "result": {
+    "durationS": 162.48,
+    "joinNewS": 5.7895
+   }
+  }
+ ],
+ "source": {
+  "path": "{game}/.tools/kotone-songs2/intro-1128/final/vi.master.wav",
+  "sha256": "bbe27a7e831f5ad129afc47d5891f6df177de4d0c513f386738a52ad0ac51e36",
+  "pcmSha256": "9062773d04149c5f3f3383ad08f6d94ca1ee028464bc064ee702c25c8bffb8f7",
+  "sampleRate": 48000,
+  "frames": 7799040,
+  "format": "WAV float32"
+ },
+ "master": {
+  "preset": "raw"
+ },
+ "encode": {
+  "comment": "Music made with ACE-Step 1.5; original lyrics; synthetic voice; whistle intro by ACE-Step repaint"
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio lyric-timing + sing-envelope on the same WAV ({game}/.tools/kotone-songs2/pkg/public/songs/OW-VI-B.lyrics.json / .mouth.json); then 2.48 s later, the intro line dropped, the mouth closed up to 15.5 s (muted calls) and puckered on the whistle (stage_ow_intro.py); beats kotone-beats@3"
+ },
+ "history": [
+  {
+   "ver": "bf7fffe4",
+   "date": "2026-11-28",
+   "preset": "raw",
+   "sha256": "84d861a4db29ac96bb38001c78ea30df9b61173cb17b0336caa5007a7829aba3",
+   "lufs": -16.1,
+   "truePeakDb": -3.2,
+   "note": "8c2186b Add 8 new Starline songs: Open the Window, Sunny Little Days, Breathe Easy, Night Star (EN + VI)"
+  },
+  {
+   "ver": "667c7dbc",
+   "date": "2026-11-28",
+   "preset": "raw",
+   "sha256": "c486a46facfd938e99db9694f8706c651fd6ef1b0e9c5e454199f8d1ebf8279b",
+   "lufs": -16.1,
+   "truePeakDb": -3.5,
+   "note": "a2baf7d Open the Window EN + VI: a softer opening with a whistle intro (new versions)"
+  }
+ ]
+}

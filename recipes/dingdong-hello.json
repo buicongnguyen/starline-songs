@@ -1,0 +1,40 @@
+{
+ "recipe": 1,
+ "id": "dingdong-hello",
+ "kind": "studio",
+ "meta": {
+  "title": "딩동 Hello",
+  "lang": "ko",
+  "instrumental": false,
+  "mood": "uplifting",
+  "style": "cute",
+  "bpm": 73.4994,
+  "offset": 0.0646,
+  "duration": 166.8466,
+  "bars": 51,
+  "description": "Cute bouncy Korean pop (a little bell rings in my heart when I see you at the corner): light sweet female voice with group chants, synth bass, glockenspiel, plucks, hand claps.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude; synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics (tools/dance-music/songs-pipeline/lyrics/kpop-cute-1106.md), vocal language ko, seed 6106, shift 1.0, 8 steps, bpm 76, key C major, caption: bright cute K-pop girl group style, light sweet female head voice, playful group chant vocals, bouncy synth bass, glockenspiel bells, bright synth plucks, layered hand claps, soft kick on every beat, double-time hi-hats, builds to full catchy chorus, cheerful, one lead singer, clear Korean diction, narrow melody that moves in small steps, no sudden high notes",
+  "origin": "avatar-studio",
+  "lufs": -14.27,
+  "truePeakDb": -1.3
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "dingdong-hello.m4a",
+  "sha256": "7674257dd23f551182b668373e3323a893e65fe7434ca36034b650f72aaebb28"
+ },
+ "history": [
+  {
+   "ver": "612cc075",
+   "date": "2026-11-28",
+   "sha256": "7674257dd23f551182b668373e3323a893e65fe7434ca36034b650f72aaebb28",
+   "lufs": -14.27,
+   "truePeakDb": -1.3,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

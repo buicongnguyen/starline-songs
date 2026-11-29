@@ -1,0 +1,12 @@
+# The song pipeline (tools/songs.py). The ACE-Step demucs venv (C:\Users\n\ace-step\demucs-venv) has all of them;
+# check.py needs none (standard library). Versions: the ones that made the published files (another numpy / scipy /
+# ffmpeg gives valid files that may differ in their last bits: songs.py verify tells).
+numpy==2.5.4
+scipy==1.18.1
+soundfile==0.14.0
+pyloudnorm
+imageio-ffmpeg==0.6.0   # bundles ffmpeg 7.1 (tools/pipeline.json encode.ffmpeg)
+# beats only (songs.py beats):
+torch==2.7.1
+demucs==4.1.0
+librosa==1.0.0

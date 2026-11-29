@@ -1,0 +1,68 @@
+{
+ "recipe": 1,
+ "id": "breathe-easy-en",
+ "kind": "song",
+ "meta": {
+  "title": "Breathe Easy",
+  "lang": "en",
+  "instrumental": false,
+  "mood": "funky groove",
+  "style": "hiphop",
+  "key": "A minor",
+  "description": "Starline Sing & Play: a hip-hop / funk groove with a sung chorus about letting go of stress (step outside, walk to the river, breathe).",
+  "licence": "Generated locally with ACE-Step 1.5 (XL sft; MIT licence, generated music may be used commercially). Original lyrics; synthetic singing voice from text only (no voice cloning, no reference audio).",
+  "source": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off), take BE-EN-A, seed 1128302; lyrics/mouth: Avatar Studio lyric-timing + sing-envelope on the same WAV",
+  "origin": "starline",
+  "bpm": 97.0097,
+  "offset": 2.2305
+ },
+ "take": {
+  "model": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off)",
+  "label": "BE-EN-A",
+  "plan": "sft-breathe-easy-en",
+  "seed": 1128302,
+  "caption": "funky hip-hop groove, laid-back and relaxing feel-good summer evening song, smooth young female vocal singing in English, rhythmic half-sung verses and a sung melodic chorus, groovy live drums with a laid-back boom bap beat, slap electric bass guitar, funky clean electric guitar, warm electric piano, brass stabs, builds to a full sung chorus, funky guitar and bass break, clear English diction, one lead singer, narrow melody that moves in small steps, no sudden high notes, no belting, very short intro, vocal clearly in front of the band, clean warm mix",
+  "bpm": 96,
+  "key": "A minor",
+  "duration": 160,
+  "steps": 50,
+  "cfg": 7.0,
+  "shift": 1.0,
+  "dit": "acestep-v15-xl-sft",
+  "lm": "acestep-5Hz-lm-1.7B",
+  "log": "{game}/.tools/kotone-songs2/out/generation-log-sft.json",
+  "audio": {
+   "path": "{game}/.tools/kotone-songs2/out/sft-breathe-easy-en/b13c6a42-7433-893b-f1c1-ff9d2a14d626.wav",
+   "sha256": "b8c04d5e2e424bc8f9c91bb0b7835fb7d3c3d6d7337d7a5bdf4f4b1d7e98bdbf"
+  }
+ },
+ "source": {
+  "path": "{game}/.tools/kotone-songs2/out/sft-breathe-easy-en/b13c6a42-7433-893b-f1c1-ff9d2a14d626.wav",
+  "sha256": "b8c04d5e2e424bc8f9c91bb0b7835fb7d3c3d6d7337d7a5bdf4f4b1d7e98bdbf",
+  "pcmSha256": "1319de82c90e018ea18d438c23cb3f55d66caeda7dff6b83a407ffa6c6b563fe",
+  "sampleRate": 48000,
+  "frames": 7680000,
+  "format": "WAV float32"
+ },
+ "master": {
+  "preset": "raw"
+ },
+ "encode": {
+  "comment": "Music made with ACE-Step 1.5; original lyrics; synthetic voice"
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio lyric-timing + sing-envelope on the same WAV ({game}/.tools/kotone-songs2/pkg/public/songs/BE-EN-A.lyrics.json / .mouth.json); beats kotone-beats@3"
+ },
+ "history": [
+  {
+   "ver": "4dbd1828",
+   "date": "2026-11-28",
+   "preset": "raw",
+   "sha256": "8f4bc056fc2a11e2dec2a3b54674e8808812457309915a8bb6fa04e53174b6cc",
+   "lufs": -16.0,
+   "truePeakDb": -2.6,
+   "note": "8c2186b Add 8 new Starline songs: Open the Window, Sunny Little Days, Breathe Easy, Night Star (EN + VI)"
+  }
+ ]
+}

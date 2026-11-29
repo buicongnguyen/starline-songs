@@ -1,0 +1,69 @@
+{
+ "recipe": 1,
+ "id": "open-the-window-slow-en",
+ "kind": "song",
+ "meta": {
+  "title": "Open the Window (slow)",
+  "lang": "en",
+  "instrumental": false,
+  "mood": "upbeat dance pop",
+  "style": "kpop",
+  "key": "G major",
+  "variantOf": "open-the-window-en",
+  "description": "Open the Window remade slower (100 bpm, was 126) with fewer words and three short choruses; soft whistle intro.",
+  "licence": "Generated locally with ACE-Step 1.5 (XL sft; MIT licence, generated music may be used commercially). Original lyrics; synthetic singing voice from text only (no voice cloning, no reference audio).",
+  "source": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off), remake take OW2-EN-B, seed 1129702 (100 bpm, tighter lyrics); lyrics/mouth: Avatar Studio lyric-timing + sing-envelope on the same WAV",
+  "origin": "starline",
+  "bpm": 100.0,
+  "offset": 0.96
+ },
+ "take": {
+  "model": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off)",
+  "label": "OW2-EN-B",
+  "plan": "sft-ow2-en",
+  "seed": 1129702,
+  "caption": "bright K-pop dance pop, uplifting and inspiring, joyful freedom song, confident bright young female vocal singing in English, soft whistle melody intro and outro, punchy live pop drums with a kick on every beat, claps on two and four and double-time hi-hats, driving electric bass guitar, bright piano chords, clean electric guitar, verses low and light, builds to a full band chorus, fullest final chorus, clear English diction, one lead singer, no group chants, no shouting, narrow melody that moves in small steps, no sudden high notes, no belting, vocal clearly in front of the band, clean punchy mix",
+  "bpm": 100,
+  "key": "G major",
+  "duration": 165,
+  "steps": 50,
+  "cfg": 7.0,
+  "shift": 1.0,
+  "dit": "acestep-v15-xl-sft",
+  "lm": "acestep-5Hz-lm-1.7B",
+  "log": "{game}/.tools/kotone-remake/out/generation-log-sft.json",
+  "audio": {
+   "path": "{game}/.tools/kotone-remake/out/sft-ow2-en/0e33994f-ddaf-8bd8-3ac9-86730b358ca7.wav",
+   "sha256": "27ebab711d118db495cee9dc3f76f1c9cc626eab43bb43b5f79db09ff9635800"
+  }
+ },
+ "source": {
+  "path": "{game}/.tools/kotone-remake/out/sft-ow2-en/0e33994f-ddaf-8bd8-3ac9-86730b358ca7.wav",
+  "sha256": "27ebab711d118db495cee9dc3f76f1c9cc626eab43bb43b5f79db09ff9635800",
+  "pcmSha256": "423d6538db05634ea156eef670bfdfc58e9631817a553994e30094150e1a0f91",
+  "sampleRate": 48000,
+  "frames": 7920000,
+  "format": "WAV float32"
+ },
+ "master": {
+  "preset": "raw"
+ },
+ "encode": {
+  "comment": "Music made with ACE-Step 1.5; original lyrics; synthetic voice"
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio lyric-timing + sing-envelope on the same WAV ({game}/.tools/kotone-remake/pkg/public/songs/OW2-EN-B.lyrics.json / .mouth.json); beats kotone-beats@3"
+ },
+ "history": [
+  {
+   "ver": "2b0385cc",
+   "date": "2026-11-29",
+   "preset": "raw",
+   "sha256": "26dc55e20109a67a42d1a622520c4b39532dec4acfb27913e17b444ecf2b9b5e",
+   "lufs": -16.1,
+   "truePeakDb": -2.9,
+   "note": "7b5f454 Add Little Lantern (EN + VI) and Open the Window (slow) EN"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "recipe": 1,
+ "id": "breathe-easy-vi",
+ "kind": "song",
+ "meta": {
+  "title": "Thở Nhẹ Thôi",
+  "lang": "vi",
+  "instrumental": false,
+  "mood": "funky groove",
+  "style": "hiphop",
+  "key": "A minor",
+  "description": "Starline Sing & Play: Breathe Easy in Vietnamese, a hip-hop / funk groove with a sung chorus.",
+  "licence": "Generated locally with ACE-Step 1.5 (XL sft; MIT licence, generated music may be used commercially). Original lyrics; synthetic singing voice from text only (no voice cloning, no reference audio).",
+  "source": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off), take BE-VI-A, seed 1128312; lyrics/mouth: Avatar Studio lyric-timing + sing-envelope on the same WAV",
+  "origin": "starline",
+  "bpm": 95.0,
+  "offset": 1.3132
+ },
+ "take": {
+  "model": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off)",
+  "label": "BE-VI-A",
+  "plan": "sft-breathe-easy-vi",
+  "seed": 1128312,
+  "caption": "funky Vietnamese hip-hop groove, laid-back and relaxing feel-good summer evening song, smooth young female vocal singing in Vietnamese, rhythmic half-sung verses and a sung melodic chorus, groovy live drums with a laid-back boom bap beat, slap electric bass guitar, funky clean electric guitar, warm electric piano, brass stabs, builds to a full sung chorus, funky guitar and bass break, slow clear Vietnamese diction, one lead singer, narrow melody that moves in small steps, no sudden high notes, no belting, very short intro, vocal clearly in front of the band, clean warm mix",
+  "bpm": 96,
+  "key": "A minor",
+  "duration": 160,
+  "steps": 50,
+  "cfg": 7.0,
+  "shift": 1.0,
+  "dit": "acestep-v15-xl-sft",
+  "lm": "acestep-5Hz-lm-1.7B",
+  "log": "{game}/.tools/kotone-songs2/out/generation-log-sft.json",
+  "audio": {
+   "path": "{game}/.tools/kotone-songs2/out/sft-breathe-easy-vi/f7d90380-e0f0-7186-63a3-c0b971c0221f.wav",
+   "sha256": "adeb4acc4a9a08c00bebf16e12d599e05c06510ab3562f53b3120b7487ba9562"
+  }
+ },
+ "source": {
+  "path": "{game}/.tools/kotone-songs2/out/sft-breathe-easy-vi/f7d90380-e0f0-7186-63a3-c0b971c0221f.wav",
+  "sha256": "adeb4acc4a9a08c00bebf16e12d599e05c06510ab3562f53b3120b7487ba9562",
+  "pcmSha256": "b7949b4a65c52955bc49b394a175bda67e7d49f9de8c44a2e5ae3dd2fa5ab0cf",
+  "sampleRate": 48000,
+  "frames": 7680000,
+  "format": "WAV float32"
+ },
+ "master": {
+  "preset": "raw"
+ },
+ "encode": {
+  "comment": "Music made with ACE-Step 1.5; original lyrics; synthetic voice"
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio lyric-timing + sing-envelope on the same WAV ({game}/.tools/kotone-songs2/pkg/public/songs/BE-VI-A.lyrics.json / .mouth.json); beats kotone-beats@3"
+ },
+ "history": [
+  {
+   "ver": "25cc4bf7",
+   "date": "2026-11-28",
+   "preset": "raw",
+   "sha256": "a07ed6e5acfb8d981f1a081072c5719904524e006ad33503ef4e6bf7519a16a6",
+   "lufs": -16.0,
+   "truePeakDb": -2.1,
+   "note": "8c2186b Add 8 new Starline songs: Open the Window, Sunny Little Days, Breathe Easy, Night Star (EN + VI)"
+  }
+ ]
+}

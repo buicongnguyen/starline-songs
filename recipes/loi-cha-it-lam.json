@@ -1,0 +1,40 @@
+{
+ "recipe": 1,
+ "id": "loi-cha-it-lam",
+ "kind": "studio",
+ "meta": {
+  "title": "Lời Cha Ít Lắm",
+  "lang": "vi",
+  "instrumental": false,
+  "mood": "slow",
+  "style": "cute",
+  "bpm": 72.0027,
+  "offset": 2.6733,
+  "duration": 219.5818,
+  "bars": 65,
+  "description": "Slow Vietnamese ballad (Dad taught without words; now we meet in dreams): warm female vocal, acoustic guitar, piano, soft cello.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude; synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics (tools/dance-music/songs-pipeline/lyrics/parents-1105-sing.md), vocal language vi, seed 7236, caption: slow warm Vietnamese pop ballad, V-pop, soft clear young female vocal singing in Vietnamese, slow clear diction, solo lead vocal, fingerpicked acoustic guitar and soft piano, a soft cello joins from the second chorus, light brushed drums, no big drums, calm and heartfelt, close-mic, gentle, no belting, no sudden high notes, no shouting, low-mid range, melody moves in small steps, melody stays flat and gentle going into the chorus, no rise before the chorus, the chorus stays in the same range as the verses, short phrases with a breath between lines, steady slow pulse, clear soft kick on every beat, steady tempo, very short intro, short instrumental breaks, catchy singable chorus, voice in front, clean warm modern mix; re-encoded with -0.8 dB by peak_fix.py after the intro trim (decoded true peak -0.39 -> -1.46 dBTP)",
+  "origin": "avatar-studio",
+  "lufs": -14.76,
+  "truePeakDb": -1.46
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "loi-cha-it-lam.m4a",
+  "sha256": "67202de6723b3a93f792830b08ad93f25afd4af9b5aae90198ecab5915cd158b"
+ },
+ "history": [
+  {
+   "ver": "928f0e0f",
+   "date": "2026-11-28",
+   "sha256": "67202de6723b3a93f792830b08ad93f25afd4af9b5aae90198ecab5915cd158b",
+   "lufs": -14.76,
+   "truePeakDb": -1.46,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

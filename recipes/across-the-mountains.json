@@ -1,0 +1,40 @@
+{
+ "recipe": 1,
+ "id": "across-the-mountains",
+ "kind": "studio",
+ "meta": {
+  "title": "Across the Mountains",
+  "lang": "en",
+  "instrumental": false,
+  "mood": "slow",
+  "style": "cute",
+  "bpm": 76.005,
+  "offset": 0.6578,
+  "duration": 209.3152,
+  "bars": 66,
+  "description": "Warm English ballad in a modern Chinese pop ballad style: solo female vocal, piano and strings, erhu, guzheng and bamboo flute accents, soft whispered lines.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude; synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics (tools/dance-music/songs-pipeline/lyrics/cpop-en-1027.md), vocal language en, seed 5705, caption: solo piano and lush string section lead the arrangement, clear felt piano melody and arpeggios, warm violins and cello, erhu, guzheng and bamboo flute (dizi) as warm accents, erhu and bamboo flute instrumental hook in the intro and the interlude, guzheng arpeggios, modern Chinese pop ballad style, warm cinematic ballad, solo warm clear female vocal singing in English, close-mic, gentle vibrato, clear English diction, lyrical pentatonic melody, soft whispered lines in the intro and before the last chorus, big emotional soaring chorus, slow 4/4 ballad, warm, hopeful, inspiring, voice in front, clean warm mix",
+  "origin": "avatar-studio",
+  "lufs": -14.05,
+  "truePeakDb": -2.06
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "across-the-mountains.m4a",
+  "sha256": "facdb7d1ae2c8bfd689e21c8ab27059024d371d80ccb80681ff34ad37bef6540"
+ },
+ "history": [
+  {
+   "ver": "d8a62400",
+   "date": "2026-11-28",
+   "sha256": "facdb7d1ae2c8bfd689e21c8ab27059024d371d80ccb80681ff34ad37bef6540",
+   "lufs": -14.05,
+   "truePeakDb": -2.06,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

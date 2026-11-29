@@ -1,0 +1,40 @@
+{
+ "recipe": 1,
+ "id": "tach-tra-chieu",
+ "kind": "studio",
+ "meta": {
+  "title": "Tách Trà Chiều",
+  "lang": "vi",
+  "instrumental": false,
+  "mood": "tender",
+  "style": "cute",
+  "bpm": 69.5039,
+  "offset": 1.9216,
+  "duration": 164.4647,
+  "bars": 47,
+  "description": "Tender Vietnamese pop ballad (an afternoon cup of tea, be kind to yourself): soft female vocal, felt piano, nylon guitar, brushed drums.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude; synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics (tools/dance-music/songs-pipeline/lyrics/pop-slow-1105.md), vocal language vi, seed 5220, caption: tender slow Vietnamese pop ballad, V-pop, soft clear young female vocal singing in Vietnamese, slow clear diction, felt piano, nylon-string guitar, soft warm pads, light brushed drums with a steady soft kick on the beats, sparse arrangement, calm and warm, close-mic, gentle, no belting, no sudden high notes, no shouting, low-mid range, melody moves in small steps, melody stays flat and gentle going into the chorus, no rise before the chorus, the chorus stays in the same range as the verses, short phrases with a breath between lines, steady slow pulse, clear soft kick on every beat, steady tempo, very short intro, catchy singable chorus, voice in front, clean warm modern mix",
+  "origin": "avatar-studio",
+  "lufs": -14.06,
+  "truePeakDb": -1.39
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "tach-tra-chieu.m4a",
+  "sha256": "3b83a1d74c41948be79afabe122b2df97ed1d1d23a7c45c4615d549aba9c9e75"
+ },
+ "history": [
+  {
+   "ver": "721a0070",
+   "date": "2026-11-28",
+   "sha256": "3b83a1d74c41948be79afabe122b2df97ed1d1d23a7c45c4615d549aba9c9e75",
+   "lufs": -14.06,
+   "truePeakDb": -1.39,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

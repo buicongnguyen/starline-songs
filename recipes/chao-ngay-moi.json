@@ -1,0 +1,40 @@
+{
+ "recipe": 1,
+ "id": "chao-ngay-moi",
+ "kind": "studio",
+ "meta": {
+  "title": "Chào Ngày Mới",
+  "lang": "vi",
+  "instrumental": false,
+  "mood": "uplifting",
+  "style": "mix",
+  "bpm": 100.0034,
+  "offset": 1.1752,
+  "duration": 162.2198,
+  "bars": 67,
+  "description": "Warm Vietnamese morning anthem: hello new day, rise up together; warm male vocal, marimba and mallets, plucked guitar and harp arpeggios, airy pads, gentle verses soaring into the chorus.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude; synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics (tools/dance-music/songs-pipeline/lyrics/morning-songs-1029.md), vocal language vi, seed 7212, caption: warm inspirational Vietnamese morning anthem, gentle verses that open up into a soaring hopeful chorus, bright sunrise morning feel, gently building energy from a soft start to a full uplifting chorus, warm optimistic major key, clearly audible marimba and soft mallet melody in the intro and between lines, plucked acoustic guitar and harp arpeggios, airy warm synth pads underneath, light percussion and shaker in the verses, drums and warm bass join and build into a big bright chorus, steady tempo, clean warm bright modern mix, warm friendly adult male vocal singing in Vietnamese, clear slow diction, close-mic, gentle, no belting, no sudden high notes, no shouting, stays in a comfortable mid range, short phrases with a breath between lines, catchy singable chorus, very short intro",
+  "origin": "avatar-studio",
+  "lufs": -14.71,
+  "truePeakDb": -1.26
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "chao-ngay-moi.m4a",
+  "sha256": "c14a4248e4c23ca3ca62395bd75766f1d8d1203dd669a33e3e237986b41d2ee6"
+ },
+ "history": [
+  {
+   "ver": "fc6aebf8",
+   "date": "2026-11-28",
+   "sha256": "c14a4248e4c23ca3ca62395bd75766f1d8d1203dd669a33e3e237986b41d2ee6",
+   "lufs": -14.71,
+   "truePeakDb": -1.26,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

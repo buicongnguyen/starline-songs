@@ -1,0 +1,39 @@
+{
+ "recipe": 1,
+ "id": "breeze",
+ "kind": "studio",
+ "meta": {
+  "title": "Breeze",
+  "instrumental": true,
+  "mood": "light acoustic",
+  "style": "cute",
+  "bpm": 95.0006,
+  "offset": 0.5077,
+  "duration": 96.5072,
+  "bars": 32,
+  "description": "Fingerpicked acoustic guitar, shaker and brushed drums; carefree.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original instrumental output, no vocals, no named artist or song imitated. See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), seed 5102, caption: light breezy acoustic pop instrumental, fingerpicked acoustic guitar, soft shaker and brushed drums, warm upright bass, gentle whistle-like melody, carefree summer morning",
+  "origin": "avatar-studio",
+  "lufs": -14.23,
+  "truePeakDb": -2.2
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "breeze.m4a",
+  "sha256": "016b67ef4e2661c4f80facdb87c5bf88b77e7b2bd326bbc3bf0787aa794290e4"
+ },
+ "history": [
+  {
+   "ver": "91c49581",
+   "date": "2026-11-28",
+   "sha256": "016b67ef4e2661c4f80facdb87c5bf88b77e7b2bd326bbc3bf0787aa794290e4",
+   "lufs": -14.23,
+   "truePeakDb": -2.2,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

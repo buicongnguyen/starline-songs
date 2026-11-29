@@ -1,0 +1,39 @@
+{
+ "recipe": 1,
+ "id": "glow",
+ "kind": "studio",
+ "meta": {
+  "title": "Glow",
+  "instrumental": true,
+  "mood": "upbeat dance pop",
+  "style": "kpop",
+  "bpm": 123.9996,
+  "offset": 0.0469,
+  "duration": 89.0795,
+  "bars": 36,
+  "description": "K-pop-style dance pop instrumental: punchy four-on-the-floor, bright synth hooks.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original instrumental output, no vocals, no named artist or song imitated. See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), seed 4103, caption: energetic K-pop style dance pop instrumental, punchy four-on-the-floor kick, crisp claps, bright synth plucks, funky slap bass, catchy synth hook, shiny modern dance production",
+  "origin": "avatar-studio",
+  "lufs": -14.19,
+  "truePeakDb": -1.1
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "glow.m4a",
+  "sha256": "d9288c0c68f0ecb8a604ad2ebbac8b15b70f6c2472bc08367c97377d23ad8487"
+ },
+ "history": [
+  {
+   "ver": "d3e43c92",
+   "date": "2026-11-28",
+   "sha256": "d9288c0c68f0ecb8a604ad2ebbac8b15b70f6c2472bc08367c97377d23ad8487",
+   "lufs": -14.19,
+   "truePeakDb": -1.1,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

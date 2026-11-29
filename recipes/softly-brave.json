@@ -1,0 +1,41 @@
+{
+ "recipe": 1,
+ "id": "softly-brave",
+ "kind": "studio",
+ "meta": {
+  "title": "Softly Brave",
+  "lang": "en",
+  "instrumental": false,
+  "mood": "tender",
+  "style": "cute",
+  "bpm": 83.991,
+  "offset": 0.0371,
+  "duration": 157.4468,
+  "bars": 55,
+  "description": "Tender acoustic soul: soft warm male vocal, nylon guitar, felt piano, brushed drums.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude (Opus 5.5); synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics, vocal language en, seed 8208, caption: tender acoustic soul, soft warm male vocal, close-mic, gentle and calm, no belting, clear English diction, nylon-string guitar, felt piano, soft pads, brushed drums, round soft bass, sparse arrangement with the voice in front, slow groove, hopeful and gentle, clean warm mix",
+  "origin": "avatar-studio",
+  "supersedes": "small-steps",
+  "lufs": -16.05,
+  "truePeakDb": -1.06
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "softly-brave.m4a",
+  "sha256": "c3a08ae2f1206500dc1471bacfe45ae5f48c42beb9207415938820d23fa129f1"
+ },
+ "history": [
+  {
+   "ver": "d4d28f9c",
+   "date": "2026-11-28",
+   "sha256": "c3a08ae2f1206500dc1471bacfe45ae5f48c42beb9207415938820d23fa129f1",
+   "lufs": -16.05,
+   "truePeakDb": -1.06,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

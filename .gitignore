@@ -1,3 +1,4 @@
 .tools/
+.masters/
 __pycache__/
 *.pyc

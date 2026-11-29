@@ -1,0 +1,119 @@
+{
+ "recipe": 1,
+ "id": "little-lantern-vi",
+ "kind": "song",
+ "meta": {
+  "title": "Chiếc Đèn Nhỏ",
+  "lang": "vi",
+  "instrumental": false,
+  "mood": "dreamy glowing electro-pop",
+  "style": "mix",
+  "key": "E minor",
+  "description": "Starline: Little Lantern in Vietnamese. Whistle at the start and the end.",
+  "licence": "Generated locally with ACE-Step 1.5 (XL sft; MIT licence, generated music may be used commercially). Original lyrics; synthetic singing voice from text only (no voice cloning, no reference audio).",
+  "source": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off), take NL-VI-B, seed 1129515; whistles = ACE-Step 1.5 turbo + Codex whistle LoRA (seeds 1129601 / 1129602, 102 bpm E minor): 4.72 s before the take, 2 bars over its last bar; lyrics/mouth: Avatar Studio lyric-timing + sing-envelope on the same WAV",
+  "origin": "starline",
+  "bpm": 102.0,
+  "offset": 0.005
+ },
+ "take": {
+  "model": "ACE-Step 1.5 XL sft (acestep-v15-xl-sft 50 steps CFG 7 shift 1 + acestep-5Hz-lm-1.7B, CoT off)",
+  "label": "NL-VI-B",
+  "plan": "sft-lantern-vi",
+  "seed": 1129515,
+  "caption": "dreamy moody Vietnamese electro-pop, dark and glowing night song, gentle, hopeful and warm, ethereal airy young female vocal singing in Vietnamese, gentle whistle melody in the intro and the outro, shimmering synth arpeggio, deep electric bass guitar, live pop drums with a soft kick on every beat and claps on two and four, piano chords, warm strings, slow spacious phrasing, few words, long pauses between lines, builds to a soaring full chorus, slow clear Vietnamese diction, one lead singer, narrow melody that moves in small steps, no sudden high notes, no belting, no shouting, vocal clearly in front of the band, clean glowing mix",
+  "bpm": 102,
+  "key": "E minor",
+  "duration": 135,
+  "steps": 50,
+  "cfg": 7.0,
+  "shift": 1.0,
+  "dit": "acestep-v15-xl-sft",
+  "lm": "acestep-5Hz-lm-1.7B",
+  "log": "{game}/.tools/kotone-new1/out/generation-log-sft.json",
+  "audio": {
+   "path": "{game}/.tools/kotone-new1/out/sft-lantern-vi/7b79b9bf-5875-936f-0b39-5791e2827f85.wav",
+   "sha256": "eb2dc7dd6dd48e0ce931c7c754632cbc6537a920dbeb77da8f3ecd3065fc63b1"
+  }
+ },
+ "joins": [
+  {
+   "op": "prepend",
+   "clip": {
+    "path": "{game}/.tools/kotone-lora/out/whistle-lantern-102-em-B/debdf307-3532-0269-42a6-964b760a3f1d.wav",
+    "sha256": "768aa0e0345f57aa548a111900e38dd37a86e80d36310f84c7b8479f934a1ebe"
+   },
+   "seconds": 4.72,
+   "levelRefBars": 8,
+   "underDb": 4.0,
+   "fadeInS": 0.06,
+   "fadeOutS": 0.3,
+   "bpm": 102,
+   "render": {
+    "name": "whistle-lantern-102-em",
+    "adapter": "whistle",
+    "seed": 1129601,
+    "bpm": 102,
+    "key": "E minor",
+    "caption": "A gentle, soft melodic lip whistle, slow and calm, natural changes of pitch and breath, 102 bpm, E minor. Solo acoustic human whistling, no accompaniment or sung words.",
+    "model": "ACE-Step 1.5 turbo + Codex whistle LoRA",
+    "log": "{game}/.tools/kotone-lora/out/renders.json"
+   },
+   "made": "opening whistle: 4.72 s (2 bars at 102 bpm = 4.706 s, rounded up to 118 mouth frames) before the take, 4 dB under its first 8 bars (lantern_final.py)"
+  },
+  {
+   "op": "overlay-end",
+   "clip": {
+    "path": "{game}/.tools/kotone-lora/out/whistle-lantern-102-em-b-B/5380449a-08e5-4e34-30af-e2f9c6d0bcfc.wav",
+    "sha256": "d74af24275407fd8f0900b0d873ad969fe4d74c0c3bd18d68bd94ce807f3fbd0"
+   },
+   "bars": 2,
+   "overlapBars": 1,
+   "levelRefBars": 8,
+   "underDb": 4.0,
+   "fadeInS": 0.5,
+   "fadeOutS": 1.2,
+   "bpm": 102,
+   "render": {
+    "name": "whistle-lantern-102-em-b",
+    "adapter": "whistle",
+    "seed": 1129602,
+    "bpm": 102,
+    "key": "E minor",
+    "caption": "A gentle, soft melodic lip whistle, slow and calm, natural changes of pitch and breath, 102 bpm, E minor. Solo acoustic human whistling, no accompaniment or sung words.",
+    "model": "ACE-Step 1.5 turbo + Codex whistle LoRA",
+    "log": "{game}/.tools/kotone-lora/out/renders.json"
+   },
+   "made": "ending whistle: 2 bars at 102 bpm, starting one bar before the take's last sample (over its fade), 4 dB under its last 8 bars ({game}/.tools/kotone-new1/tools/lantern_final.py)"
+  }
+ ],
+ "source": {
+  "path": "{game}/.tools/kotone-new1/final/vi.master.wav",
+  "sha256": "7b025ba8a253977bffe6bad8673764ba65e9059efa1a5af3826d190e8148f9af",
+  "pcmSha256": "a524775a22d3a664f50adcedeaddce99903489def9c1aea2d9441738d8aa3d3f",
+  "sampleRate": 48000,
+  "frames": 6819501,
+  "format": "WAV float32"
+ },
+ "master": {
+  "preset": "raw"
+ },
+ "encode": {
+  "comment": "Music made with ACE-Step 1.5; original lyrics; synthetic voice"
+ },
+ "timing": {
+  "from": "published",
+  "made": "{game}/.tools/kotone-new1/final/vi.lyrics.json / vi.mouth.json (the take's timings 4.72 s later, closed mouth frames over the whistles; lantern_final.py); beats kotone-beats@3"
+ },
+ "history": [
+  {
+   "ver": "dc5d39d7",
+   "date": "2026-11-29",
+   "preset": "raw",
+   "sha256": "5cb4e6b4d86ae2b6a3f5029305c9988b311c07c1c36ada483a3e647b568590f2",
+   "lufs": -16.1,
+   "truePeakDb": -3.1,
+   "note": "7b5f454 Add Little Lantern (EN + VI) and Open the Window (slow) EN"
+  }
+ ]
+}

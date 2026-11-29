@@ -1,0 +1,40 @@
+{
+ "recipe": 1,
+ "id": "me-van-cho-o-cong",
+ "kind": "studio",
+ "meta": {
+  "title": "Mẹ Vẫn Chờ Ở Cổng",
+  "lang": "vi",
+  "instrumental": false,
+  "mood": "slow",
+  "style": "cute",
+  "bpm": 80.001,
+  "offset": 0.1803,
+  "duration": 195.4278,
+  "bars": 65,
+  "description": "Warm Vietnamese pop ballad for Mom (80 bpm): warm gentle male vocal, piano-led, acoustic guitar, strings pad, drums from the chorus.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude; synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics (tools/dance-music/songs-pipeline/lyrics/mvc-v2-1027.md), vocal language vi, seed 7302, caption: piano-led warm emotional Vietnamese pop ballad, V-pop, prominent piano chords and melody, 80 bpm, 4/4, warm gentle adult male vocal singing in Vietnamese, clear diction, close-mic, low-mid range, no belting, acoustic guitar secondary, soft strings pad, warm bass, gentle pop drums enter at the chorus with a steady backbeat, consistent groove, steady tempo, catchy melody, repeated chorus melody, clear verse to chorus build, short phrases, full warm arrangement, voice in front, clean warm mix",
+  "origin": "avatar-studio",
+  "lufs": -15.92,
+  "truePeakDb": -2.86
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "me-van-cho-o-cong.m4a",
+  "sha256": "c41565d0964df28fe7a0d9319972a3381cdf5bbfd9341022a446edea0c29c8f9"
+ },
+ "history": [
+  {
+   "ver": "6e4121dc",
+   "date": "2026-11-28",
+   "sha256": "c41565d0964df28fe7a0d9319972a3381cdf5bbfd9341022a446edea0c29c8f9",
+   "lufs": -15.92,
+   "truePeakDb": -2.86,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "recipe": 1,
+ "id": "mo-that-xa",
+ "kind": "studio",
+ "meta": {
+  "title": "Mơ Thật Xa",
+  "lang": "vi",
+  "instrumental": false,
+  "mood": "uplifting",
+  "style": "mix",
+  "bpm": 104.001,
+  "offset": 1.2903,
+  "duration": 179.231,
+  "bars": 77,
+  "description": "Uplifting Vietnamese pop anthem (a young worker learning something new every day): female vocal, four-on-the-floor drums, piano riff, bright synths, claps.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude; synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics (tools/dance-music/songs-pipeline/lyrics/inspire-1105-sing.md), vocal language vi, seed 8223, caption: uplifting inspirational Vietnamese pop anthem, V-pop, energetic and hopeful, bright city-morning feel, bright piano riff, bright clear young female vocal singing in Vietnamese, crisp clear pronunciation, every word clear, smooth voice, four-on-the-floor pop drums, light verses with muted guitar and synth plucks, the pre-chorus builds with rising drums and claps, big full chorus with punchy drums, bright synths and electric guitars, a stripped-down bridge breakdown, then a bigger final chorus, warm bass, clear not breathy voice, solo lead vocal, confident warm mid-range voice, no shouting, no strained high notes, a moderate lift into the chorus, chorus in a comfortable mid-high range, melody mostly in steps, a breath between lines, steady tempo, steady kick on every beat, very short intro, catchy singable chorus, voice in front, clean bright modern mix",
+  "origin": "avatar-studio",
+  "lufs": -14.07,
+  "truePeakDb": -2.43
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "mo-that-xa.m4a",
+  "sha256": "6d058e310c7507c615e395eae4d0a8e52fbca3f2be204314c99daa84ee825f64"
+ },
+ "history": [
+  {
+   "ver": "548b0a52",
+   "date": "2026-11-28",
+   "sha256": "6d058e310c7507c615e395eae4d0a8e52fbca3f2be204314c99daa84ee825f64",
+   "lufs": -14.07,
+   "truePeakDb": -2.43,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}

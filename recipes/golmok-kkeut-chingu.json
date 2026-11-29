@@ -1,0 +1,40 @@
+{
+ "recipe": 1,
+ "id": "golmok-kkeut-chingu",
+ "kind": "studio",
+ "meta": {
+  "title": "골목 끝 친구",
+  "lang": "ko",
+  "instrumental": false,
+  "mood": "slow",
+  "style": "cute",
+  "bpm": 82.0336,
+  "offset": 0.3528,
+  "duration": 164.4381,
+  "bars": 56,
+  "description": "Warm Korean acoustic pop (an old friend from the same alley): warm male vocal, strummed acoustic guitar, light drums.",
+  "licence": "Generated locally with ACE-Step 1.5 (MIT licence; the model card states generated music can be used commercially). Original lyrics written for the studio by Claude; synthetic singing voice from text only (no voice cloning, no reference audio, no named artist or song imitated). See songs/LICENCE.txt.",
+  "source": "ACE-Step 1.5 turbo (acestep-v15-turbo + acestep-5Hz-lm-1.7B), text2music with lyrics (tools/dance-music/songs-pipeline/lyrics/pop-slow-1105.md), vocal language ko, seed 6008, caption: warm Korean acoustic pop, strummed acoustic guitar leads, warm bass, light live drums with a soft kick and a snare on two and four, nostalgic and friendly, warm gentle adult male vocal singing in Korean, clear Korean diction, close-mic, gentle, no belting, no sudden high notes, no shouting, low-mid range, melody moves in small steps, melody stays flat and gentle going into the chorus, no rise before the chorus, the chorus stays in the same range as the verses, short phrases with a breath between lines, steady slow pulse, clear soft kick on every beat, steady tempo, very short intro, catchy singable chorus, voice in front, clean warm modern mix",
+  "origin": "avatar-studio",
+  "lufs": -14.05,
+  "truePeakDb": -1.09
+ },
+ "timing": {
+  "from": "published",
+  "made": "Avatar Studio's own lyrics / mouth / stage files ({studio}/<id>.*.json); beats.json kotone-beats@3 (make_beats) on the m4a"
+ },
+ "studio": {
+  "file": "golmok-kkeut-chingu.m4a",
+  "sha256": "d9c818fad0dacd1c45a50d323cf7f9ae44bb287a7496c169466db8152c4cd370"
+ },
+ "history": [
+  {
+   "ver": "22c5a562",
+   "date": "2026-11-28",
+   "sha256": "d9c818fad0dacd1c45a50d323cf7f9ae44bb287a7496c169466db8152c4cd370",
+   "lufs": -14.05,
+   "truePeakDb": -1.09,
+   "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  }
+ ]
+}
