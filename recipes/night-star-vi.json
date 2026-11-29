@@ -46,7 +46,7 @@
   "format": "WAV float32"
  },
  "master": {
-  "preset": "raw"
+  "preset": "warm"
  },
  "encode": {
   "comment": "Music made with ACE-Step 1.5; original lyrics; synthetic voice"
@@ -73,6 +73,14 @@
    "lufs": -16.0,
    "truePeakDb": -3.3,
    "note": "dbe1dab night-star-vi: take NS-VI-A (the owner's pick) replaces NS-VI-B"
+  },
+  {
+   "ver": "113f33c6",
+   "date": "2026-11-29",
+   "preset": "warm",
+   "sha256": "bd2c68e67faa0552dde28c6e8a95c2d0b1f4ee3b7f447dd710496a92062f777d",
+   "lufs": -16.0,
+   "truePeakDb": -3.5
   }
  ]
 }

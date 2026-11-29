@@ -45,7 +45,7 @@
   "format": "WAV float32"
  },
  "master": {
-  "preset": "raw"
+  "preset": "warm"
  },
  "encode": {
   "comment": "Music made with ACE-Step 1.5; original lyrics; synthetic voice"
@@ -63,6 +63,14 @@
    "lufs": -16.0,
    "truePeakDb": -3.6,
    "note": "b4950d7 Starline songs: 42 songs with beat grids, lyric timings and mouth curves, served by GitHub Pages"
+  },
+  {
+   "ver": "b9c24d0e",
+   "date": "2026-11-29",
+   "preset": "warm",
+   "sha256": "3dd181d0c17c07c9e3849ab9cab516d3aa3ec0fd13abdc19413116308e9c5572",
+   "lufs": -16.0,
+   "truePeakDb": -3.1
   }
  ]
 }

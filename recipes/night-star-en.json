@@ -46,7 +46,7 @@
   "format": "WAV float32"
  },
  "master": {
-  "preset": "raw"
+  "preset": "warm"
  },
  "encode": {
   "comment": "Music made with ACE-Step 1.5; original lyrics; synthetic voice"
@@ -64,6 +64,14 @@
    "lufs": -16.1,
    "truePeakDb": -5.0,
    "note": "8c2186b Add 8 new Starline songs: Open the Window, Sunny Little Days, Breathe Easy, Night Star (EN + VI)"
+  },
+  {
+   "ver": "b9c14d27",
+   "date": "2026-11-29",
+   "preset": "warm",
+   "sha256": "ff375a904942661495f7ff296adfec9ca19977e35f3445b4a1db2450b45218fa",
+   "lufs": -16.1,
+   "truePeakDb": -4.4
   }
  ]
 }

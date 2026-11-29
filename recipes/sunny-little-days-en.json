@@ -69,7 +69,7 @@
   "format": "WAV float32"
  },
  "master": {
-  "preset": "raw"
+  "preset": "warm"
  },
  "encode": {
   "comment": "Music made with ACE-Step 1.5; original lyrics; synthetic voice; whistle intro by ACE-Step repaint"
@@ -96,6 +96,14 @@
    "lufs": -16.1,
    "truePeakDb": -1.1,
    "note": "87f0b5c Sunny Little Days EN + VI: a gentle whistle intro (new versions)"
+  },
+  {
+   "ver": "8f7c9f5e",
+   "date": "2026-11-29",
+   "preset": "warm",
+   "sha256": "9d903ec34dddf750549de26460aa01373103bc2581a86c1a20bcfa88891e32e9",
+   "lufs": -16.1,
+   "truePeakDb": -1.5
   }
  ]
 }

@@ -72,7 +72,7 @@
   "format": "WAV float32"
  },
  "master": {
-  "preset": "raw"
+  "preset": "warm"
  },
  "encode": {
   "comment": "Music made with ACE-Step 1.5; original lyrics; synthetic voice"
@@ -90,6 +90,14 @@
    "lufs": -16.0,
    "truePeakDb": -3.1,
    "note": "7b5f454 Add Little Lantern (EN + VI) and Open the Window (slow) EN"
+  },
+  {
+   "ver": "9fedebb3",
+   "date": "2026-11-29",
+   "preset": "warm",
+   "sha256": "edbdc1c5daec6d497a380688bbec204fb3b06301873cd82421039b5ab6cbdf90",
+   "lufs": -16.0,
+   "truePeakDb": -1.7
   }
  ]
 }

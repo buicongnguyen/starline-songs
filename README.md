@@ -175,19 +175,19 @@ new audio file: add the fix, `songs.py build <id>` (same preset: same audio), `s
 | 7 | `sun-is-rising-so-am-i` | Sun Is Rising, So Am I | en | dance | studio | 107 | 3:05 | 3.82 | 3.99 |
 | 8 | `byeolkkaji-jarana` | 별까지 자라나 | ko | dance | studio | 97 | 2:59 | 3.71 | 3.87 |
 | 9 | `mo-that-xa` | Mơ Thật Xa | vi | dance | studio | 104 | 2:59 | 3.68 | 3.85 |
-| 10 | `open-the-window-en` | Open the Window | en | dance | raw | 126 | 2:42 | 3.33 | 3.48 |
-| 11 | `open-the-window-vi` | Mở Cửa Ra Đi | vi | dance | raw | 126 | 2:42 | 3.33 | 3.48 |
-| 12 | `sunny-little-days-en` | Sunny Little Days | en | dance | raw | 115 | 2:41 | 3.33 | 3.48 |
-| 13 | `sunny-little-days-vi` | Ngày Nắng Xinh Xinh | vi | dance | raw | 114 | 2:43 | 3.38 | 3.53 |
-| 14 | `breathe-easy-en` | Breathe Easy | en | dance | raw | 97 | 2:40 | 3.33 | 3.47 |
-| 15 | `breathe-easy-vi` | Thở Nhẹ Thôi | vi | dance | raw | 95 | 2:40 | 3.32 | 3.46 |
-| 16 | `night-star-en` | Night Star | en | dance | raw | 102 | 2:40 | 3.27 | 3.42 |
-| 17 | `night-star-vi` | Ngôi Sao Đêm | vi | dance | raw | 105 | 2:40 | 3.29 | 3.44 |
-| 18 | `little-lantern-en` | Little Lantern | en | dance | raw | 104 | 2:17 | 2.80 | 2.91 |
-| 19 | `little-lantern-vi` | Chiếc Đèn Nhỏ | vi | dance | raw | 102 | 2:22 | 2.90 | 3.02 |
-| 20 | `open-the-window-slow-en` | Open the Window (slow) (another arrangement of open-the-window-en) | en | dance | raw | 100 | 2:45 | 3.40 | 3.54 |
-| 21 | `golden-rails-en` | Golden Rails | en | slow | raw | 87 | 1:28 | 1.81 | 1.89 |
-| 22 | `golden-rails-vi` | Đường Ray Vàng | vi | slow | raw | 85 | 1:28 | 1.82 | 1.90 |
+| 10 | `open-the-window-en` | Open the Window | en | dance | warm | 126 | 2:42 | 3.34 | 3.48 |
+| 11 | `open-the-window-vi` | Mở Cửa Ra Đi | vi | dance | warm | 126 | 2:42 | 3.34 | 3.49 |
+| 12 | `sunny-little-days-en` | Sunny Little Days | en | dance | warm | 115 | 2:41 | 3.33 | 3.47 |
+| 13 | `sunny-little-days-vi` | Ngày Nắng Xinh Xinh | vi | dance | warm | 114 | 2:43 | 3.38 | 3.53 |
+| 14 | `breathe-easy-en` | Breathe Easy | en | dance | warm | 97 | 2:40 | 3.33 | 3.47 |
+| 15 | `breathe-easy-vi` | Thở Nhẹ Thôi | vi | dance | warm | 95 | 2:40 | 3.32 | 3.47 |
+| 16 | `night-star-en` | Night Star | en | dance | warm | 102 | 2:40 | 3.28 | 3.42 |
+| 17 | `night-star-vi` | Ngôi Sao Đêm | vi | dance | warm | 105 | 2:40 | 3.29 | 3.44 |
+| 18 | `little-lantern-en` | Little Lantern | en | dance | warm | 104 | 2:17 | 2.80 | 2.92 |
+| 19 | `little-lantern-vi` | Chiếc Đèn Nhỏ | vi | dance | warm | 102 | 2:22 | 2.89 | 3.02 |
+| 20 | `open-the-window-slow-en` | Open the Window (slow) (another arrangement of open-the-window-en) | en | dance | warm | 100 | 2:45 | 3.39 | 3.54 |
+| 21 | `golden-rails-en` | Golden Rails | en | slow | warm | 87 | 1:28 | 1.81 | 1.89 |
+| 22 | `golden-rails-vi` | Đường Ray Vàng | vi | slow | warm | 85 | 1:28 | 1.82 | 1.90 |
 | 23 | `slow-light` | Slow Light | en | slow | studio | 74 | 2:59 | 3.68 | 3.85 |
 | 24 | `small-steps` | Small Steps | en | slow | studio | 82 | 2:41 | 3.34 | 3.49 |
 | 25 | `nhip-cham` | Nhịp Chậm | vi | slow | studio | 72 | 2:28 | 3.05 | 3.18 |

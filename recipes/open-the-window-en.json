@@ -74,7 +74,7 @@
   "format": "WAV float32"
  },
  "master": {
-  "preset": "raw"
+  "preset": "warm"
  },
  "encode": {
   "comment": "Music made with ACE-Step 1.5; original lyrics; synthetic voice; whistle intro by ACE-Step repaint"
@@ -101,6 +101,14 @@
    "lufs": -16.1,
    "truePeakDb": -3.0,
    "note": "a2baf7d Open the Window EN + VI: a softer opening with a whistle intro (new versions)"
+  },
+  {
+   "ver": "4f9c84b5",
+   "date": "2026-11-29",
+   "preset": "warm",
+   "sha256": "152f85cd0bf3d2ce960a81492854ecd982eeacc875aee455e882925f6164626c",
+   "lufs": -16.1,
+   "truePeakDb": -2.6
   }
  ]
 }
